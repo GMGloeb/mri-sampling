@@ -1,0 +1,9 @@
+sequence	N	p	max_distinct_gaps_over_prefixes
+RAGA	21	13	3
+RAGA	55	34	3
+RAGA	89	55	3
+RAGA	233	144	3
+RAGA	377	233	3
+RAGA	987	610	3
+RAGA	1597	987	3
+golden angle 1/phi	0	0	3

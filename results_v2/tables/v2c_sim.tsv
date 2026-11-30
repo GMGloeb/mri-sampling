@@ -1,0 +1,205 @@
+object	N	ordering	label	w	NRMSE
+O2	72	Zaremba	Zaremba p=19	10	0.353828
+O2	72	Zaremba	Zaremba p=19	20	0.192662
+O2	72	Zaremba	Zaremba p=19	30	0.154022
+O2	72	Zaremba	Zaremba p=19	40	0.123358
+O2	72	Zaremba	Zaremba p=19	60	0.0747942
+O2	72	Zaremba	Zaremba p=19	72	0.0565533
+O2	72	golden angle	golden angle	10	0.325125
+O2	72	golden angle	golden angle	20	0.200622
+O2	72	golden angle	golden angle	30	0.146054
+O2	72	golden angle	golden angle	40	0.108298
+O2	72	golden angle	golden angle	60	0.0708127
+O2	72	golden angle	golden angle	72	0.0640831
+O2	72	RAGA	RAGA 55/89	10	0.325008
+O2	72	RAGA	RAGA 55/89	20	0.200962
+O2	72	RAGA	RAGA 55/89	30	0.145632
+O2	72	RAGA	RAGA 55/89	40	0.108004
+O2	72	RAGA	RAGA 55/89	60	0.0732318
+O2	72	RAGA	RAGA 55/89	72	0.0651056
+O2	150	Zaremba	Zaremba p=47	10	0.35938
+O2	150	Zaremba	Zaremba p=47	20	0.204973
+O2	150	Zaremba	Zaremba p=47	30	0.173471
+O2	150	Zaremba	Zaremba p=47	40	0.136169
+O2	150	Zaremba	Zaremba p=47	60	0.0790329
+O2	150	Zaremba	Zaremba p=47	100	0.0489907
+O2	150	Zaremba	Zaremba p=47	150	0.0329342
+O2	150	golden angle	golden angle	10	0.325304
+O2	150	golden angle	golden angle	20	0.200628
+O2	150	golden angle	golden angle	30	0.146112
+O2	150	golden angle	golden angle	40	0.107955
+O2	150	golden angle	golden angle	60	0.0705653
+O2	150	golden angle	golden angle	100	0.04764
+O2	150	golden angle	golden angle	150	0.0349598
+O2	150	RAGA	RAGA 89/144	10	0.32535
+O2	150	RAGA	RAGA 89/144	20	0.200467
+O2	150	RAGA	RAGA 89/144	30	0.146283
+O2	150	RAGA	RAGA 89/144	40	0.108175
+O2	150	RAGA	RAGA 89/144	60	0.0700056
+O2	150	RAGA	RAGA 89/144	100	0.0488043
+O2	150	RAGA	RAGA 89/144	150	0.0340738
+O2	240	Zaremba	Zaremba p=89	10	0.332993
+O2	240	Zaremba	Zaremba p=89	20	0.218899
+O2	240	Zaremba	Zaremba p=89	30	0.138015
+O2	240	Zaremba	Zaremba p=89	40	0.113349
+O2	240	Zaremba	Zaremba p=89	60	0.0730649
+O2	240	Zaremba	Zaremba p=89	100	0.0476871
+O2	240	Zaremba	Zaremba p=89	240	0.0285693
+O2	240	golden angle	golden angle	10	0.325048
+O2	240	golden angle	golden angle	20	0.200419
+O2	240	golden angle	golden angle	30	0.145932
+O2	240	golden angle	golden angle	40	0.10809
+O2	240	golden angle	golden angle	60	0.070745
+O2	240	golden angle	golden angle	100	0.047714
+O2	240	golden angle	golden angle	240	0.0289931
+O2	240	RAGA	RAGA 144/233	10	0.325029
+O2	240	RAGA	RAGA 144/233	20	0.200396
+O2	240	RAGA	RAGA 144/233	30	0.145974
+O2	240	RAGA	RAGA 144/233	40	0.108004
+O2	240	RAGA	RAGA 144/233	60	0.0710019
+O2	240	RAGA	RAGA 144/233	100	0.0475825
+O2	240	RAGA	RAGA 144/233	240	0.0287104
+O2	320	Zaremba	Zaremba p=93	10	0.338267
+O2	320	Zaremba	Zaremba p=93	20	0.214671
+O2	320	Zaremba	Zaremba p=93	30	0.131867
+O2	320	Zaremba	Zaremba p=93	40	0.113941
+O2	320	Zaremba	Zaremba p=93	60	0.0805051
+O2	320	Zaremba	Zaremba p=93	100	0.047639
+O2	320	Zaremba	Zaremba p=93	320	0.0279754
+O2	320	golden angle	golden angle	10	0.325347
+O2	320	golden angle	golden angle	20	0.200743
+O2	320	golden angle	golden angle	30	0.146167
+O2	320	golden angle	golden angle	40	0.10817
+O2	320	golden angle	golden angle	60	0.0707316
+O2	320	golden angle	golden angle	100	0.0477415
+O2	320	golden angle	golden angle	320	0.0283375
+O2	320	RAGA	RAGA 233/377	10	0.325365
+O2	320	RAGA	RAGA 233/377	20	0.200753
+O2	320	RAGA	RAGA 233/377	30	0.146279
+O2	320	RAGA	RAGA 233/377	40	0.108209
+O2	320	RAGA	RAGA 233/377	60	0.070644
+O2	320	RAGA	RAGA 233/377	100	0.0478396
+O2	320	RAGA	RAGA 233/377	320	0.0284718
+O2	450	Zaremba	Zaremba p=203	10	0.324475
+O2	450	Zaremba	Zaremba p=203	20	0.191444
+O2	450	Zaremba	Zaremba p=203	30	0.14407
+O2	450	Zaremba	Zaremba p=203	40	0.112168
+O2	450	Zaremba	Zaremba p=203	60	0.073274
+O2	450	Zaremba	Zaremba p=203	100	0.0503881
+O2	450	Zaremba	Zaremba p=203	450	0.0273702
+O2	450	golden angle	golden angle	10	0.325017
+O2	450	golden angle	golden angle	20	0.200477
+O2	450	golden angle	golden angle	30	0.145938
+O2	450	golden angle	golden angle	40	0.10836
+O2	450	golden angle	golden angle	60	0.0709104
+O2	450	golden angle	golden angle	100	0.047652
+O2	450	golden angle	golden angle	450	0.0274296
+O2	450	RAGA	RAGA 233/377	10	0.325051
+O2	450	RAGA	RAGA 233/377	20	0.200454
+O2	450	RAGA	RAGA 233/377	30	0.145927
+O2	450	RAGA	RAGA 233/377	40	0.108397
+O2	450	RAGA	RAGA 233/377	60	0.0708198
+O2	450	RAGA	RAGA 233/377	100	0.0477514
+O2	450	RAGA	RAGA 233/377	450	0.0274079
+O1	72	Zaremba	Zaremba p=19	10	0.179607
+O1	72	Zaremba	Zaremba p=19	20	0.122791
+O1	72	Zaremba	Zaremba p=19	30	0.107756
+O1	72	Zaremba	Zaremba p=19	40	0.0912718
+O1	72	Zaremba	Zaremba p=19	60	0.0631822
+O1	72	Zaremba	Zaremba p=19	72	0.0494533
+O1	72	golden angle	golden angle	10	0.171441
+O1	72	golden angle	golden angle	20	0.123827
+O1	72	golden angle	golden angle	30	0.101552
+O1	72	golden angle	golden angle	40	0.0852262
+O1	72	golden angle	golden angle	60	0.0623923
+O1	72	golden angle	golden angle	72	0.0557308
+O1	72	RAGA	RAGA 55/89	10	0.171419
+O1	72	RAGA	RAGA 55/89	20	0.124114
+O1	72	RAGA	RAGA 55/89	30	0.101321
+O1	72	RAGA	RAGA 55/89	40	0.0853314
+O1	72	RAGA	RAGA 55/89	60	0.0642002
+O1	72	RAGA	RAGA 55/89	72	0.0561532
+O1	150	Zaremba	Zaremba p=47	10	0.181272
+O1	150	Zaremba	Zaremba p=47	20	0.12825
+O1	150	Zaremba	Zaremba p=47	30	0.112595
+O1	150	Zaremba	Zaremba p=47	40	0.0967612
+O1	150	Zaremba	Zaremba p=47	60	0.0659581
+O1	150	Zaremba	Zaremba p=47	100	0.0420463
+O1	150	Zaremba	Zaremba p=47	150	0.0255914
+O1	150	golden angle	golden angle	10	0.171463
+O1	150	golden angle	golden angle	20	0.123827
+O1	150	golden angle	golden angle	30	0.10142
+O1	150	golden angle	golden angle	40	0.0851963
+O1	150	golden angle	golden angle	60	0.0625833
+O1	150	golden angle	golden angle	100	0.0412103
+O1	150	golden angle	golden angle	150	0.0276695
+O1	150	RAGA	RAGA 89/144	10	0.171475
+O1	150	RAGA	RAGA 89/144	20	0.123727
+O1	150	RAGA	RAGA 89/144	30	0.101532
+O1	150	RAGA	RAGA 89/144	40	0.0851928
+O1	150	RAGA	RAGA 89/144	60	0.0619911
+O1	150	RAGA	RAGA 89/144	100	0.0420782
+O1	150	RAGA	RAGA 89/144	150	0.0264217
+O1	240	Zaremba	Zaremba p=89	10	0.171521
+O1	240	Zaremba	Zaremba p=89	20	0.128166
+O1	240	Zaremba	Zaremba p=89	30	0.0998672
+O1	240	Zaremba	Zaremba p=89	40	0.0867498
+O1	240	Zaremba	Zaremba p=89	60	0.0624967
+O1	240	Zaremba	Zaremba p=89	100	0.0400188
+O1	240	Zaremba	Zaremba p=89	240	0.018027
+O1	240	golden angle	golden angle	10	0.171848
+O1	240	golden angle	golden angle	20	0.123688
+O1	240	golden angle	golden angle	30	0.101287
+O1	240	golden angle	golden angle	40	0.0848098
+O1	240	golden angle	golden angle	60	0.0620249
+O1	240	golden angle	golden angle	100	0.0409672
+O1	240	golden angle	golden angle	240	0.0185311
+O1	240	RAGA	RAGA 144/233	10	0.171851
+O1	240	RAGA	RAGA 144/233	20	0.123675
+O1	240	RAGA	RAGA 144/233	30	0.101188
+O1	240	RAGA	RAGA 144/233	40	0.0848106
+O1	240	RAGA	RAGA 144/233	60	0.0622682
+O1	240	RAGA	RAGA 144/233	100	0.0407241
+O1	240	RAGA	RAGA 144/233	240	0.0178509
+O1	320	Zaremba	Zaremba p=93	10	0.175089
+O1	320	Zaremba	Zaremba p=93	20	0.126444
+O1	320	Zaremba	Zaremba p=93	30	0.0972582
+O1	320	Zaremba	Zaremba p=93	40	0.086922
+O1	320	Zaremba	Zaremba p=93	60	0.0684683
+O1	320	Zaremba	Zaremba p=93	100	0.0407028
+O1	320	Zaremba	Zaremba p=93	320	0.0153182
+O1	320	golden angle	golden angle	10	0.171464
+O1	320	golden angle	golden angle	20	0.123617
+O1	320	golden angle	golden angle	30	0.101435
+O1	320	golden angle	golden angle	40	0.0852269
+O1	320	golden angle	golden angle	60	0.0624067
+O1	320	golden angle	golden angle	100	0.0410192
+O1	320	golden angle	golden angle	320	0.0161499
+O1	320	RAGA	RAGA 233/377	10	0.171454
+O1	320	RAGA	RAGA 233/377	20	0.123587
+O1	320	RAGA	RAGA 233/377	30	0.10145
+O1	320	RAGA	RAGA 233/377	40	0.0852304
+O1	320	RAGA	RAGA 233/377	60	0.0623161
+O1	320	RAGA	RAGA 233/377	100	0.0410841
+O1	320	RAGA	RAGA 233/377	320	0.0164437
+O1	450	Zaremba	Zaremba p=203	10	0.165276
+O1	450	Zaremba	Zaremba p=203	20	0.121168
+O1	450	Zaremba	Zaremba p=203	30	0.0990426
+O1	450	Zaremba	Zaremba p=203	40	0.0833072
+O1	450	Zaremba	Zaremba p=203	60	0.0621236
+O1	450	Zaremba	Zaremba p=203	100	0.043213
+O1	450	Zaremba	Zaremba p=203	450	0.0128141
+O1	450	golden angle	golden angle	10	0.171367
+O1	450	golden angle	golden angle	20	0.123662
+O1	450	golden angle	golden angle	30	0.101905
+O1	450	golden angle	golden angle	40	0.0853001
+O1	450	golden angle	golden angle	60	0.0623818
+O1	450	golden angle	golden angle	100	0.0410447
+O1	450	golden angle	golden angle	450	0.0131753
+O1	450	RAGA	RAGA 233/377	10	0.171373
+O1	450	RAGA	RAGA 233/377	20	0.123637
+O1	450	RAGA	RAGA 233/377	30	0.101926
+O1	450	RAGA	RAGA 233/377	40	0.0852911
+O1	450	RAGA	RAGA 233/377	60	0.0622874
+O1	450	RAGA	RAGA 233/377	100	0.04113
+O1	450	RAGA	RAGA 233/377	450	0.0131038

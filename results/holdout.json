@@ -1,0 +1,11 @@
+{
+  "H2_holdout_N": [
+    89
+  ],
+  "H3_holdout_N": [
+    300,
+    500
+  ],
+  "random_permutation_seed": 20261128,
+  "note": "H1 is exact enumeration and needs no holdout. Holdout sets are not analysed until P4 confirmation."
+}

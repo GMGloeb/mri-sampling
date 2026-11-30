@@ -1,0 +1,107 @@
+{
+ "E1": {
+  "id": "L22",
+  "lens": "H2 holdout",
+  "idea": "within-w Spearman(normgap, NRMSE) >= 0.6",
+  "prediction": "median over w >= 0.6",
+  "test": "N=89 primary orderings",
+  "split": "holdout N=89",
+  "result": "median within-w rho = 0.905 (per w: 0.89, 0.90, 0.93, 0.93, 0.72, 0.90, 0.94, 0.92, 0.91, 0.90, 0.84, 0.91)",
+  "effect": "0.905",
+  "n": 12,
+  "status": "confirmed"
+ },
+ "E2": {
+  "id": "L23",
+  "lens": "H2 holdout",
+  "idea": "NRMSE excess over Fibonacci increases with A*",
+  "prediction": "median ratio strictly increasing over A* = 3,4,5 and below random median",
+  "test": "N=89 primary orderings",
+  "split": "holdout N=89",
+  "result": "median ratios A*=3 p=24: 1.029, A*=4 p=16: 1.039, A*=5 p=13: 1.089; random median 1.253",
+  "effect": "{\"A*=3 p=24\": 1.029, \"A*=4 p=16\": 1.039, \"A*=5 p=13\": 1.089}",
+  "n": 12,
+  "status": "confirmed"
+ },
+ "E3": {
+  "id": "L24",
+  "lens": "H3 holdout",
+  "idea": "golden angle wins mainly at Fibonacci windows",
+  "prediction": "mean rel diff (Z vs GA) at Fibonacci w minus non-Fibonacci w > 0 at N=300 and 500",
+  "test": "simulation, 20 draws",
+  "split": "holdout N=300,500",
+  "result": "N=300: Fib +0.016, non-Fib -0.007; N=500: Fib +0.035, non-Fib -0.019",
+  "n": 2,
+  "status": "confirmed"
+ },
+ "E4": {
+  "id": "L25",
+  "lens": "H3 holdout",
+  "idea": "Zaremba ordering is better than golden angle at w = N",
+  "prediction": "rel diff at w=N <= -3% at N=300 and 500",
+  "test": "simulation, 20 draws",
+  "split": "holdout N=300,500",
+  "result": "N=300: -0.157; N=500: -0.062",
+  "n": 2,
+  "status": "confirmed"
+ },
+ "E5": {
+  "id": "L26",
+  "lens": "H3 holdout",
+  "idea": "Zaremba ~ golden angle at non-Fibonacci windows",
+  "prediction": "|mean rel diff over non-Fibonacci w<N| <= 3% at N=300 and 500",
+  "test": "simulation, 20 draws",
+  "split": "holdout N=300,500",
+  "result": "N=300: -0.007; N=500: -0.019",
+  "n": 2,
+  "status": "confirmed"
+ },
+ "H3_holdout_detail": {
+  "300": {
+   "zaremba": "Zaremba p=91",
+   "mean_rel_fib": 0.016363978190308628,
+   "mean_rel_nonfib": -0.006860836480060021,
+   "rel_at_wN": -0.15696380008460753,
+   "per_w": {
+    "5": 0.021487806058958947,
+    "8": 0.043808059605335625,
+    "10": -0.011862288696788403,
+    "13": 0.03442073013228897,
+    "20": 0.004246440987903499,
+    "21": 0.02060025811440047,
+    "30": -0.02889921352290259,
+    "34": -0.005765495399458365,
+    "40": 0.004630960373391391,
+    "55": 0.057210096357188434,
+    "60": 0.03457867918010127,
+    "75": -0.0068575783953411795,
+    "89": -0.05721360753655369,
+    "100": -0.04386285528678413,
+    "300": -0.15696380008460753
+   }
+  },
+  "500": {
+   "zaremba": "Zaremba p=89",
+   "mean_rel_fib": 0.035397532609175934,
+   "mean_rel_nonfib": -0.018793923181924205,
+   "rel_at_wN": -0.06204095209191052,
+   "per_w": {
+    "5": 0.058267148855658535,
+    "8": 0.07405628801390174,
+    "10": 0.018670968606450344,
+    "13": 0.02714616524384561,
+    "20": -0.010103388662622725,
+    "21": 0.01281197301170689,
+    "30": -0.046604310662732074,
+    "34": 0.0075640497562265985,
+    "40": -0.03034999467742172,
+    "55": 0.029241960379659426,
+    "60": 0.004933151287261461,
+    "75": -0.0707050844168362,
+    "89": 0.038695143003232735,
+    "100": 0.0026011962524314924,
+    "500": -0.06204095209191052
+   }
+  }
+ }
+}

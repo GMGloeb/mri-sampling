@@ -1,0 +1,813 @@
+N	ordering	w	NRMSE	ratio_to_GA	family
+64	RAGA 34/55 (nearest Fibonacci grid)	5	0.785905	0.999315	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	8	0.575617	0.999335	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	10	0.507111	0.999998	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	13	0.417378	0.995844	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	20	0.320049	0.984747	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	21	0.302551	0.982444	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	30	0.247004	0.992818	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	34	0.219543	1.00649	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	40	0.197505	0.992262	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	55	0.140353	0.957537	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	60	0.139662	1.00439	RAGA nearest Fibonacci grid
+64	RAGA 34/55 (nearest Fibonacci grid)	64	0.139091	1.04084	RAGA nearest Fibonacci grid
+64	Zaremba p=19	5	0.792955	1.00828	Zaremba
+64	Zaremba p=19	8	0.570542	0.990525	Zaremba
+64	Zaremba p=19	10	0.493366	0.972895	Zaremba
+64	Zaremba p=19	13	0.435469	1.03901	Zaremba
+64	Zaremba p=19	20	0.323545	0.995505	Zaremba
+64	Zaremba p=19	21	0.313395	1.01766	Zaremba
+64	Zaremba p=19	30	0.238989	0.960599	Zaremba
+64	Zaremba p=19	34	0.219379	1.00574	Zaremba
+64	Zaremba p=19	40	0.194212	0.975718	Zaremba
+64	Zaremba p=19	55	0.150175	1.02455	Zaremba
+64	Zaremba p=19	60	0.133596	0.960769	Zaremba
+64	Zaremba p=19	64	0.12076	0.903662	Zaremba
+64	golden angle 111.25°	5	0.786443	1	golden angle 111.25°
+64	golden angle 111.25°	8	0.575999	1	golden angle 111.25°
+64	golden angle 111.25°	10	0.507112	1	golden angle 111.25°
+64	golden angle 111.25°	13	0.41912	1	golden angle 111.25°
+64	golden angle 111.25°	20	0.325006	1	golden angle 111.25°
+64	golden angle 111.25°	21	0.307958	1	golden angle 111.25°
+64	golden angle 111.25°	30	0.248791	1	golden angle 111.25°
+64	golden angle 111.25°	34	0.218127	1	golden angle 111.25°
+64	golden angle 111.25°	40	0.199045	1	golden angle 111.25°
+64	golden angle 111.25°	55	0.146577	1	golden angle 111.25°
+64	golden angle 111.25°	60	0.139051	1	golden angle 111.25°
+64	golden angle 111.25°	64	0.133634	1	golden angle 111.25°
+64	nearest-golden p_g=39	5	0.790087	1.00463	nearest-golden
+64	nearest-golden p_g=39	8	0.601734	1.04468	nearest-golden
+64	nearest-golden p_g=39	10	0.512398	1.01042	nearest-golden
+64	nearest-golden p_g=39	13	0.435554	1.03921	nearest-golden
+64	nearest-golden p_g=39	20	0.3211	0.98798	nearest-golden
+64	nearest-golden p_g=39	21	0.309885	1.00626	nearest-golden
+64	nearest-golden p_g=39	30	0.25005	1.00506	nearest-golden
+64	nearest-golden p_g=39	34	0.230231	1.05549	nearest-golden
+64	nearest-golden p_g=39	40	0.195124	0.980299	nearest-golden
+64	nearest-golden p_g=39	55	0.15043	1.02628	nearest-golden
+64	nearest-golden p_g=39	60	0.133539	0.960353	nearest-golden
+64	nearest-golden p_g=39	64	0.120641	0.902776	nearest-golden
+64	sequential	5	1.59385	2.02666	sequential
+64	sequential	8	1.45405	2.5244	sequential
+64	sequential	10	1.43146	2.82278	sequential
+64	sequential	13	1.28573	3.0677	sequential
+64	sequential	20	1.05704	3.25236	sequential
+64	sequential	21	1.02614	3.33208	sequential
+64	sequential	30	0.779938	3.13491	sequential
+64	sequential	34	0.742057	3.40195	sequential
+64	sequential	40	0.542657	2.72629	sequential
+64	sequential	55	0.238126	1.62458	sequential
+64	sequential	60	0.157771	1.13462	sequential
+64	sequential	64	0.120705	0.903253	sequential
+64	tiny golden ψ2 68.75°	5	0.817225	1.03914	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	8	0.589063	1.02268	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	10	0.523353	1.03203	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	13	0.430087	1.02617	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	20	0.326645	1.00504	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	21	0.312089	1.01341	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	30	0.248621	0.999315	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	34	0.22044	1.0106	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	40	0.200502	1.00732	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	55	0.147457	1.006	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	60	0.139714	1.00477	tiny golden ψ2 68.75°
+64	tiny golden ψ2 68.75°	64	0.133515	0.999116	tiny golden ψ2 68.75°
+64	tiny golden ψ7 23.63°	5	0.955736	1.21526	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	8	0.576746	1.0013	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	10	0.517353	1.02019	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	13	0.432275	1.03139	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	20	0.323313	0.994789	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	21	0.312677	1.01532	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	30	0.246413	0.99044	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	34	0.2227	1.02096	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	40	0.190708	0.958112	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	55	0.149685	1.02121	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	60	0.133705	0.961553	tiny golden ψ7 23.63°
+64	tiny golden ψ7 23.63°	64	0.127364	0.953085	tiny golden ψ7 23.63°
+100	RAGA 55/89 (nearest Fibonacci grid)	5	0.786006	1.00005	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	8	0.575555	0.999304	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	10	0.506604	0.998497	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	13	0.418552	0.998343	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	20	0.325153	1.00027	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	21	0.30821	1.00069	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	30	0.247138	0.993571	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	34	0.214952	0.985674	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	40	0.196702	0.988505	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	55	0.147709	1.00817	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	60	0.138852	0.999076	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	75	0.112746	0.968191	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	89	0.0843348	0.918888	RAGA nearest Fibonacci grid
+100	RAGA 55/89 (nearest Fibonacci grid)	100	0.0834721	0.982867	RAGA nearest Fibonacci grid
+100	Zaremba p=27	5	0.800159	1.01806	Zaremba
+100	Zaremba p=27	8	0.570187	0.989984	Zaremba
+100	Zaremba p=27	10	0.500004	0.985487	Zaremba
+100	Zaremba p=27	13	0.422458	1.00766	Zaremba
+100	Zaremba p=27	20	0.331787	1.02068	Zaremba
+100	Zaremba p=27	21	0.319231	1.03648	Zaremba
+100	Zaremba p=27	30	0.242899	0.976526	Zaremba
+100	Zaremba p=27	34	0.22091	1.013	Zaremba
+100	Zaremba p=27	40	0.192416	0.966968	Zaremba
+100	Zaremba p=27	55	0.153969	1.05089	Zaremba
+100	Zaremba p=27	60	0.141197	1.01594	Zaremba
+100	Zaremba p=27	75	0.113982	0.978805	Zaremba
+100	Zaremba p=27	89	0.09262	1.00916	Zaremba
+100	Zaremba p=27	100	0.0734447	0.864796	Zaremba
+100	golden angle 111.25°	5	0.785964	1	golden angle 111.25°
+100	golden angle 111.25°	8	0.575956	1	golden angle 111.25°
+100	golden angle 111.25°	10	0.507367	1	golden angle 111.25°
+100	golden angle 111.25°	13	0.419246	1	golden angle 111.25°
+100	golden angle 111.25°	20	0.325063	1	golden angle 111.25°
+100	golden angle 111.25°	21	0.307997	1	golden angle 111.25°
+100	golden angle 111.25°	30	0.248737	1	golden angle 111.25°
+100	golden angle 111.25°	34	0.218076	1	golden angle 111.25°
+100	golden angle 111.25°	40	0.198989	1	golden angle 111.25°
+100	golden angle 111.25°	55	0.146513	1	golden angle 111.25°
+100	golden angle 111.25°	60	0.138981	1	golden angle 111.25°
+100	golden angle 111.25°	75	0.11645	1	golden angle 111.25°
+100	golden angle 111.25°	89	0.0917792	1	golden angle 111.25°
+100	golden angle 111.25°	100	0.0849271	1	golden angle 111.25°
+100	nearest-golden p_g=61	5	0.781483	0.994298	nearest-golden
+100	nearest-golden p_g=61	8	0.591353	1.02673	nearest-golden
+100	nearest-golden p_g=61	10	0.508354	1.00194	nearest-golden
+100	nearest-golden p_g=61	13	0.439166	1.04751	nearest-golden
+100	nearest-golden p_g=61	20	0.319234	0.982066	nearest-golden
+100	nearest-golden p_g=61	21	0.311283	1.01067	nearest-golden
+100	nearest-golden p_g=61	30	0.251519	1.01118	nearest-golden
+100	nearest-golden p_g=61	34	0.228741	1.04891	nearest-golden
+100	nearest-golden p_g=61	40	0.191069	0.960196	nearest-golden
+100	nearest-golden p_g=61	55	0.148698	1.01492	nearest-golden
+100	nearest-golden p_g=61	60	0.136413	0.981524	nearest-golden
+100	nearest-golden p_g=61	75	0.115599	0.992693	nearest-golden
+100	nearest-golden p_g=61	89	0.0941682	1.02603	nearest-golden
+100	nearest-golden p_g=61	100	0.0734207	0.864514	nearest-golden
+100	sequential	5	1.60528	2.04244	sequential
+100	sequential	8	1.54909	2.6896	sequential
+100	sequential	10	1.48622	2.92929	sequential
+100	sequential	13	1.46325	3.4902	sequential
+100	sequential	20	1.28377	3.94931	sequential
+100	sequential	21	1.24883	4.05468	sequential
+100	sequential	30	1.05258	4.2317	sequential
+100	sequential	34	1.043	4.78272	sequential
+100	sequential	40	0.862894	4.33639	sequential
+100	sequential	55	0.638882	4.36059	sequential
+100	sequential	60	0.551769	3.97011	sequential
+100	sequential	75	0.360749	3.09789	sequential
+100	sequential	89	0.178785	1.948	sequential
+100	sequential	100	0.0734008	0.86428	sequential
+100	tiny golden ψ2 68.75°	5	0.815801	1.03796	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	8	0.588725	1.02217	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	10	0.523268	1.03134	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	13	0.430142	1.02599	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	20	0.326714	1.00508	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	21	0.312181	1.01358	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	30	0.248729	0.999966	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	34	0.220559	1.01139	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	40	0.200646	1.00833	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	55	0.14756	1.00715	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	60	0.139827	1.00609	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	75	0.116491	1.00035	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	89	0.091721	0.999367	tiny golden ψ2 68.75°
+100	tiny golden ψ2 68.75°	100	0.0845925	0.99606	tiny golden ψ2 68.75°
+100	tiny golden ψ7 23.63°	5	0.954475	1.2144	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	8	0.576876	1.0016	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	10	0.517407	1.01979	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	13	0.43256	1.03176	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	20	0.323309	0.994603	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	21	0.31257	1.01485	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	30	0.246163	0.989653	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	34	0.222625	1.02086	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	40	0.190591	0.957799	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	55	0.149615	1.02118	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	60	0.133697	0.961984	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	75	0.11396	0.978619	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	89	0.0944983	1.02963	tiny golden ψ7 23.63°
+100	tiny golden ψ7 23.63°	100	0.0796062	0.937347	tiny golden ψ7 23.63°
+128	RAGA 89/144 (nearest Fibonacci grid)	5	0.785899	0.999934	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	8	0.575789	1.00011	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	10	0.507165	1.00034	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	13	0.419268	1.00002	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	20	0.324488	0.998153	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	21	0.307194	0.997405	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	30	0.248168	0.997431	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	34	0.217757	0.998412	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	40	0.197856	0.994411	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	55	0.143183	0.978062	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	60	0.136222	0.981074	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	75	0.115638	0.994158	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	89	0.0939779	1.02485	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	100	0.0857365	1.00996	RAGA nearest Fibonacci grid
+128	RAGA 89/144 (nearest Fibonacci grid)	128	0.0629924	0.954295	RAGA nearest Fibonacci grid
+128	Zaremba p=47	5	0.827835	1.05329	Zaremba
+128	Zaremba p=47	8	0.590544	1.02574	Zaremba
+128	Zaremba p=47	10	0.510669	1.00725	Zaremba
+128	Zaremba p=47	13	0.434991	1.03752	Zaremba
+128	Zaremba p=47	20	0.32599	1.00277	Zaremba
+128	Zaremba p=47	21	0.317456	1.03073	Zaremba
+128	Zaremba p=47	30	0.238225	0.957466	Zaremba
+128	Zaremba p=47	34	0.222255	1.01904	Zaremba
+128	Zaremba p=47	40	0.197913	0.994701	Zaremba
+128	Zaremba p=47	55	0.149056	1.01818	Zaremba
+128	Zaremba p=47	60	0.14115	1.01656	Zaremba
+128	Zaremba p=47	75	0.114865	0.987514	Zaremba
+128	Zaremba p=47	89	0.0977588	1.06608	Zaremba
+128	Zaremba p=47	100	0.0864393	1.01823	Zaremba
+128	Zaremba p=47	128	0.0545362	0.826188	Zaremba
+128	golden angle 111.25°	5	0.785951	1	golden angle 111.25°
+128	golden angle 111.25°	8	0.575725	1	golden angle 111.25°
+128	golden angle 111.25°	10	0.50699	1	golden angle 111.25°
+128	golden angle 111.25°	13	0.419259	1	golden angle 111.25°
+128	golden angle 111.25°	20	0.325089	1	golden angle 111.25°
+128	golden angle 111.25°	21	0.307993	1	golden angle 111.25°
+128	golden angle 111.25°	30	0.248807	1	golden angle 111.25°
+128	golden angle 111.25°	34	0.218104	1	golden angle 111.25°
+128	golden angle 111.25°	40	0.198968	1	golden angle 111.25°
+128	golden angle 111.25°	55	0.146395	1	golden angle 111.25°
+128	golden angle 111.25°	60	0.13885	1	golden angle 111.25°
+128	golden angle 111.25°	75	0.116318	1	golden angle 111.25°
+128	golden angle 111.25°	89	0.0916995	1	golden angle 111.25°
+128	golden angle 111.25°	100	0.0848914	1	golden angle 111.25°
+128	golden angle 111.25°	128	0.0660094	1	golden angle 111.25°
+128	nearest-golden p_g=79	5	0.790143	1.00533	nearest-golden
+128	nearest-golden p_g=79	8	0.577127	1.00243	nearest-golden
+128	nearest-golden p_g=79	10	0.506045	0.998134	nearest-golden
+128	nearest-golden p_g=79	13	0.417788	0.996492	nearest-golden
+128	nearest-golden p_g=79	20	0.330806	1.01759	nearest-golden
+128	nearest-golden p_g=79	21	0.317024	1.02932	nearest-golden
+128	nearest-golden p_g=79	30	0.247821	0.996036	nearest-golden
+128	nearest-golden p_g=79	34	0.218068	0.999839	nearest-golden
+128	nearest-golden p_g=79	40	0.194802	0.979064	nearest-golden
+128	nearest-golden p_g=79	55	0.151579	1.03541	nearest-golden
+128	nearest-golden p_g=79	60	0.143274	1.03186	nearest-golden
+128	nearest-golden p_g=79	75	0.116583	1.00228	nearest-golden
+128	nearest-golden p_g=79	89	0.0966165	1.05362	nearest-golden
+128	nearest-golden p_g=79	100	0.0865021	1.01897	nearest-golden
+128	nearest-golden p_g=79	128	0.0545047	0.825712	nearest-golden
+128	sequential	5	1.67457	2.13063	sequential
+128	sequential	8	1.63338	2.83709	sequential
+128	sequential	10	1.54562	3.04863	sequential
+128	sequential	13	1.4863	3.54507	sequential
+128	sequential	20	1.36389	4.19544	sequential
+128	sequential	21	1.38115	4.48435	sequential
+128	sequential	30	1.18506	4.76296	sequential
+128	sequential	34	1.14455	5.24774	sequential
+128	sequential	40	1.02204	5.13669	sequential
+128	sequential	55	0.829292	5.66476	sequential
+128	sequential	60	0.772824	5.56588	sequential
+128	sequential	75	0.561656	4.82863	sequential
+128	sequential	89	0.419164	4.57106	sequential
+128	sequential	100	0.316007	3.72249	sequential
+128	sequential	128	0.0544787	0.825317	sequential
+128	tiny golden ψ2 68.75°	5	0.816889	1.03936	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	8	0.588917	1.02291	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	10	0.523303	1.03218	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	13	0.430286	1.0263	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	20	0.326824	1.00534	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	21	0.312185	1.01361	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	30	0.248749	0.999766	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	34	0.220623	1.01155	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	40	0.200703	1.00872	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	55	0.147589	1.00816	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	60	0.139826	1.00703	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	75	0.116472	1.00133	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	89	0.0917142	1.00016	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	100	0.0845788	0.996318	tiny golden ψ2 68.75°
+128	tiny golden ψ2 68.75°	128	0.0656104	0.993956	tiny golden ψ2 68.75°
+128	tiny golden ψ7 23.63°	5	0.956624	1.21715	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	8	0.577241	1.00263	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	10	0.517622	1.02097	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	13	0.432566	1.03174	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	20	0.323477	0.995042	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	21	0.31275	1.01545	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	30	0.246361	0.99017	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	34	0.222721	1.02117	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	40	0.190794	0.958921	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	55	0.149792	1.02321	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	60	0.133803	0.963648	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	75	0.114021	0.980258	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	89	0.0944883	1.03041	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	100	0.0795834	0.937474	tiny golden ψ7 23.63°
+128	tiny golden ψ7 23.63°	128	0.0654911	0.992148	tiny golden ψ7 23.63°
+200	RAGA 144/233 (nearest Fibonacci grid)	5	0.785788	1.00002	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	8	0.575688	0.999929	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	10	0.507099	0.999829	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	13	0.419116	0.999903	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	20	0.324909	1.00045	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	21	0.307878	1.00065	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	30	0.248588	1.00022	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	34	0.217767	0.999488	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	40	0.198927	1.00052	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	55	0.14713	1.00519	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	60	0.139392	1.00391	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	75	0.116206	0.998985	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	89	0.0906441	0.989084	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	100	0.0846636	0.998312	RAGA nearest Fibonacci grid
+200	RAGA 144/233 (nearest Fibonacci grid)	200	0.0411225	1.03172	RAGA nearest Fibonacci grid
+200	Zaremba p=53	5	0.843491	1.07345	Zaremba
+200	Zaremba p=53	8	0.592875	1.02978	Zaremba
+200	Zaremba p=53	10	0.517051	1.01945	Zaremba
+200	Zaremba p=53	13	0.432426	1.03166	Zaremba
+200	Zaremba p=53	20	0.323887	0.997304	Zaremba
+200	Zaremba p=53	21	0.316232	1.0278	Zaremba
+200	Zaremba p=53	30	0.246023	0.989899	Zaremba
+200	Zaremba p=53	34	0.214894	0.986302	Zaremba
+200	Zaremba p=53	40	0.195871	0.985148	Zaremba
+200	Zaremba p=53	55	0.155442	1.06199	Zaremba
+200	Zaremba p=53	60	0.145534	1.04814	Zaremba
+200	Zaremba p=53	75	0.113867	0.978874	Zaremba
+200	Zaremba p=53	89	0.0914765	0.998168	Zaremba
+200	Zaremba p=53	100	0.0832024	0.981082	Zaremba
+200	Zaremba p=53	200	0.0320599	0.80435	Zaremba
+200	golden angle 111.25°	5	0.785774	1	golden angle 111.25°
+200	golden angle 111.25°	8	0.575729	1	golden angle 111.25°
+200	golden angle 111.25°	10	0.507185	1	golden angle 111.25°
+200	golden angle 111.25°	13	0.419157	1	golden angle 111.25°
+200	golden angle 111.25°	20	0.324763	1	golden angle 111.25°
+200	golden angle 111.25°	21	0.307679	1	golden angle 111.25°
+200	golden angle 111.25°	30	0.248533	1	golden angle 111.25°
+200	golden angle 111.25°	34	0.217878	1	golden angle 111.25°
+200	golden angle 111.25°	40	0.198824	1	golden angle 111.25°
+200	golden angle 111.25°	55	0.14637	1	golden angle 111.25°
+200	golden angle 111.25°	60	0.138849	1	golden angle 111.25°
+200	golden angle 111.25°	75	0.116324	1	golden angle 111.25°
+200	golden angle 111.25°	89	0.0916444	1	golden angle 111.25°
+200	golden angle 111.25°	100	0.0848067	1	golden angle 111.25°
+200	golden angle 111.25°	200	0.0398581	1	golden angle 111.25°
+200	nearest-golden p_g=123	5	0.79465	1.0113	nearest-golden
+200	nearest-golden p_g=123	8	0.581724	1.01041	nearest-golden
+200	nearest-golden p_g=123	10	0.50282	0.991393	nearest-golden
+200	nearest-golden p_g=123	13	0.415771	0.991923	nearest-golden
+200	nearest-golden p_g=123	20	0.371808	1.14486	nearest-golden
+200	nearest-golden p_g=123	21	0.365696	1.18856	nearest-golden
+200	nearest-golden p_g=123	30	0.330631	1.33033	nearest-golden
+200	nearest-golden p_g=123	34	0.318422	1.46147	nearest-golden
+200	nearest-golden p_g=123	40	0.301846	1.51816	nearest-golden
+200	nearest-golden p_g=123	55	0.267927	1.83048	nearest-golden
+200	nearest-golden p_g=123	60	0.259291	1.86744	nearest-golden
+200	nearest-golden p_g=123	75	0.229148	1.96991	nearest-golden
+200	nearest-golden p_g=123	89	0.201384	2.19745	nearest-golden
+200	nearest-golden p_g=123	100	0.182038	2.1465	nearest-golden
+200	nearest-golden p_g=123	200	0.0321356	0.80625	nearest-golden
+200	sequential	5	1.766	2.24747	sequential
+200	sequential	8	1.65779	2.87945	sequential
+200	sequential	10	1.61525	3.18474	sequential
+200	sequential	13	1.62263	3.87118	sequential
+200	sequential	20	1.48932	4.58587	sequential
+200	sequential	21	1.51245	4.91568	sequential
+200	sequential	30	1.39312	5.60537	sequential
+200	sequential	34	1.41038	6.47323	sequential
+200	sequential	40	1.26583	6.36658	sequential
+200	sequential	55	1.09924	7.51002	sequential
+200	sequential	60	1.04655	7.5373	sequential
+200	sequential	75	0.942736	8.1044	sequential
+200	sequential	89	0.798091	8.70856	sequential
+200	sequential	100	0.730795	8.61718	sequential
+200	sequential	200	0.0320982	0.805313	sequential
+200	tiny golden ψ2 68.75°	5	0.816258	1.0388	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	8	0.588376	1.02197	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	10	0.522965	1.03111	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	13	0.430025	1.02593	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	20	0.326796	1.00626	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	21	0.312121	1.01444	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	30	0.248638	1.00042	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	34	0.220419	1.01166	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	40	0.200535	1.00861	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	55	0.147465	1.00748	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	60	0.139738	1.00641	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	75	0.11643	1.00091	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	89	0.0916423	0.999977	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	100	0.0845379	0.99683	tiny golden ψ2 68.75°
+200	tiny golden ψ2 68.75°	200	0.039682	0.995581	tiny golden ψ2 68.75°
+200	tiny golden ψ7 23.63°	5	0.955547	1.21606	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	8	0.576663	1.00162	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	10	0.517278	1.0199	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	13	0.432343	1.03146	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	20	0.323292	0.995473	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	21	0.312574	1.01591	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	30	0.246137	0.99036	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	34	0.222559	1.02148	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	40	0.190655	0.958914	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	55	0.149671	1.02256	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	60	0.1337	0.962914	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	75	0.113909	0.979236	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	89	0.0944311	1.03041	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	100	0.0795013	0.937441	tiny golden ψ7 23.63°
+200	tiny golden ψ7 23.63°	200	0.0397595	0.997526	tiny golden ψ7 23.63°
+256	RAGA 144/233 (nearest Fibonacci grid)	5	0.786067	1.00002	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	8	0.575945	0.999936	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	10	0.507102	0.999833	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	13	0.419412	0.999909	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	20	0.325308	1.00045	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	21	0.308227	1.00065	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	30	0.248795	1.00024	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	34	0.217922	0.999498	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	40	0.19907	1.00054	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	55	0.147219	1.00522	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	60	0.139481	1.00394	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	75	0.116247	0.999039	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	89	0.0907458	0.989165	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	100	0.0847605	0.998414	RAGA nearest Fibonacci grid
+256	RAGA 144/233 (nearest Fibonacci grid)	256	0.0268786	0.913786	RAGA nearest Fibonacci grid
+256	Zaremba p=75	5	0.809841	1.03026	Zaremba
+256	Zaremba p=75	8	0.597565	1.03747	Zaremba
+256	Zaremba p=75	10	0.519248	1.02378	Zaremba
+256	Zaremba p=75	13	0.448367	1.06894	Zaremba
+256	Zaremba p=75	20	0.328418	1.01001	Zaremba
+256	Zaremba p=75	21	0.320729	1.04123	Zaremba
+256	Zaremba p=75	30	0.252126	1.01363	Zaremba
+256	Zaremba p=75	34	0.225224	1.03299	Zaremba
+256	Zaremba p=75	40	0.192858	0.969324	Zaremba
+256	Zaremba p=75	55	0.146279	0.998803	Zaremba
+256	Zaremba p=75	60	0.133805	0.963086	Zaremba
+256	Zaremba p=75	75	0.11451	0.984106	Zaremba
+256	Zaremba p=75	89	0.0947665	1.03299	Zaremba
+256	Zaremba p=75	100	0.0779339	0.918001	Zaremba
+256	Zaremba p=75	256	0.0253049	0.860286	Zaremba
+256	golden angle 111.25°	5	0.786052	1	golden angle 111.25°
+256	golden angle 111.25°	8	0.575982	1	golden angle 111.25°
+256	golden angle 111.25°	10	0.507186	1	golden angle 111.25°
+256	golden angle 111.25°	13	0.41945	1	golden angle 111.25°
+256	golden angle 111.25°	20	0.325162	1	golden angle 111.25°
+256	golden angle 111.25°	21	0.308028	1	golden angle 111.25°
+256	golden angle 111.25°	30	0.248735	1	golden angle 111.25°
+256	golden angle 111.25°	34	0.218032	1	golden angle 111.25°
+256	golden angle 111.25°	40	0.198962	1	golden angle 111.25°
+256	golden angle 111.25°	55	0.146454	1	golden angle 111.25°
+256	golden angle 111.25°	60	0.138934	1	golden angle 111.25°
+256	golden angle 111.25°	75	0.116359	1	golden angle 111.25°
+256	golden angle 111.25°	89	0.0917398	1	golden angle 111.25°
+256	golden angle 111.25°	100	0.0848952	1	golden angle 111.25°
+256	golden angle 111.25°	256	0.0294146	1	golden angle 111.25°
+256	nearest-golden p_g=159	5	0.791413	1.00682	nearest-golden
+256	nearest-golden p_g=159	8	0.576235	1.00044	nearest-golden
+256	nearest-golden p_g=159	10	0.516896	1.01914	nearest-golden
+256	nearest-golden p_g=159	13	0.439159	1.04699	nearest-golden
+256	nearest-golden p_g=159	20	0.329076	1.01204	nearest-golden
+256	nearest-golden p_g=159	21	0.316622	1.0279	nearest-golden
+256	nearest-golden p_g=159	30	0.235209	0.94562	nearest-golden
+256	nearest-golden p_g=159	34	0.218997	1.00443	nearest-golden
+256	nearest-golden p_g=159	40	0.198227	0.996305	nearest-golden
+256	nearest-golden p_g=159	55	0.155002	1.05837	nearest-golden
+256	nearest-golden p_g=159	60	0.140974	1.01468	nearest-golden
+256	nearest-golden p_g=159	75	0.111361	0.957043	nearest-golden
+256	nearest-golden p_g=159	89	0.0915537	0.997971	nearest-golden
+256	nearest-golden p_g=159	100	0.0796072	0.937711	nearest-golden
+256	nearest-golden p_g=159	256	0.0253276	0.861055	nearest-golden
+256	sequential	5	1.83369	2.33278	sequential
+256	sequential	8	1.67464	2.90746	sequential
+256	sequential	10	1.65341	3.25997	sequential
+256	sequential	13	1.62585	3.87615	sequential
+256	sequential	20	1.53597	4.72371	sequential
+256	sequential	21	1.50285	4.87896	sequential
+256	sequential	30	1.43685	5.77663	sequential
+256	sequential	34	1.43775	6.59423	sequential
+256	sequential	40	1.3575	6.82291	sequential
+256	sequential	55	1.24076	8.47202	sequential
+256	sequential	60	1.18671	8.54159	sequential
+256	sequential	75	1.04479	8.97904	sequential
+256	sequential	89	0.993278	10.8271	sequential
+256	sequential	100	0.862842	10.1636	sequential
+256	sequential	256	0.0253087	0.860413	sequential
+256	tiny golden ψ2 68.75°	5	0.817138	1.03955	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	8	0.589426	1.02334	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	10	0.523723	1.0326	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	13	0.430383	1.02607	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	20	0.326831	1.00513	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	21	0.312128	1.01331	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	30	0.248548	0.999246	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	34	0.220468	1.01117	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	40	0.200557	1.00802	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	55	0.147525	1.00731	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	60	0.139782	1.00611	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	75	0.11644	1.0007	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	89	0.0917279	0.99987	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	100	0.0845957	0.996472	tiny golden ψ2 68.75°
+256	tiny golden ψ2 68.75°	256	0.0292407	0.994088	tiny golden ψ2 68.75°
+256	tiny golden ψ7 23.63°	5	0.95593	1.21612	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	8	0.576875	1.00155	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	10	0.517442	1.02022	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	13	0.432545	1.03122	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	20	0.323303	0.994281	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	21	0.312684	1.01512	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	30	0.246306	0.990236	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	34	0.222625	1.02107	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	40	0.190698	0.958468	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	55	0.149679	1.02202	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	60	0.133708	0.962389	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	75	0.113919	0.979033	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	89	0.0944573	1.02962	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	100	0.0795464	0.936995	tiny golden ψ7 23.63°
+256	tiny golden ψ7 23.63°	256	0.0283069	0.962344	tiny golden ψ7 23.63°
+360	RAGA 233/377 (nearest Fibonacci grid)	5	0.786077	0.999992	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	8	0.575633	1.00002	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	10	0.507075	1.00006	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	13	0.419357	1.00002	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	20	0.324883	0.999788	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	21	0.307809	0.999695	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	30	0.248715	0.999792	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	34	0.218012	1.00001	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	40	0.198885	0.99953	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	55	0.146113	0.997367	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	60	0.138658	0.997789	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	75	0.116338	0.999415	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	89	0.0919875	1.00274	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	100	0.0848386	0.999295	RAGA nearest Fibonacci grid
+360	RAGA 233/377 (nearest Fibonacci grid)	360	0.0223001	0.999427	RAGA nearest Fibonacci grid
+360	Zaremba p=157	5	0.830575	1.0566	Zaremba
+360	Zaremba p=157	8	0.588376	1.02216	Zaremba
+360	Zaremba p=157	10	0.514938	1.01556	Zaremba
+360	Zaremba p=157	13	0.439693	1.04852	Zaremba
+360	Zaremba p=157	20	0.32779	1.00873	Zaremba
+360	Zaremba p=157	21	0.315859	1.02584	Zaremba
+360	Zaremba p=157	30	0.24907	1.00122	Zaremba
+360	Zaremba p=157	34	0.223604	1.02566	Zaremba
+360	Zaremba p=157	40	0.189922	0.954486	Zaremba
+360	Zaremba p=157	55	0.153538	1.04805	Zaremba
+360	Zaremba p=157	60	0.145639	1.04802	Zaremba
+360	Zaremba p=157	75	0.120212	1.0327	Zaremba
+360	Zaremba p=157	89	0.0953041	1.03889	Zaremba
+360	Zaremba p=157	100	0.0818937	0.964608	Zaremba
+360	Zaremba p=157	360	0.0205733	0.922037	Zaremba
+360	golden angle 111.25°	5	0.786083	1	golden angle 111.25°
+360	golden angle 111.25°	8	0.575621	1	golden angle 111.25°
+360	golden angle 111.25°	10	0.507046	1	golden angle 111.25°
+360	golden angle 111.25°	13	0.419347	1	golden angle 111.25°
+360	golden angle 111.25°	20	0.324952	1	golden angle 111.25°
+360	golden angle 111.25°	21	0.307903	1	golden angle 111.25°
+360	golden angle 111.25°	30	0.248767	1	golden angle 111.25°
+360	golden angle 111.25°	34	0.218009	1	golden angle 111.25°
+360	golden angle 111.25°	40	0.198978	1	golden angle 111.25°
+360	golden angle 111.25°	55	0.146499	1	golden angle 111.25°
+360	golden angle 111.25°	60	0.138965	1	golden angle 111.25°
+360	golden angle 111.25°	75	0.116406	1	golden angle 111.25°
+360	golden angle 111.25°	89	0.0917366	1	golden angle 111.25°
+360	golden angle 111.25°	100	0.0848984	1	golden angle 111.25°
+360	golden angle 111.25°	360	0.0223129	1	golden angle 111.25°
+360	nearest-golden p_g=223	5	0.788173	1.00266	nearest-golden
+360	nearest-golden p_g=223	8	0.582693	1.01229	nearest-golden
+360	nearest-golden p_g=223	10	0.517698	1.02101	nearest-golden
+360	nearest-golden p_g=223	13	0.430506	1.02661	nearest-golden
+360	nearest-golden p_g=223	20	0.32421	0.997718	nearest-golden
+360	nearest-golden p_g=223	21	0.303854	0.986852	nearest-golden
+360	nearest-golden p_g=223	30	0.263095	1.0576	nearest-golden
+360	nearest-golden p_g=223	34	0.248805	1.14126	nearest-golden
+360	nearest-golden p_g=223	40	0.223629	1.12389	nearest-golden
+360	nearest-golden p_g=223	55	0.182828	1.24798	nearest-golden
+360	nearest-golden p_g=223	60	0.171549	1.23447	nearest-golden
+360	nearest-golden p_g=223	75	0.137482	1.18106	nearest-golden
+360	nearest-golden p_g=223	89	0.107377	1.17049	nearest-golden
+360	nearest-golden p_g=223	100	0.0883221	1.04033	nearest-golden
+360	nearest-golden p_g=223	360	0.0205579	0.921346	nearest-golden
+360	sequential	5	1.91859	2.4407	sequential
+360	sequential	8	1.7791	3.09075	sequential
+360	sequential	10	1.68892	3.33091	sequential
+360	sequential	13	1.6601	3.95878	sequential
+360	sequential	20	1.61881	4.9817	sequential
+360	sequential	21	1.63183	5.29982	sequential
+360	sequential	30	1.49449	6.00757	sequential
+360	sequential	34	1.47184	6.75127	sequential
+360	sequential	40	1.44928	7.28362	sequential
+360	sequential	55	1.3606	9.28748	sequential
+360	sequential	60	1.41619	10.1909	sequential
+360	sequential	75	1.24489	10.6945	sequential
+360	sequential	89	1.18008	12.8638	sequential
+360	sequential	100	1.06385	12.5309	sequential
+360	sequential	360	0.020555	0.921217	sequential
+360	tiny golden ψ2 68.75°	5	0.816475	1.03866	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	8	0.589107	1.02343	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	10	0.523633	1.03271	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	13	0.430459	1.0265	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	20	0.326828	1.00577	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	21	0.312068	1.01353	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	30	0.248558	0.999159	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	34	0.220406	1.01099	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	40	0.200498	1.00764	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	55	0.147546	1.00715	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	60	0.139809	1.00607	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	75	0.116495	1.00077	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	89	0.0916863	0.999452	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	100	0.0845602	0.996017	tiny golden ψ2 68.75°
+360	tiny golden ψ2 68.75°	360	0.0222905	0.998997	tiny golden ψ2 68.75°
+360	tiny golden ψ7 23.63°	5	0.955858	1.21598	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	8	0.576963	1.00233	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	10	0.517523	1.02066	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	13	0.432436	1.03121	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	20	0.323287	0.994876	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	21	0.312572	1.01517	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	30	0.246361	0.990329	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	34	0.222752	1.02176	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	40	0.190821	0.959005	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	55	0.149802	1.02255	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	60	0.133797	0.962811	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	75	0.114006	0.979382	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	89	0.0944907	1.03002	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	100	0.0795724	0.937266	tiny golden ψ7 23.63°
+360	tiny golden ψ7 23.63°	360	0.0230985	1.03521	tiny golden ψ7 23.63°
+400	RAGA 233/377 (nearest Fibonacci grid)	5	0.786765	0.999992	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	8	0.576266	1.00002	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	10	0.507544	1.00006	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	13	0.419608	1.00002	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	20	0.325143	0.999783	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	21	0.307963	0.999694	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	30	0.248747	0.999795	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	34	0.218083	1.00001	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	40	0.198896	0.999531	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	55	0.146079	0.997369	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	60	0.138619	0.997794	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	75	0.116259	0.999395	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	89	0.091962	1.00272	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	100	0.0848134	0.999281	RAGA nearest Fibonacci grid
+400	RAGA 233/377 (nearest Fibonacci grid)	400	0.0198196	0.96695	RAGA nearest Fibonacci grid
+400	Zaremba p=117	5	0.807193	1.02596	Zaremba
+400	Zaremba p=117	8	0.599552	1.04043	Zaremba
+400	Zaremba p=117	10	0.523666	1.03183	Zaremba
+400	Zaremba p=117	13	0.452689	1.07886	Zaremba
+400	Zaremba p=117	20	0.322274	0.99096	Zaremba
+400	Zaremba p=117	21	0.314006	1.01931	Zaremba
+400	Zaremba p=117	30	0.246534	0.990897	Zaremba
+400	Zaremba p=117	34	0.224526	1.02956	Zaremba
+400	Zaremba p=117	40	0.189967	0.954663	Zaremba
+400	Zaremba p=117	55	0.157044	1.07223	Zaremba
+400	Zaremba p=117	60	0.147033	1.05836	Zaremba
+400	Zaremba p=117	75	0.121901	1.0479	Zaremba
+400	Zaremba p=117	89	0.102837	1.1213	Zaremba
+400	Zaremba p=117	100	0.0862608	1.01633	Zaremba
+400	Zaremba p=117	400	0.0195688	0.954711	Zaremba
+400	golden angle 111.25°	5	0.786771	1	golden angle 111.25°
+400	golden angle 111.25°	8	0.576254	1	golden angle 111.25°
+400	golden angle 111.25°	10	0.507514	1	golden angle 111.25°
+400	golden angle 111.25°	13	0.4196	1	golden angle 111.25°
+400	golden angle 111.25°	20	0.325214	1	golden angle 111.25°
+400	golden angle 111.25°	21	0.308058	1	golden angle 111.25°
+400	golden angle 111.25°	30	0.248799	1	golden angle 111.25°
+400	golden angle 111.25°	34	0.218081	1	golden angle 111.25°
+400	golden angle 111.25°	40	0.198989	1	golden angle 111.25°
+400	golden angle 111.25°	55	0.146465	1	golden angle 111.25°
+400	golden angle 111.25°	60	0.138925	1	golden angle 111.25°
+400	golden angle 111.25°	75	0.116329	1	golden angle 111.25°
+400	golden angle 111.25°	89	0.0917127	1	golden angle 111.25°
+400	golden angle 111.25°	100	0.0848744	1	golden angle 111.25°
+400	golden angle 111.25°	400	0.020497	1	golden angle 111.25°
+400	nearest-golden p_g=247	5	0.786764	0.99999	nearest-golden
+400	nearest-golden p_g=247	8	0.57543	0.99857	nearest-golden
+400	nearest-golden p_g=247	10	0.507132	0.999248	nearest-golden
+400	nearest-golden p_g=247	13	0.41934	0.999379	nearest-golden
+400	nearest-golden p_g=247	20	0.331034	1.0179	nearest-golden
+400	nearest-golden p_g=247	21	0.314816	1.02194	nearest-golden
+400	nearest-golden p_g=247	30	0.247614	0.995239	nearest-golden
+400	nearest-golden p_g=247	34	0.215012	0.985929	nearest-golden
+400	nearest-golden p_g=247	40	0.203518	1.02276	nearest-golden
+400	nearest-golden p_g=247	55	0.178581	1.21928	nearest-golden
+400	nearest-golden p_g=247	60	0.171235	1.23257	nearest-golden
+400	nearest-golden p_g=247	75	0.148998	1.28084	nearest-golden
+400	nearest-golden p_g=247	89	0.131104	1.4295	nearest-golden
+400	nearest-golden p_g=247	100	0.117649	1.38615	nearest-golden
+400	nearest-golden p_g=247	400	0.0195694	0.954741	nearest-golden
+400	sequential	5	1.95321	2.48256	sequential
+400	sequential	8	1.82687	3.17026	sequential
+400	sequential	10	1.71557	3.38033	sequential
+400	sequential	13	1.68012	4.0041	sequential
+400	sequential	20	1.6173	4.97302	sequential
+400	sequential	21	1.6002	5.19448	sequential
+400	sequential	30	1.54026	6.19078	sequential
+400	sequential	34	1.4954	6.85711	sequential
+400	sequential	40	1.50168	7.54656	sequential
+400	sequential	55	1.39568	9.5291	sequential
+400	sequential	60	1.36391	9.81763	sequential
+400	sequential	75	1.27874	10.9924	sequential
+400	sequential	89	1.18421	12.9122	sequential
+400	sequential	100	1.18683	13.9834	sequential
+400	sequential	400	0.0195495	0.953772	sequential
+400	tiny golden ψ2 68.75°	5	0.817582	1.03916	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	8	0.589325	1.02268	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	10	0.523702	1.0319	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	13	0.430383	1.0257	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	20	0.326976	1.00542	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	21	0.312297	1.01376	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	30	0.248686	0.999549	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	34	0.220534	1.01125	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	40	0.200572	1.00796	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	55	0.147505	1.0071	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	60	0.139774	1.00611	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	75	0.116435	1.00091	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	89	0.0917125	0.999998	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	100	0.0845869	0.996612	tiny golden ψ2 68.75°
+400	tiny golden ψ2 68.75°	400	0.0205023	1.00026	tiny golden ψ2 68.75°
+400	tiny golden ψ7 23.63°	5	0.955616	1.21461	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	8	0.576997	1.00129	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	10	0.517593	1.01986	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	13	0.432552	1.03087	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	20	0.323367	0.994321	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	21	0.312721	1.01514	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	30	0.246295	0.989937	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	34	0.222629	1.02086	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	40	0.190701	0.958351	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	55	0.14971	1.02216	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	60	0.133761	0.962828	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	75	0.113963	0.979662	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	89	0.0944605	1.02996	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	100	0.0795909	0.937749	tiny golden ψ7 23.63°
+400	tiny golden ψ7 23.63°	400	0.020774	1.01351	tiny golden ψ7 23.63°
+512	RAGA 377/610 (nearest Fibonacci grid)	5	0.786126	1	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	8	0.57579	0.999993	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	10	0.507141	0.999978	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	13	0.419186	0.999991	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	20	0.324967	1.00008	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	21	0.307906	1.00011	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	30	0.248712	1.00006	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	34	0.218051	0.999972	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	40	0.198999	1.00014	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	55	0.146642	1.00092	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	60	0.139093	1.00075	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	75	0.116452	1.00012	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	89	0.0916722	0.998836	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	100	0.0849711	1.00018	RAGA nearest Fibonacci grid
+512	RAGA 377/610 (nearest Fibonacci grid)	512	0.0189292	1.01486	RAGA nearest Fibonacci grid
+512	Zaremba p=149	5	0.799909	1.01754	Zaremba
+512	Zaremba p=149	8	0.592751	1.02945	Zaremba
+512	Zaremba p=149	10	0.526431	1.03801	Zaremba
+512	Zaremba p=149	13	0.448522	1.06997	Zaremba
+512	Zaremba p=149	20	0.331201	1.01926	Zaremba
+512	Zaremba p=149	21	0.320098	1.03971	Zaremba
+512	Zaremba p=149	30	0.241959	0.972912	Zaremba
+512	Zaremba p=149	34	0.22536	1.03349	Zaremba
+512	Zaremba p=149	40	0.20298	1.02015	Zaremba
+512	Zaremba p=149	55	0.142687	0.973926	Zaremba
+512	Zaremba p=149	60	0.136534	0.982341	Zaremba
+512	Zaremba p=149	75	0.116827	1.00335	Zaremba
+512	Zaremba p=149	89	0.10333	1.12586	Zaremba
+512	Zaremba p=149	100	0.093312	1.09836	Zaremba
+512	Zaremba p=149	512	0.0175274	0.939704	Zaremba
+512	golden angle 111.25°	5	0.786124	1	golden angle 111.25°
+512	golden angle 111.25°	8	0.575794	1	golden angle 111.25°
+512	golden angle 111.25°	10	0.507152	1	golden angle 111.25°
+512	golden angle 111.25°	13	0.41919	1	golden angle 111.25°
+512	golden angle 111.25°	20	0.324942	1	golden angle 111.25°
+512	golden angle 111.25°	21	0.307872	1	golden angle 111.25°
+512	golden angle 111.25°	30	0.248696	1	golden angle 111.25°
+512	golden angle 111.25°	34	0.218057	1	golden angle 111.25°
+512	golden angle 111.25°	40	0.198971	1	golden angle 111.25°
+512	golden angle 111.25°	55	0.146507	1	golden angle 111.25°
+512	golden angle 111.25°	60	0.138989	1	golden angle 111.25°
+512	golden angle 111.25°	75	0.116438	1	golden angle 111.25°
+512	golden angle 111.25°	89	0.0917791	1	golden angle 111.25°
+512	golden angle 111.25°	100	0.0849556	1	golden angle 111.25°
+512	golden angle 111.25°	512	0.0186521	1	golden angle 111.25°
+512	nearest-golden p_g=317	5	0.788103	1.00252	nearest-golden
+512	nearest-golden p_g=317	8	0.581162	1.00932	nearest-golden
+512	nearest-golden p_g=317	10	0.514486	1.01446	nearest-golden
+512	nearest-golden p_g=317	13	0.424512	1.0127	nearest-golden
+512	nearest-golden p_g=317	20	0.319133	0.982121	nearest-golden
+512	nearest-golden p_g=317	21	0.302021	0.980994	nearest-golden
+512	nearest-golden p_g=317	30	0.290413	1.16774	nearest-golden
+512	nearest-golden p_g=317	34	0.286194	1.31248	nearest-golden
+512	nearest-golden p_g=317	40	0.279086	1.40265	nearest-golden
+512	nearest-golden p_g=317	55	0.262587	1.79232	nearest-golden
+512	nearest-golden p_g=317	60	0.257262	1.85096	nearest-golden
+512	nearest-golden p_g=317	75	0.241318	2.07251	nearest-golden
+512	nearest-golden p_g=317	89	0.228162	2.486	nearest-golden
+512	nearest-golden p_g=317	100	0.218454	2.57139	nearest-golden
+512	nearest-golden p_g=317	512	0.0175292	0.9398	nearest-golden
+512	sequential	5	2.01908	2.5684	sequential
+512	sequential	8	1.87442	3.25536	sequential
+512	sequential	10	1.82578	3.60006	sequential
+512	sequential	13	1.69883	4.05265	sequential
+512	sequential	20	1.6223	4.99257	sequential
+512	sequential	21	1.60643	5.21786	sequential
+512	sequential	30	1.62295	6.52583	sequential
+512	sequential	34	1.58025	7.24699	sequential
+512	sequential	40	1.51986	7.63861	sequential
+512	sequential	55	1.46916	10.0279	sequential
+512	sequential	60	1.43848	10.3496	sequential
+512	sequential	75	1.39635	11.9922	sequential
+512	sequential	89	1.34348	14.6382	sequential
+512	sequential	100	1.27848	15.0488	sequential
+512	sequential	512	0.0175223	0.939429	sequential
+512	tiny golden ψ2 68.75°	5	0.817671	1.04013	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	8	0.589351	1.02354	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	10	0.523638	1.03251	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	13	0.430445	1.02685	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	20	0.326964	1.00622	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	21	0.312261	1.01425	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	30	0.248712	1.00006	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	34	0.220527	1.01133	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	40	0.200562	1.008	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	55	0.14748	1.00664	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	60	0.139731	1.00534	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	75	0.116405	0.999719	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	89	0.0916865	0.998991	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	100	0.0845441	0.995156	tiny golden ψ2 68.75°
+512	tiny golden ψ2 68.75°	512	0.0186085	0.997666	tiny golden ψ2 68.75°
+512	tiny golden ψ7 23.63°	5	0.957172	1.21758	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	8	0.577206	1.00245	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	10	0.517548	1.0205	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	13	0.432563	1.0319	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	20	0.323374	0.995174	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	21	0.312733	1.01579	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	30	0.246233	0.990095	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	34	0.222615	1.02091	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	40	0.190585	0.957855	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	55	0.149564	1.02087	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	60	0.133621	0.961377	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	75	0.113854	0.97781	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	89	0.094363	1.02815	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	100	0.0795092	0.935891	tiny golden ψ7 23.63°
+512	tiny golden ψ7 23.63°	512	0.0183835	0.985602	tiny golden ψ7 23.63°

@@ -1,0 +1,33 @@
+{
+ "H5": {
+  "echo_centroid": 179.95067734035052,
+  "rows": 24,
+  "fib_mean_resid": 0.006620416800827611,
+  "nonfib_mean_resid": 2.220446049250313e-16,
+  "fib_two_gap": true,
+  "nonfib_three_gap_fraction": 1.0,
+  "spearman_resid_vs_normgap": -0.2504347826086956,
+  "fit_slope": 0.10478953019065702
+ },
+ "H6_flags": {
+  "0": 16382,
+  "64": 1,
+  "16785536": 1
+ },
+ "H6": {
+  "n_lines": 128,
+  "increment_deg_median": 137.5077710034228,
+  "increment_deg_unique": [
+   137.51
+  ],
+  "acquired_M": 2.298901314238848,
+  "golden_M_same_count": 1.8731887901944257,
+  "zaremba_p": 47,
+  "zaremba_M": 1.9844,
+  "acq_per_line_unique": [
+   127,
+   128
+  ],
+  "radius_unique_count": 263
+ }
+}

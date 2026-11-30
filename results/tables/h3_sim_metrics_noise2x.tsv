@@ -1,0 +1,4096 @@
+N	ordering	w	draw	NRMSE
+64	Zaremba p=19	5	0	1.21364
+64	Zaremba p=19	5	1	1.23296
+64	Zaremba p=19	5	2	1.21689
+64	Zaremba p=19	5	3	1.22918
+64	Zaremba p=19	5	4	1.20901
+64	Zaremba p=19	8	0	0.851904
+64	Zaremba p=19	8	1	0.863032
+64	Zaremba p=19	8	2	0.852326
+64	Zaremba p=19	8	3	0.860051
+64	Zaremba p=19	8	4	0.850844
+64	Zaremba p=19	10	0	0.719764
+64	Zaremba p=19	10	1	0.726241
+64	Zaremba p=19	10	2	0.717087
+64	Zaremba p=19	10	3	0.724182
+64	Zaremba p=19	10	4	0.719413
+64	Zaremba p=19	13	0	0.625023
+64	Zaremba p=19	13	1	0.629238
+64	Zaremba p=19	13	2	0.621161
+64	Zaremba p=19	13	3	0.628453
+64	Zaremba p=19	13	4	0.626637
+64	Zaremba p=19	20	0	0.444405
+64	Zaremba p=19	20	1	0.446578
+64	Zaremba p=19	20	2	0.442963
+64	Zaremba p=19	20	3	0.446367
+64	Zaremba p=19	20	4	0.445586
+64	Zaremba p=19	21	0	0.430179
+64	Zaremba p=19	21	1	0.432673
+64	Zaremba p=19	21	2	0.429448
+64	Zaremba p=19	21	3	0.432208
+64	Zaremba p=19	21	4	0.431013
+64	Zaremba p=19	30	0	0.327488
+64	Zaremba p=19	30	1	0.327856
+64	Zaremba p=19	30	2	0.325755
+64	Zaremba p=19	30	3	0.329016
+64	Zaremba p=19	30	4	0.327713
+64	Zaremba p=19	34	0	0.299714
+64	Zaremba p=19	34	1	0.29992
+64	Zaremba p=19	34	2	0.299028
+64	Zaremba p=19	34	3	0.30122
+64	Zaremba p=19	34	4	0.299798
+64	Zaremba p=19	40	0	0.266267
+64	Zaremba p=19	40	1	0.265772
+64	Zaremba p=19	40	2	0.265245
+64	Zaremba p=19	40	3	0.26709
+64	Zaremba p=19	40	4	0.265588
+64	Zaremba p=19	55	0	0.207859
+64	Zaremba p=19	55	1	0.206415
+64	Zaremba p=19	55	2	0.207124
+64	Zaremba p=19	55	3	0.207682
+64	Zaremba p=19	55	4	0.206524
+64	Zaremba p=19	60	0	0.18895
+64	Zaremba p=19	60	1	0.187727
+64	Zaremba p=19	60	2	0.188417
+64	Zaremba p=19	60	3	0.189027
+64	Zaremba p=19	60	4	0.188109
+64	Zaremba p=19	64	0	0.174058
+64	Zaremba p=19	64	1	0.173245
+64	Zaremba p=19	64	2	0.173649
+64	Zaremba p=19	64	3	0.174117
+64	Zaremba p=19	64	4	0.173317
+64	golden angle 111.25°	5	0	1.18235
+64	golden angle 111.25°	5	1	1.20491
+64	golden angle 111.25°	5	2	1.18223
+64	golden angle 111.25°	5	3	1.18932
+64	golden angle 111.25°	5	4	1.18369
+64	golden angle 111.25°	8	0	0.845715
+64	golden angle 111.25°	8	1	0.858293
+64	golden angle 111.25°	8	2	0.847138
+64	golden angle 111.25°	8	3	0.857386
+64	golden angle 111.25°	8	4	0.846591
+64	golden angle 111.25°	10	0	0.734292
+64	golden angle 111.25°	10	1	0.746261
+64	golden angle 111.25°	10	2	0.738838
+64	golden angle 111.25°	10	3	0.748182
+64	golden angle 111.25°	10	4	0.73766
+64	golden angle 111.25°	13	0	0.593522
+64	golden angle 111.25°	13	1	0.599049
+64	golden angle 111.25°	13	2	0.594635
+64	golden angle 111.25°	13	3	0.602564
+64	golden angle 111.25°	13	4	0.593936
+64	golden angle 111.25°	20	0	0.446081
+64	golden angle 111.25°	20	1	0.449169
+64	golden angle 111.25°	20	2	0.446498
+64	golden angle 111.25°	20	3	0.4504
+64	golden angle 111.25°	20	4	0.444098
+64	golden angle 111.25°	21	0	0.422762
+64	golden angle 111.25°	21	1	0.426259
+64	golden angle 111.25°	21	2	0.422757
+64	golden angle 111.25°	21	3	0.426896
+64	golden angle 111.25°	21	4	0.422025
+64	golden angle 111.25°	30	0	0.33577
+64	golden angle 111.25°	30	1	0.337844
+64	golden angle 111.25°	30	2	0.335312
+64	golden angle 111.25°	30	3	0.338268
+64	golden angle 111.25°	30	4	0.334842
+64	golden angle 111.25°	34	0	0.294415
+64	golden angle 111.25°	34	1	0.297099
+64	golden angle 111.25°	34	2	0.295546
+64	golden angle 111.25°	34	3	0.297415
+64	golden angle 111.25°	34	4	0.294453
+64	golden angle 111.25°	40	0	0.268006
+64	golden angle 111.25°	40	1	0.269839
+64	golden angle 111.25°	40	2	0.268886
+64	golden angle 111.25°	40	3	0.270818
+64	golden angle 111.25°	40	4	0.268021
+64	golden angle 111.25°	55	0	0.202058
+64	golden angle 111.25°	55	1	0.202651
+64	golden angle 111.25°	55	2	0.20252
+64	golden angle 111.25°	55	3	0.203767
+64	golden angle 111.25°	55	4	0.202138
+64	golden angle 111.25°	60	0	0.192255
+64	golden angle 111.25°	60	1	0.192542
+64	golden angle 111.25°	60	2	0.192833
+64	golden angle 111.25°	60	3	0.193961
+64	golden angle 111.25°	60	4	0.192304
+64	golden angle 111.25°	64	0	0.184982
+64	golden angle 111.25°	64	1	0.185043
+64	golden angle 111.25°	64	2	0.185302
+64	golden angle 111.25°	64	3	0.186192
+64	golden angle 111.25°	64	4	0.185002
+64	tiny golden ψ2 68.75°	5	0	1.21028
+64	tiny golden ψ2 68.75°	5	1	1.22815
+64	tiny golden ψ2 68.75°	5	2	1.21089
+64	tiny golden ψ2 68.75°	5	3	1.2167
+64	tiny golden ψ2 68.75°	5	4	1.20922
+64	tiny golden ψ2 68.75°	8	0	0.856914
+64	tiny golden ψ2 68.75°	8	1	0.870347
+64	tiny golden ψ2 68.75°	8	2	0.861426
+64	tiny golden ψ2 68.75°	8	3	0.866235
+64	tiny golden ψ2 68.75°	8	4	0.861862
+64	tiny golden ψ2 68.75°	10	0	0.748199
+64	tiny golden ψ2 68.75°	10	1	0.761052
+64	tiny golden ψ2 68.75°	10	2	0.755838
+64	tiny golden ψ2 68.75°	10	3	0.759504
+64	tiny golden ψ2 68.75°	10	4	0.756459
+64	tiny golden ψ2 68.75°	13	0	0.602279
+64	tiny golden ψ2 68.75°	13	1	0.610295
+64	tiny golden ψ2 68.75°	13	2	0.605451
+64	tiny golden ψ2 68.75°	13	3	0.60934
+64	tiny golden ψ2 68.75°	13	4	0.607321
+64	tiny golden ψ2 68.75°	20	0	0.446879
+64	tiny golden ψ2 68.75°	20	1	0.451562
+64	tiny golden ψ2 68.75°	20	2	0.449467
+64	tiny golden ψ2 68.75°	20	3	0.450903
+64	tiny golden ψ2 68.75°	20	4	0.448028
+64	tiny golden ψ2 68.75°	21	0	0.426064
+64	tiny golden ψ2 68.75°	21	1	0.429762
+64	tiny golden ψ2 68.75°	21	2	0.427033
+64	tiny golden ψ2 68.75°	21	3	0.428354
+64	tiny golden ψ2 68.75°	21	4	0.426618
+64	tiny golden ψ2 68.75°	30	0	0.336012
+64	tiny golden ψ2 68.75°	30	1	0.338169
+64	tiny golden ψ2 68.75°	30	2	0.335999
+64	tiny golden ψ2 68.75°	30	3	0.336605
+64	tiny golden ψ2 68.75°	30	4	0.335136
+64	tiny golden ψ2 68.75°	34	0	0.296688
+64	tiny golden ψ2 68.75°	34	1	0.298849
+64	tiny golden ψ2 68.75°	34	2	0.2979
+64	tiny golden ψ2 68.75°	34	3	0.297841
+64	tiny golden ψ2 68.75°	34	4	0.296708
+64	tiny golden ψ2 68.75°	40	0	0.269619
+64	tiny golden ψ2 68.75°	40	1	0.271254
+64	tiny golden ψ2 68.75°	40	2	0.270607
+64	tiny golden ψ2 68.75°	40	3	0.270727
+64	tiny golden ψ2 68.75°	40	4	0.269767
+64	tiny golden ψ2 68.75°	55	0	0.202509
+64	tiny golden ψ2 68.75°	55	1	0.20369
+64	tiny golden ψ2 68.75°	55	2	0.203629
+64	tiny golden ψ2 68.75°	55	3	0.203152
+64	tiny golden ψ2 68.75°	55	4	0.203157
+64	tiny golden ψ2 68.75°	60	0	0.192496
+64	tiny golden ψ2 68.75°	60	1	0.19321
+64	tiny golden ψ2 68.75°	60	2	0.193617
+64	tiny golden ψ2 68.75°	60	3	0.1931
+64	tiny golden ψ2 68.75°	60	4	0.193149
+64	tiny golden ψ2 68.75°	64	0	0.184482
+64	tiny golden ψ2 68.75°	64	1	0.185016
+64	tiny golden ψ2 68.75°	64	2	0.185403
+64	tiny golden ψ2 68.75°	64	3	0.184926
+64	tiny golden ψ2 68.75°	64	4	0.184888
+64	tiny golden ψ7 23.63°	5	0	1.39068
+64	tiny golden ψ7 23.63°	5	1	1.40102
+64	tiny golden ψ7 23.63°	5	2	1.38537
+64	tiny golden ψ7 23.63°	5	3	1.39051
+64	tiny golden ψ7 23.63°	5	4	1.38767
+64	tiny golden ψ7 23.63°	8	0	0.848721
+64	tiny golden ψ7 23.63°	8	1	0.859433
+64	tiny golden ψ7 23.63°	8	2	0.846589
+64	tiny golden ψ7 23.63°	8	3	0.855174
+64	tiny golden ψ7 23.63°	8	4	0.846809
+64	tiny golden ψ7 23.63°	10	0	0.757253
+64	tiny golden ψ7 23.63°	10	1	0.767215
+64	tiny golden ψ7 23.63°	10	2	0.755292
+64	tiny golden ψ7 23.63°	10	3	0.763333
+64	tiny golden ψ7 23.63°	10	4	0.757244
+64	tiny golden ψ7 23.63°	13	0	0.620541
+64	tiny golden ψ7 23.63°	13	1	0.626388
+64	tiny golden ψ7 23.63°	13	2	0.617496
+64	tiny golden ψ7 23.63°	13	3	0.626633
+64	tiny golden ψ7 23.63°	13	4	0.621017
+64	tiny golden ψ7 23.63°	20	0	0.44713
+64	tiny golden ψ7 23.63°	20	1	0.450775
+64	tiny golden ψ7 23.63°	20	2	0.446496
+64	tiny golden ψ7 23.63°	20	3	0.451317
+64	tiny golden ψ7 23.63°	20	4	0.447324
+64	tiny golden ψ7 23.63°	21	0	0.431362
+64	tiny golden ψ7 23.63°	21	1	0.434015
+64	tiny golden ψ7 23.63°	21	2	0.429958
+64	tiny golden ψ7 23.63°	21	3	0.434721
+64	tiny golden ψ7 23.63°	21	4	0.430733
+64	tiny golden ψ7 23.63°	30	0	0.335175
+64	tiny golden ψ7 23.63°	30	1	0.336336
+64	tiny golden ψ7 23.63°	30	2	0.334702
+64	tiny golden ψ7 23.63°	30	3	0.336493
+64	tiny golden ψ7 23.63°	30	4	0.33452
+64	tiny golden ψ7 23.63°	34	0	0.302225
+64	tiny golden ψ7 23.63°	34	1	0.303692
+64	tiny golden ψ7 23.63°	34	2	0.302824
+64	tiny golden ψ7 23.63°	34	3	0.303724
+64	tiny golden ψ7 23.63°	34	4	0.302595
+64	tiny golden ψ7 23.63°	40	0	0.260802
+64	tiny golden ψ7 23.63°	40	1	0.262079
+64	tiny golden ψ7 23.63°	40	2	0.260983
+64	tiny golden ψ7 23.63°	40	3	0.261352
+64	tiny golden ψ7 23.63°	40	4	0.261076
+64	tiny golden ψ7 23.63°	55	0	0.206719
+64	tiny golden ψ7 23.63°	55	1	0.20733
+64	tiny golden ψ7 23.63°	55	2	0.206906
+64	tiny golden ψ7 23.63°	55	3	0.207144
+64	tiny golden ψ7 23.63°	55	4	0.207338
+64	tiny golden ψ7 23.63°	60	0	0.187152
+64	tiny golden ψ7 23.63°	60	1	0.188089
+64	tiny golden ψ7 23.63°	60	2	0.187576
+64	tiny golden ψ7 23.63°	60	3	0.187894
+64	tiny golden ψ7 23.63°	60	4	0.188174
+64	tiny golden ψ7 23.63°	64	0	0.17886
+64	tiny golden ψ7 23.63°	64	1	0.179702
+64	tiny golden ψ7 23.63°	64	2	0.179211
+64	tiny golden ψ7 23.63°	64	3	0.179657
+64	tiny golden ψ7 23.63°	64	4	0.179922
+64	RAGA 34/55 (nearest Fibonacci grid)	5	0	1.1821
+64	RAGA 34/55 (nearest Fibonacci grid)	5	1	1.20467
+64	RAGA 34/55 (nearest Fibonacci grid)	5	2	1.18091
+64	RAGA 34/55 (nearest Fibonacci grid)	5	3	1.18889
+64	RAGA 34/55 (nearest Fibonacci grid)	5	4	1.18316
+64	RAGA 34/55 (nearest Fibonacci grid)	8	0	0.845699
+64	RAGA 34/55 (nearest Fibonacci grid)	8	1	0.858379
+64	RAGA 34/55 (nearest Fibonacci grid)	8	2	0.846304
+64	RAGA 34/55 (nearest Fibonacci grid)	8	3	0.857494
+64	RAGA 34/55 (nearest Fibonacci grid)	8	4	0.846527
+64	RAGA 34/55 (nearest Fibonacci grid)	10	0	0.734625
+64	RAGA 34/55 (nearest Fibonacci grid)	10	1	0.7473
+64	RAGA 34/55 (nearest Fibonacci grid)	10	2	0.73841
+64	RAGA 34/55 (nearest Fibonacci grid)	10	3	0.748742
+64	RAGA 34/55 (nearest Fibonacci grid)	10	4	0.738277
+64	RAGA 34/55 (nearest Fibonacci grid)	13	0	0.592208
+64	RAGA 34/55 (nearest Fibonacci grid)	13	1	0.59832
+64	RAGA 34/55 (nearest Fibonacci grid)	13	2	0.593329
+64	RAGA 34/55 (nearest Fibonacci grid)	13	3	0.601784
+64	RAGA 34/55 (nearest Fibonacci grid)	13	4	0.593269
+64	RAGA 34/55 (nearest Fibonacci grid)	20	0	0.44124
+64	RAGA 34/55 (nearest Fibonacci grid)	20	1	0.444794
+64	RAGA 34/55 (nearest Fibonacci grid)	20	2	0.442477
+64	RAGA 34/55 (nearest Fibonacci grid)	20	3	0.445758
+64	RAGA 34/55 (nearest Fibonacci grid)	20	4	0.43977
+64	RAGA 34/55 (nearest Fibonacci grid)	21	0	0.417976
+64	RAGA 34/55 (nearest Fibonacci grid)	21	1	0.421494
+64	RAGA 34/55 (nearest Fibonacci grid)	21	2	0.418441
+64	RAGA 34/55 (nearest Fibonacci grid)	21	3	0.421804
+64	RAGA 34/55 (nearest Fibonacci grid)	21	4	0.417095
+64	RAGA 34/55 (nearest Fibonacci grid)	30	0	0.335081
+64	RAGA 34/55 (nearest Fibonacci grid)	30	1	0.337426
+64	RAGA 34/55 (nearest Fibonacci grid)	30	2	0.334986
+64	RAGA 34/55 (nearest Fibonacci grid)	30	3	0.337095
+64	RAGA 34/55 (nearest Fibonacci grid)	30	4	0.333427
+64	RAGA 34/55 (nearest Fibonacci grid)	34	0	0.296538
+64	RAGA 34/55 (nearest Fibonacci grid)	34	1	0.298911
+64	RAGA 34/55 (nearest Fibonacci grid)	34	2	0.297564
+64	RAGA 34/55 (nearest Fibonacci grid)	34	3	0.298793
+64	RAGA 34/55 (nearest Fibonacci grid)	34	4	0.295611
+64	RAGA 34/55 (nearest Fibonacci grid)	40	0	0.266423
+64	RAGA 34/55 (nearest Fibonacci grid)	40	1	0.268203
+64	RAGA 34/55 (nearest Fibonacci grid)	40	2	0.267433
+64	RAGA 34/55 (nearest Fibonacci grid)	40	3	0.268645
+64	RAGA 34/55 (nearest Fibonacci grid)	40	4	0.265769
+64	RAGA 34/55 (nearest Fibonacci grid)	55	0	0.19688
+64	RAGA 34/55 (nearest Fibonacci grid)	55	1	0.198375
+64	RAGA 34/55 (nearest Fibonacci grid)	55	2	0.197819
+64	RAGA 34/55 (nearest Fibonacci grid)	55	3	0.198303
+64	RAGA 34/55 (nearest Fibonacci grid)	55	4	0.196581
+64	RAGA 34/55 (nearest Fibonacci grid)	60	0	0.19323
+64	RAGA 34/55 (nearest Fibonacci grid)	60	1	0.194295
+64	RAGA 34/55 (nearest Fibonacci grid)	60	2	0.194057
+64	RAGA 34/55 (nearest Fibonacci grid)	60	3	0.194424
+64	RAGA 34/55 (nearest Fibonacci grid)	60	4	0.192893
+64	RAGA 34/55 (nearest Fibonacci grid)	64	0	0.190245
+64	RAGA 34/55 (nearest Fibonacci grid)	64	1	0.191261
+64	RAGA 34/55 (nearest Fibonacci grid)	64	2	0.190867
+64	RAGA 34/55 (nearest Fibonacci grid)	64	3	0.191092
+64	RAGA 34/55 (nearest Fibonacci grid)	64	4	0.189912
+64	sequential	5	0	2.22809
+64	sequential	5	1	2.2395
+64	sequential	5	2	2.21945
+64	sequential	5	3	2.23687
+64	sequential	5	4	2.23707
+64	sequential	8	0	2.05519
+64	sequential	8	1	2.05238
+64	sequential	8	2	2.0561
+64	sequential	8	3	2.07332
+64	sequential	8	4	2.04229
+64	sequential	10	0	2.00511
+64	sequential	10	1	1.98402
+64	sequential	10	2	2.01058
+64	sequential	10	3	2.02467
+64	sequential	10	4	1.99308
+64	sequential	13	0	1.83104
+64	sequential	13	1	1.83041
+64	sequential	13	2	1.81843
+64	sequential	13	3	1.83381
+64	sequential	13	4	1.82452
+64	sequential	20	0	1.50966
+64	sequential	20	1	1.51021
+64	sequential	20	2	1.50962
+64	sequential	20	3	1.51217
+64	sequential	20	4	1.52368
+64	sequential	21	0	1.47732
+64	sequential	21	1	1.46664
+64	sequential	21	2	1.46306
+64	sequential	21	3	1.48827
+64	sequential	21	4	1.47047
+64	sequential	30	0	1.11429
+64	sequential	30	1	1.1075
+64	sequential	30	2	1.10545
+64	sequential	30	3	1.10795
+64	sequential	30	4	1.10974
+64	sequential	34	0	1.00638
+64	sequential	34	1	1.00405
+64	sequential	34	2	1.00432
+64	sequential	34	3	1.00818
+64	sequential	34	4	1.0015
+64	sequential	40	0	0.741986
+64	sequential	40	1	0.748384
+64	sequential	40	2	0.74433
+64	sequential	40	3	0.745133
+64	sequential	40	4	0.746488
+64	sequential	55	0	0.304419
+64	sequential	55	1	0.303344
+64	sequential	55	2	0.304309
+64	sequential	55	3	0.307067
+64	sequential	55	4	0.304262
+64	sequential	60	0	0.211593
+64	sequential	60	1	0.21092
+64	sequential	60	2	0.211968
+64	sequential	60	3	0.211636
+64	sequential	60	4	0.211741
+64	sequential	64	0	0.173337
+64	sequential	64	1	0.173253
+64	sequential	64	2	0.173231
+64	sequential	64	3	0.174033
+64	sequential	64	4	0.173115
+64	nearest-golden p_g=39	5	0	1.18395
+64	nearest-golden p_g=39	5	1	1.19528
+64	nearest-golden p_g=39	5	2	1.19028
+64	nearest-golden p_g=39	5	3	1.18906
+64	nearest-golden p_g=39	5	4	1.1833
+64	nearest-golden p_g=39	8	0	0.879446
+64	nearest-golden p_g=39	8	1	0.885981
+64	nearest-golden p_g=39	8	2	0.881023
+64	nearest-golden p_g=39	8	3	0.88365
+64	nearest-golden p_g=39	8	4	0.878528
+64	nearest-golden p_g=39	10	0	0.730417
+64	nearest-golden p_g=39	10	1	0.738144
+64	nearest-golden p_g=39	10	2	0.734334
+64	nearest-golden p_g=39	10	3	0.737343
+64	nearest-golden p_g=39	10	4	0.733272
+64	nearest-golden p_g=39	13	0	0.614162
+64	nearest-golden p_g=39	13	1	0.618212
+64	nearest-golden p_g=39	13	2	0.614966
+64	nearest-golden p_g=39	13	3	0.618109
+64	nearest-golden p_g=39	13	4	0.615261
+64	nearest-golden p_g=39	20	0	0.443498
+64	nearest-golden p_g=39	20	1	0.445284
+64	nearest-golden p_g=39	20	2	0.44346
+64	nearest-golden p_g=39	20	3	0.444742
+64	nearest-golden p_g=39	20	4	0.443463
+64	nearest-golden p_g=39	21	0	0.427169
+64	nearest-golden p_g=39	21	1	0.428174
+64	nearest-golden p_g=39	21	2	0.425876
+64	nearest-golden p_g=39	21	3	0.428408
+64	nearest-golden p_g=39	21	4	0.426197
+64	nearest-golden p_g=39	30	0	0.341222
+64	nearest-golden p_g=39	30	1	0.340742
+64	nearest-golden p_g=39	30	2	0.339605
+64	nearest-golden p_g=39	30	3	0.341575
+64	nearest-golden p_g=39	30	4	0.339268
+64	nearest-golden p_g=39	34	0	0.312219
+64	nearest-golden p_g=39	34	1	0.311247
+64	nearest-golden p_g=39	34	2	0.310063
+64	nearest-golden p_g=39	34	3	0.31139
+64	nearest-golden p_g=39	34	4	0.309993
+64	nearest-golden p_g=39	40	0	0.265142
+64	nearest-golden p_g=39	40	1	0.263997
+64	nearest-golden p_g=39	40	2	0.263622
+64	nearest-golden p_g=39	40	3	0.263936
+64	nearest-golden p_g=39	40	4	0.263109
+64	nearest-golden p_g=39	55	0	0.208098
+64	nearest-golden p_g=39	55	1	0.207045
+64	nearest-golden p_g=39	55	2	0.207506
+64	nearest-golden p_g=39	55	3	0.207105
+64	nearest-golden p_g=39	55	4	0.206225
+64	nearest-golden p_g=39	60	0	0.188667
+64	nearest-golden p_g=39	60	1	0.187962
+64	nearest-golden p_g=39	60	2	0.188627
+64	nearest-golden p_g=39	60	3	0.188133
+64	nearest-golden p_g=39	60	4	0.187444
+64	nearest-golden p_g=39	64	0	0.173338
+64	nearest-golden p_g=39	64	1	0.173313
+64	nearest-golden p_g=39	64	2	0.173882
+64	nearest-golden p_g=39	64	3	0.173551
+64	nearest-golden p_g=39	64	4	0.172918
+100	Zaremba p=27	5	0	1.21478
+100	Zaremba p=27	5	1	1.2118
+100	Zaremba p=27	5	2	1.22362
+100	Zaremba p=27	5	3	1.21658
+100	Zaremba p=27	5	4	1.23177
+100	Zaremba p=27	8	0	0.840409
+100	Zaremba p=27	8	1	0.84494
+100	Zaremba p=27	8	2	0.849442
+100	Zaremba p=27	8	3	0.846944
+100	Zaremba p=27	8	4	0.85109
+100	Zaremba p=27	10	0	0.727197
+100	Zaremba p=27	10	1	0.732217
+100	Zaremba p=27	10	2	0.732421
+100	Zaremba p=27	10	3	0.731922
+100	Zaremba p=27	10	4	0.736739
+100	Zaremba p=27	13	0	0.60258
+100	Zaremba p=27	13	1	0.606071
+100	Zaremba p=27	13	2	0.608452
+100	Zaremba p=27	13	3	0.604626
+100	Zaremba p=27	13	4	0.608898
+100	Zaremba p=27	20	0	0.455261
+100	Zaremba p=27	20	1	0.456671
+100	Zaremba p=27	20	2	0.458301
+100	Zaremba p=27	20	3	0.455798
+100	Zaremba p=27	20	4	0.455104
+100	Zaremba p=27	21	0	0.436067
+100	Zaremba p=27	21	1	0.437082
+100	Zaremba p=27	21	2	0.439165
+100	Zaremba p=27	21	3	0.436951
+100	Zaremba p=27	21	4	0.435702
+100	Zaremba p=27	30	0	0.328125
+100	Zaremba p=27	30	1	0.330853
+100	Zaremba p=27	30	2	0.331486
+100	Zaremba p=27	30	3	0.331816
+100	Zaremba p=27	30	4	0.329395
+100	Zaremba p=27	34	0	0.298456
+100	Zaremba p=27	34	1	0.300104
+100	Zaremba p=27	34	2	0.301072
+100	Zaremba p=27	34	3	0.300933
+100	Zaremba p=27	34	4	0.299256
+100	Zaremba p=27	40	0	0.262292
+100	Zaremba p=27	40	1	0.263672
+100	Zaremba p=27	40	2	0.264452
+100	Zaremba p=27	40	3	0.264425
+100	Zaremba p=27	40	4	0.262979
+100	Zaremba p=27	55	0	0.209703
+100	Zaremba p=27	55	1	0.211375
+100	Zaremba p=27	55	2	0.211708
+100	Zaremba p=27	55	3	0.21184
+100	Zaremba p=27	55	4	0.210844
+100	Zaremba p=27	60	0	0.193119
+100	Zaremba p=27	60	1	0.194278
+100	Zaremba p=27	60	2	0.194581
+100	Zaremba p=27	60	3	0.194486
+100	Zaremba p=27	60	4	0.194053
+100	Zaremba p=27	75	0	0.160288
+100	Zaremba p=27	75	1	0.160662
+100	Zaremba p=27	75	2	0.160859
+100	Zaremba p=27	75	3	0.160685
+100	Zaremba p=27	75	4	0.160257
+100	Zaremba p=27	89	0	0.136738
+100	Zaremba p=27	89	1	0.136841
+100	Zaremba p=27	89	2	0.137185
+100	Zaremba p=27	89	3	0.136803
+100	Zaremba p=27	89	4	0.136713
+100	Zaremba p=27	100	0	0.116665
+100	Zaremba p=27	100	1	0.116684
+100	Zaremba p=27	100	2	0.116889
+100	Zaremba p=27	100	3	0.116953
+100	Zaremba p=27	100	4	0.116492
+100	Zaremba p=27	100	0	0.116665
+100	Zaremba p=27	100	1	0.116684
+100	Zaremba p=27	100	2	0.116889
+100	Zaremba p=27	100	3	0.116953
+100	Zaremba p=27	100	4	0.116492
+100	golden angle 111.25°	5	0	1.17593
+100	golden angle 111.25°	5	1	1.177
+100	golden angle 111.25°	5	2	1.18405
+100	golden angle 111.25°	5	3	1.18207
+100	golden angle 111.25°	5	4	1.18495
+100	golden angle 111.25°	8	0	0.844017
+100	golden angle 111.25°	8	1	0.847905
+100	golden angle 111.25°	8	2	0.847564
+100	golden angle 111.25°	8	3	0.850009
+100	golden angle 111.25°	8	4	0.849737
+100	golden angle 111.25°	10	0	0.735112
+100	golden angle 111.25°	10	1	0.740119
+100	golden angle 111.25°	10	2	0.738981
+100	golden angle 111.25°	10	3	0.741134
+100	golden angle 111.25°	10	4	0.742043
+100	golden angle 111.25°	13	0	0.592767
+100	golden angle 111.25°	13	1	0.596794
+100	golden angle 111.25°	13	2	0.59507
+100	golden angle 111.25°	13	3	0.596703
+100	golden angle 111.25°	13	4	0.59775
+100	golden angle 111.25°	20	0	0.445553
+100	golden angle 111.25°	20	1	0.446647
+100	golden angle 111.25°	20	2	0.446536
+100	golden angle 111.25°	20	3	0.44711
+100	golden angle 111.25°	20	4	0.447464
+100	golden angle 111.25°	21	0	0.42134
+100	golden angle 111.25°	21	1	0.422349
+100	golden angle 111.25°	21	2	0.423318
+100	golden angle 111.25°	21	3	0.423084
+100	golden angle 111.25°	21	4	0.424723
+100	golden angle 111.25°	30	0	0.334426
+100	golden angle 111.25°	30	1	0.335295
+100	golden angle 111.25°	30	2	0.336155
+100	golden angle 111.25°	30	3	0.335626
+100	golden angle 111.25°	30	4	0.336825
+100	golden angle 111.25°	34	0	0.294253
+100	golden angle 111.25°	34	1	0.294167
+100	golden angle 111.25°	34	2	0.2952
+100	golden angle 111.25°	34	3	0.295152
+100	golden angle 111.25°	34	4	0.295847
+100	golden angle 111.25°	40	0	0.267942
+100	golden angle 111.25°	40	1	0.268373
+100	golden angle 111.25°	40	2	0.268588
+100	golden angle 111.25°	40	3	0.268556
+100	golden angle 111.25°	40	4	0.269394
+100	golden angle 111.25°	55	0	0.201747
+100	golden angle 111.25°	55	1	0.201795
+100	golden angle 111.25°	55	2	0.202315
+100	golden angle 111.25°	55	3	0.201739
+100	golden angle 111.25°	55	4	0.202475
+100	golden angle 111.25°	60	0	0.192168
+100	golden angle 111.25°	60	1	0.192081
+100	golden angle 111.25°	60	2	0.192201
+100	golden angle 111.25°	60	3	0.191967
+100	golden angle 111.25°	60	4	0.192677
+100	golden angle 111.25°	75	0	0.163345
+100	golden angle 111.25°	75	1	0.163676
+100	golden angle 111.25°	75	2	0.163622
+100	golden angle 111.25°	75	3	0.163057
+100	golden angle 111.25°	75	4	0.163814
+100	golden angle 111.25°	89	0	0.134447
+100	golden angle 111.25°	89	1	0.135246
+100	golden angle 111.25°	89	2	0.135139
+100	golden angle 111.25°	89	3	0.134556
+100	golden angle 111.25°	89	4	0.134951
+100	golden angle 111.25°	100	0	0.125613
+100	golden angle 111.25°	100	1	0.126366
+100	golden angle 111.25°	100	2	0.126049
+100	golden angle 111.25°	100	3	0.125545
+100	golden angle 111.25°	100	4	0.125871
+100	golden angle 111.25°	100	0	0.125613
+100	golden angle 111.25°	100	1	0.126366
+100	golden angle 111.25°	100	2	0.126049
+100	golden angle 111.25°	100	3	0.125545
+100	golden angle 111.25°	100	4	0.125871
+100	tiny golden ψ2 68.75°	5	0	1.1987
+100	tiny golden ψ2 68.75°	5	1	1.20632
+100	tiny golden ψ2 68.75°	5	2	1.20193
+100	tiny golden ψ2 68.75°	5	3	1.21097
+100	tiny golden ψ2 68.75°	5	4	1.2074
+100	tiny golden ψ2 68.75°	8	0	0.854276
+100	tiny golden ψ2 68.75°	8	1	0.861485
+100	tiny golden ψ2 68.75°	8	2	0.855176
+100	tiny golden ψ2 68.75°	8	3	0.862143
+100	tiny golden ψ2 68.75°	8	4	0.859501
+100	tiny golden ψ2 68.75°	10	0	0.747193
+100	tiny golden ψ2 68.75°	10	1	0.756134
+100	tiny golden ψ2 68.75°	10	2	0.749442
+100	tiny golden ψ2 68.75°	10	3	0.754757
+100	tiny golden ψ2 68.75°	10	4	0.754784
+100	tiny golden ψ2 68.75°	13	0	0.60063
+100	tiny golden ψ2 68.75°	13	1	0.607173
+100	tiny golden ψ2 68.75°	13	2	0.603725
+100	tiny golden ψ2 68.75°	13	3	0.606449
+100	tiny golden ψ2 68.75°	13	4	0.604438
+100	tiny golden ψ2 68.75°	20	0	0.445522
+100	tiny golden ψ2 68.75°	20	1	0.449829
+100	tiny golden ψ2 68.75°	20	2	0.448726
+100	tiny golden ψ2 68.75°	20	3	0.448888
+100	tiny golden ψ2 68.75°	20	4	0.447112
+100	tiny golden ψ2 68.75°	21	0	0.424035
+100	tiny golden ψ2 68.75°	21	1	0.427213
+100	tiny golden ψ2 68.75°	21	2	0.426333
+100	tiny golden ψ2 68.75°	21	3	0.427139
+100	tiny golden ψ2 68.75°	21	4	0.425765
+100	tiny golden ψ2 68.75°	30	0	0.334763
+100	tiny golden ψ2 68.75°	30	1	0.336255
+100	tiny golden ψ2 68.75°	30	2	0.335862
+100	tiny golden ψ2 68.75°	30	3	0.336269
+100	tiny golden ψ2 68.75°	30	4	0.335389
+100	tiny golden ψ2 68.75°	34	0	0.297021
+100	tiny golden ψ2 68.75°	34	1	0.297759
+100	tiny golden ψ2 68.75°	34	2	0.297113
+100	tiny golden ψ2 68.75°	34	3	0.298097
+100	tiny golden ψ2 68.75°	34	4	0.296992
+100	tiny golden ψ2 68.75°	40	0	0.270124
+100	tiny golden ψ2 68.75°	40	1	0.270877
+100	tiny golden ψ2 68.75°	40	2	0.270201
+100	tiny golden ψ2 68.75°	40	3	0.271086
+100	tiny golden ψ2 68.75°	40	4	0.270494
+100	tiny golden ψ2 68.75°	55	0	0.203285
+100	tiny golden ψ2 68.75°	55	1	0.203029
+100	tiny golden ψ2 68.75°	55	2	0.202958
+100	tiny golden ψ2 68.75°	55	3	0.203745
+100	tiny golden ψ2 68.75°	55	4	0.20342
+100	tiny golden ψ2 68.75°	60	0	0.193454
+100	tiny golden ψ2 68.75°	60	1	0.193114
+100	tiny golden ψ2 68.75°	60	2	0.192925
+100	tiny golden ψ2 68.75°	60	3	0.193784
+100	tiny golden ψ2 68.75°	60	4	0.193458
+100	tiny golden ψ2 68.75°	75	0	0.164316
+100	tiny golden ψ2 68.75°	75	1	0.163726
+100	tiny golden ψ2 68.75°	75	2	0.163372
+100	tiny golden ψ2 68.75°	75	3	0.164339
+100	tiny golden ψ2 68.75°	75	4	0.164093
+100	tiny golden ψ2 68.75°	89	0	0.135038
+100	tiny golden ψ2 68.75°	89	1	0.135093
+100	tiny golden ψ2 68.75°	89	2	0.134794
+100	tiny golden ψ2 68.75°	89	3	0.135299
+100	tiny golden ψ2 68.75°	89	4	0.135005
+100	tiny golden ψ2 68.75°	100	0	0.126161
+100	tiny golden ψ2 68.75°	100	1	0.125933
+100	tiny golden ψ2 68.75°	100	2	0.125675
+100	tiny golden ψ2 68.75°	100	3	0.126071
+100	tiny golden ψ2 68.75°	100	4	0.125632
+100	tiny golden ψ2 68.75°	100	0	0.126161
+100	tiny golden ψ2 68.75°	100	1	0.125933
+100	tiny golden ψ2 68.75°	100	2	0.125675
+100	tiny golden ψ2 68.75°	100	3	0.126071
+100	tiny golden ψ2 68.75°	100	4	0.125632
+100	tiny golden ψ7 23.63°	5	0	1.37549
+100	tiny golden ψ7 23.63°	5	1	1.37559
+100	tiny golden ψ7 23.63°	5	2	1.37411
+100	tiny golden ψ7 23.63°	5	3	1.38224
+100	tiny golden ψ7 23.63°	5	4	1.37088
+100	tiny golden ψ7 23.63°	8	0	0.844786
+100	tiny golden ψ7 23.63°	8	1	0.846203
+100	tiny golden ψ7 23.63°	8	2	0.845319
+100	tiny golden ψ7 23.63°	8	3	0.85344
+100	tiny golden ψ7 23.63°	8	4	0.850663
+100	tiny golden ψ7 23.63°	10	0	0.753596
+100	tiny golden ψ7 23.63°	10	1	0.755424
+100	tiny golden ψ7 23.63°	10	2	0.754276
+100	tiny golden ψ7 23.63°	10	3	0.760018
+100	tiny golden ψ7 23.63°	10	4	0.759358
+100	tiny golden ψ7 23.63°	13	0	0.618124
+100	tiny golden ψ7 23.63°	13	1	0.620657
+100	tiny golden ψ7 23.63°	13	2	0.622201
+100	tiny golden ψ7 23.63°	13	3	0.623395
+100	tiny golden ψ7 23.63°	13	4	0.621958
+100	tiny golden ψ7 23.63°	20	0	0.445867
+100	tiny golden ψ7 23.63°	20	1	0.446275
+100	tiny golden ψ7 23.63°	20	2	0.448047
+100	tiny golden ψ7 23.63°	20	3	0.448465
+100	tiny golden ψ7 23.63°	20	4	0.445407
+100	tiny golden ψ7 23.63°	21	0	0.429134
+100	tiny golden ψ7 23.63°	21	1	0.429661
+100	tiny golden ψ7 23.63°	21	2	0.43127
+100	tiny golden ψ7 23.63°	21	3	0.431516
+100	tiny golden ψ7 23.63°	21	4	0.42924
+100	tiny golden ψ7 23.63°	30	0	0.333718
+100	tiny golden ψ7 23.63°	30	1	0.333267
+100	tiny golden ψ7 23.63°	30	2	0.335141
+100	tiny golden ψ7 23.63°	30	3	0.334751
+100	tiny golden ψ7 23.63°	30	4	0.331767
+100	tiny golden ψ7 23.63°	34	0	0.301831
+100	tiny golden ψ7 23.63°	34	1	0.301454
+100	tiny golden ψ7 23.63°	34	2	0.30278
+100	tiny golden ψ7 23.63°	34	3	0.303313
+100	tiny golden ψ7 23.63°	34	4	0.300498
+100	tiny golden ψ7 23.63°	40	0	0.260183
+100	tiny golden ψ7 23.63°	40	1	0.259908
+100	tiny golden ψ7 23.63°	40	2	0.260818
+100	tiny golden ψ7 23.63°	40	3	0.260978
+100	tiny golden ψ7 23.63°	40	4	0.25931
+100	tiny golden ψ7 23.63°	55	0	0.206559
+100	tiny golden ψ7 23.63°	55	1	0.206332
+100	tiny golden ψ7 23.63°	55	2	0.207293
+100	tiny golden ψ7 23.63°	55	3	0.207128
+100	tiny golden ψ7 23.63°	55	4	0.206028
+100	tiny golden ψ7 23.63°	60	0	0.1876
+100	tiny golden ψ7 23.63°	60	1	0.187123
+100	tiny golden ψ7 23.63°	60	2	0.187697
+100	tiny golden ψ7 23.63°	60	3	0.188085
+100	tiny golden ψ7 23.63°	60	4	0.187003
+100	tiny golden ψ7 23.63°	75	0	0.161562
+100	tiny golden ψ7 23.63°	75	1	0.161222
+100	tiny golden ψ7 23.63°	75	2	0.16182
+100	tiny golden ψ7 23.63°	75	3	0.161663
+100	tiny golden ψ7 23.63°	75	4	0.161259
+100	tiny golden ψ7 23.63°	89	0	0.138785
+100	tiny golden ψ7 23.63°	89	1	0.138531
+100	tiny golden ψ7 23.63°	89	2	0.138917
+100	tiny golden ψ7 23.63°	89	3	0.138611
+100	tiny golden ψ7 23.63°	89	4	0.138738
+100	tiny golden ψ7 23.63°	100	0	0.121169
+100	tiny golden ψ7 23.63°	100	1	0.121047
+100	tiny golden ψ7 23.63°	100	2	0.121429
+100	tiny golden ψ7 23.63°	100	3	0.12118
+100	tiny golden ψ7 23.63°	100	4	0.121205
+100	tiny golden ψ7 23.63°	100	0	0.121169
+100	tiny golden ψ7 23.63°	100	1	0.121047
+100	tiny golden ψ7 23.63°	100	2	0.121429
+100	tiny golden ψ7 23.63°	100	3	0.12118
+100	tiny golden ψ7 23.63°	100	4	0.121205
+100	RAGA 55/89 (nearest Fibonacci grid)	5	0	1.17602
+100	RAGA 55/89 (nearest Fibonacci grid)	5	1	1.17711
+100	RAGA 55/89 (nearest Fibonacci grid)	5	2	1.18414
+100	RAGA 55/89 (nearest Fibonacci grid)	5	3	1.18221
+100	RAGA 55/89 (nearest Fibonacci grid)	5	4	1.18506
+100	RAGA 55/89 (nearest Fibonacci grid)	8	0	0.843878
+100	RAGA 55/89 (nearest Fibonacci grid)	8	1	0.847559
+100	RAGA 55/89 (nearest Fibonacci grid)	8	2	0.847059
+100	RAGA 55/89 (nearest Fibonacci grid)	8	3	0.849827
+100	RAGA 55/89 (nearest Fibonacci grid)	8	4	0.849569
+100	RAGA 55/89 (nearest Fibonacci grid)	10	0	0.734667
+100	RAGA 55/89 (nearest Fibonacci grid)	10	1	0.739277
+100	RAGA 55/89 (nearest Fibonacci grid)	10	2	0.738088
+100	RAGA 55/89 (nearest Fibonacci grid)	10	3	0.740602
+100	RAGA 55/89 (nearest Fibonacci grid)	10	4	0.741365
+100	RAGA 55/89 (nearest Fibonacci grid)	13	0	0.592301
+100	RAGA 55/89 (nearest Fibonacci grid)	13	1	0.595838
+100	RAGA 55/89 (nearest Fibonacci grid)	13	2	0.594264
+100	RAGA 55/89 (nearest Fibonacci grid)	13	3	0.596094
+100	RAGA 55/89 (nearest Fibonacci grid)	13	4	0.596997
+100	RAGA 55/89 (nearest Fibonacci grid)	20	0	0.44584
+100	RAGA 55/89 (nearest Fibonacci grid)	20	1	0.446766
+100	RAGA 55/89 (nearest Fibonacci grid)	20	2	0.446706
+100	RAGA 55/89 (nearest Fibonacci grid)	20	3	0.447536
+100	RAGA 55/89 (nearest Fibonacci grid)	20	4	0.447463
+100	RAGA 55/89 (nearest Fibonacci grid)	21	0	0.421669
+100	RAGA 55/89 (nearest Fibonacci grid)	21	1	0.422596
+100	RAGA 55/89 (nearest Fibonacci grid)	21	2	0.423747
+100	RAGA 55/89 (nearest Fibonacci grid)	21	3	0.423686
+100	RAGA 55/89 (nearest Fibonacci grid)	21	4	0.42477
+100	RAGA 55/89 (nearest Fibonacci grid)	30	0	0.332828
+100	RAGA 55/89 (nearest Fibonacci grid)	30	1	0.333682
+100	RAGA 55/89 (nearest Fibonacci grid)	30	2	0.334878
+100	RAGA 55/89 (nearest Fibonacci grid)	30	3	0.33454
+100	RAGA 55/89 (nearest Fibonacci grid)	30	4	0.335103
+100	RAGA 55/89 (nearest Fibonacci grid)	34	0	0.291589
+100	RAGA 55/89 (nearest Fibonacci grid)	34	1	0.291477
+100	RAGA 55/89 (nearest Fibonacci grid)	34	2	0.292953
+100	RAGA 55/89 (nearest Fibonacci grid)	34	3	0.29302
+100	RAGA 55/89 (nearest Fibonacci grid)	34	4	0.292987
+100	RAGA 55/89 (nearest Fibonacci grid)	40	0	0.26643
+100	RAGA 55/89 (nearest Fibonacci grid)	40	1	0.266714
+100	RAGA 55/89 (nearest Fibonacci grid)	40	2	0.267448
+100	RAGA 55/89 (nearest Fibonacci grid)	40	3	0.267618
+100	RAGA 55/89 (nearest Fibonacci grid)	40	4	0.267799
+100	RAGA 55/89 (nearest Fibonacci grid)	55	0	0.203285
+100	RAGA 55/89 (nearest Fibonacci grid)	55	1	0.203085
+100	RAGA 55/89 (nearest Fibonacci grid)	55	2	0.203625
+100	RAGA 55/89 (nearest Fibonacci grid)	55	3	0.203216
+100	RAGA 55/89 (nearest Fibonacci grid)	55	4	0.203605
+100	RAGA 55/89 (nearest Fibonacci grid)	60	0	0.192343
+100	RAGA 55/89 (nearest Fibonacci grid)	60	1	0.192012
+100	RAGA 55/89 (nearest Fibonacci grid)	60	2	0.192018
+100	RAGA 55/89 (nearest Fibonacci grid)	60	3	0.192014
+100	RAGA 55/89 (nearest Fibonacci grid)	60	4	0.192417
+100	RAGA 55/89 (nearest Fibonacci grid)	75	0	0.160207
+100	RAGA 55/89 (nearest Fibonacci grid)	75	1	0.16023
+100	RAGA 55/89 (nearest Fibonacci grid)	75	2	0.160239
+100	RAGA 55/89 (nearest Fibonacci grid)	75	3	0.160092
+100	RAGA 55/89 (nearest Fibonacci grid)	75	4	0.160408
+100	RAGA 55/89 (nearest Fibonacci grid)	89	0	0.129502
+100	RAGA 55/89 (nearest Fibonacci grid)	89	1	0.129824
+100	RAGA 55/89 (nearest Fibonacci grid)	89	2	0.129638
+100	RAGA 55/89 (nearest Fibonacci grid)	89	3	0.129711
+100	RAGA 55/89 (nearest Fibonacci grid)	89	4	0.129899
+100	RAGA 55/89 (nearest Fibonacci grid)	100	0	0.125757
+100	RAGA 55/89 (nearest Fibonacci grid)	100	1	0.126023
+100	RAGA 55/89 (nearest Fibonacci grid)	100	2	0.125796
+100	RAGA 55/89 (nearest Fibonacci grid)	100	3	0.125787
+100	RAGA 55/89 (nearest Fibonacci grid)	100	4	0.125845
+100	RAGA 55/89 (nearest Fibonacci grid)	100	0	0.125757
+100	RAGA 55/89 (nearest Fibonacci grid)	100	1	0.126023
+100	RAGA 55/89 (nearest Fibonacci grid)	100	2	0.125796
+100	RAGA 55/89 (nearest Fibonacci grid)	100	3	0.125787
+100	RAGA 55/89 (nearest Fibonacci grid)	100	4	0.125845
+100	sequential	5	0	2.24394
+100	sequential	5	1	2.24941
+100	sequential	5	2	2.25907
+100	sequential	5	3	2.23945
+100	sequential	5	4	2.2345
+100	sequential	8	0	2.1547
+100	sequential	8	1	2.18287
+100	sequential	8	2	2.18914
+100	sequential	8	3	2.18448
+100	sequential	8	4	2.1444
+100	sequential	10	0	2.08492
+100	sequential	10	1	2.09573
+100	sequential	10	2	2.09662
+100	sequential	10	3	2.09754
+100	sequential	10	4	2.09509
+100	sequential	13	0	2.03331
+100	sequential	13	1	2.0499
+100	sequential	13	2	2.03238
+100	sequential	13	3	2.04249
+100	sequential	13	4	2.02416
+100	sequential	20	0	1.79613
+100	sequential	20	1	1.82595
+100	sequential	20	2	1.81433
+100	sequential	20	3	1.83358
+100	sequential	20	4	1.78727
+100	sequential	21	0	1.75572
+100	sequential	21	1	1.76812
+100	sequential	21	2	1.77347
+100	sequential	21	3	1.78118
+100	sequential	21	4	1.77138
+100	sequential	30	0	1.49636
+100	sequential	30	1	1.51363
+100	sequential	30	2	1.51018
+100	sequential	30	3	1.51167
+100	sequential	30	4	1.50692
+100	sequential	34	0	1.44613
+100	sequential	34	1	1.4598
+100	sequential	34	2	1.46116
+100	sequential	34	3	1.44907
+100	sequential	34	4	1.44489
+100	sequential	40	0	1.21854
+100	sequential	40	1	1.22928
+100	sequential	40	2	1.23335
+100	sequential	40	3	1.23414
+100	sequential	40	4	1.22832
+100	sequential	55	0	0.873079
+100	sequential	55	1	0.872602
+100	sequential	55	2	0.88383
+100	sequential	55	3	0.878758
+100	sequential	55	4	0.868634
+100	sequential	60	0	0.750673
+100	sequential	60	1	0.754187
+100	sequential	60	2	0.75449
+100	sequential	60	3	0.759058
+100	sequential	60	4	0.744843
+100	sequential	75	0	0.448215
+100	sequential	75	1	0.45684
+100	sequential	75	2	0.454244
+100	sequential	75	3	0.453964
+100	sequential	75	4	0.449867
+100	sequential	89	0	0.219051
+100	sequential	89	1	0.223087
+100	sequential	89	2	0.223601
+100	sequential	89	3	0.222507
+100	sequential	89	4	0.221074
+100	sequential	100	0	0.116633
+100	sequential	100	1	0.116697
+100	sequential	100	2	0.116879
+100	sequential	100	3	0.116701
+100	sequential	100	4	0.116851
+100	sequential	100	0	0.116633
+100	sequential	100	1	0.116697
+100	sequential	100	2	0.116879
+100	sequential	100	3	0.116701
+100	sequential	100	4	0.116851
+100	nearest-golden p_g=61	5	0	1.1721
+100	nearest-golden p_g=61	5	1	1.17422
+100	nearest-golden p_g=61	5	2	1.17316
+100	nearest-golden p_g=61	5	3	1.17421
+100	nearest-golden p_g=61	5	4	1.17656
+100	nearest-golden p_g=61	8	0	0.866688
+100	nearest-golden p_g=61	8	1	0.869243
+100	nearest-golden p_g=61	8	2	0.866463
+100	nearest-golden p_g=61	8	3	0.868666
+100	nearest-golden p_g=61	8	4	0.869604
+100	nearest-golden p_g=61	10	0	0.726647
+100	nearest-golden p_g=61	10	1	0.729533
+100	nearest-golden p_g=61	10	2	0.729056
+100	nearest-golden p_g=61	10	3	0.730628
+100	nearest-golden p_g=61	10	4	0.733333
+100	nearest-golden p_g=61	13	0	0.61508
+100	nearest-golden p_g=61	13	1	0.61666
+100	nearest-golden p_g=61	13	2	0.614828
+100	nearest-golden p_g=61	13	3	0.61501
+100	nearest-golden p_g=61	13	4	0.618145
+100	nearest-golden p_g=61	20	0	0.440614
+100	nearest-golden p_g=61	20	1	0.441753
+100	nearest-golden p_g=61	20	2	0.441345
+100	nearest-golden p_g=61	20	3	0.440712
+100	nearest-golden p_g=61	20	4	0.442704
+100	nearest-golden p_g=61	21	0	0.427504
+100	nearest-golden p_g=61	21	1	0.428793
+100	nearest-golden p_g=61	21	2	0.428124
+100	nearest-golden p_g=61	21	3	0.427997
+100	nearest-golden p_g=61	21	4	0.429478
+100	nearest-golden p_g=61	30	0	0.33923
+100	nearest-golden p_g=61	30	1	0.341036
+100	nearest-golden p_g=61	30	2	0.34054
+100	nearest-golden p_g=61	30	3	0.340472
+100	nearest-golden p_g=61	30	4	0.340859
+100	nearest-golden p_g=61	34	0	0.305867
+100	nearest-golden p_g=61	34	1	0.307213
+100	nearest-golden p_g=61	34	2	0.307588
+100	nearest-golden p_g=61	34	3	0.307089
+100	nearest-golden p_g=61	34	4	0.307023
+100	nearest-golden p_g=61	40	0	0.259322
+100	nearest-golden p_g=61	40	1	0.259777
+100	nearest-golden p_g=61	40	2	0.259508
+100	nearest-golden p_g=61	40	3	0.259792
+100	nearest-golden p_g=61	40	4	0.259791
+100	nearest-golden p_g=61	55	0	0.205272
+100	nearest-golden p_g=61	55	1	0.205812
+100	nearest-golden p_g=61	55	2	0.205495
+100	nearest-golden p_g=61	55	3	0.205541
+100	nearest-golden p_g=61	55	4	0.205698
+100	nearest-golden p_g=61	60	0	0.189772
+100	nearest-golden p_g=61	60	1	0.190283
+100	nearest-golden p_g=61	60	2	0.189657
+100	nearest-golden p_g=61	60	3	0.190071
+100	nearest-golden p_g=61	60	4	0.190026
+100	nearest-golden p_g=61	75	0	0.162925
+100	nearest-golden p_g=61	75	1	0.163228
+100	nearest-golden p_g=61	75	2	0.162941
+100	nearest-golden p_g=61	75	3	0.163062
+100	nearest-golden p_g=61	75	4	0.162944
+100	nearest-golden p_g=61	89	0	0.137728
+100	nearest-golden p_g=61	89	1	0.137912
+100	nearest-golden p_g=61	89	2	0.137711
+100	nearest-golden p_g=61	89	3	0.137452
+100	nearest-golden p_g=61	89	4	0.137785
+100	nearest-golden p_g=61	100	0	0.116628
+100	nearest-golden p_g=61	100	1	0.116782
+100	nearest-golden p_g=61	100	2	0.116734
+100	nearest-golden p_g=61	100	3	0.116428
+100	nearest-golden p_g=61	100	4	0.116603
+100	nearest-golden p_g=61	100	0	0.116628
+100	nearest-golden p_g=61	100	1	0.116782
+100	nearest-golden p_g=61	100	2	0.116734
+100	nearest-golden p_g=61	100	3	0.116428
+100	nearest-golden p_g=61	100	4	0.116603
+128	Zaremba p=47	5	0	1.22644
+128	Zaremba p=47	5	1	1.22853
+128	Zaremba p=47	5	2	1.22836
+128	Zaremba p=47	5	3	1.22972
+128	Zaremba p=47	5	4	1.21501
+128	Zaremba p=47	8	0	0.862416
+128	Zaremba p=47	8	1	0.869419
+128	Zaremba p=47	8	2	0.865467
+128	Zaremba p=47	8	3	0.868949
+128	Zaremba p=47	8	4	0.857936
+128	Zaremba p=47	10	0	0.738027
+128	Zaremba p=47	10	1	0.744797
+128	Zaremba p=47	10	2	0.739845
+128	Zaremba p=47	10	3	0.743253
+128	Zaremba p=47	10	4	0.736257
+128	Zaremba p=47	13	0	0.619649
+128	Zaremba p=47	13	1	0.624671
+128	Zaremba p=47	13	2	0.620636
+128	Zaremba p=47	13	3	0.622124
+128	Zaremba p=47	13	4	0.618431
+128	Zaremba p=47	20	0	0.444777
+128	Zaremba p=47	20	1	0.446482
+128	Zaremba p=47	20	2	0.445058
+128	Zaremba p=47	20	3	0.446572
+128	Zaremba p=47	20	4	0.444728
+128	Zaremba p=47	21	0	0.432389
+128	Zaremba p=47	21	1	0.434087
+128	Zaremba p=47	21	2	0.432526
+128	Zaremba p=47	21	3	0.433715
+128	Zaremba p=47	21	4	0.432359
+128	Zaremba p=47	30	0	0.322966
+128	Zaremba p=47	30	1	0.323361
+128	Zaremba p=47	30	2	0.323862
+128	Zaremba p=47	30	3	0.324296
+128	Zaremba p=47	30	4	0.322986
+128	Zaremba p=47	34	0	0.301085
+128	Zaremba p=47	34	1	0.301315
+128	Zaremba p=47	34	2	0.301452
+128	Zaremba p=47	34	3	0.301978
+128	Zaremba p=47	34	4	0.300832
+128	Zaremba p=47	40	0	0.268704
+128	Zaremba p=47	40	1	0.268313
+128	Zaremba p=47	40	2	0.268752
+128	Zaremba p=47	40	3	0.268623
+128	Zaremba p=47	40	4	0.267835
+128	Zaremba p=47	55	0	0.206422
+128	Zaremba p=47	55	1	0.206101
+128	Zaremba p=47	55	2	0.206209
+128	Zaremba p=47	55	3	0.20601
+128	Zaremba p=47	55	4	0.205686
+128	Zaremba p=47	60	0	0.195285
+128	Zaremba p=47	60	1	0.195153
+128	Zaremba p=47	60	2	0.195088
+128	Zaremba p=47	60	3	0.194717
+128	Zaremba p=47	60	4	0.194606
+128	Zaremba p=47	75	0	0.162261
+128	Zaremba p=47	75	1	0.162079
+128	Zaremba p=47	75	2	0.161654
+128	Zaremba p=47	75	3	0.161344
+128	Zaremba p=47	75	4	0.161075
+128	Zaremba p=47	89	0	0.140616
+128	Zaremba p=47	89	1	0.140683
+128	Zaremba p=47	89	2	0.140277
+128	Zaremba p=47	89	3	0.140056
+128	Zaremba p=47	89	4	0.140062
+128	Zaremba p=47	100	0	0.127232
+128	Zaremba p=47	100	1	0.127258
+128	Zaremba p=47	100	2	0.126833
+128	Zaremba p=47	100	3	0.126733
+128	Zaremba p=47	100	4	0.12655
+128	Zaremba p=47	128	0	0.0941709
+128	Zaremba p=47	128	1	0.0941705
+128	Zaremba p=47	128	2	0.0938779
+128	Zaremba p=47	128	3	0.093825
+128	Zaremba p=47	128	4	0.0938138
+128	golden angle 111.25°	5	0	1.18464
+128	golden angle 111.25°	5	1	1.18071
+128	golden angle 111.25°	5	2	1.18585
+128	golden angle 111.25°	5	3	1.18575
+128	golden angle 111.25°	5	4	1.17718
+128	golden angle 111.25°	8	0	0.844678
+128	golden angle 111.25°	8	1	0.849719
+128	golden angle 111.25°	8	2	0.845662
+128	golden angle 111.25°	8	3	0.851411
+128	golden angle 111.25°	8	4	0.844747
+128	golden angle 111.25°	10	0	0.735074
+128	golden angle 111.25°	10	1	0.74205
+128	golden angle 111.25°	10	2	0.735891
+128	golden angle 111.25°	10	3	0.740522
+128	golden angle 111.25°	10	4	0.738345
+128	golden angle 111.25°	13	0	0.594081
+128	golden angle 111.25°	13	1	0.597262
+128	golden angle 111.25°	13	2	0.593164
+128	golden angle 111.25°	13	3	0.596412
+128	golden angle 111.25°	13	4	0.594581
+128	golden angle 111.25°	20	0	0.445307
+128	golden angle 111.25°	20	1	0.448383
+128	golden angle 111.25°	20	2	0.44399
+128	golden angle 111.25°	20	3	0.44555
+128	golden angle 111.25°	20	4	0.445549
+128	golden angle 111.25°	21	0	0.422271
+128	golden angle 111.25°	21	1	0.423991
+128	golden angle 111.25°	21	2	0.420671
+128	golden angle 111.25°	21	3	0.422714
+128	golden angle 111.25°	21	4	0.421726
+128	golden angle 111.25°	30	0	0.335985
+128	golden angle 111.25°	30	1	0.335672
+128	golden angle 111.25°	30	2	0.334317
+128	golden angle 111.25°	30	3	0.334927
+128	golden angle 111.25°	30	4	0.334422
+128	golden angle 111.25°	34	0	0.295068
+128	golden angle 111.25°	34	1	0.295361
+128	golden angle 111.25°	34	2	0.294256
+128	golden angle 111.25°	34	3	0.294657
+128	golden angle 111.25°	34	4	0.293712
+128	golden angle 111.25°	40	0	0.268682
+128	golden angle 111.25°	40	1	0.269181
+128	golden angle 111.25°	40	2	0.26814
+128	golden angle 111.25°	40	3	0.267854
+128	golden angle 111.25°	40	4	0.267629
+128	golden angle 111.25°	55	0	0.201528
+128	golden angle 111.25°	55	1	0.202291
+128	golden angle 111.25°	55	2	0.201913
+128	golden angle 111.25°	55	3	0.201792
+128	golden angle 111.25°	55	4	0.201586
+128	golden angle 111.25°	60	0	0.19178
+128	golden angle 111.25°	60	1	0.192614
+128	golden angle 111.25°	60	2	0.19205
+128	golden angle 111.25°	60	3	0.191804
+128	golden angle 111.25°	60	4	0.192025
+128	golden angle 111.25°	75	0	0.162951
+128	golden angle 111.25°	75	1	0.163707
+128	golden angle 111.25°	75	2	0.163448
+128	golden angle 111.25°	75	3	0.162926
+128	golden angle 111.25°	75	4	0.163263
+128	golden angle 111.25°	89	0	0.134651
+128	golden angle 111.25°	89	1	0.134985
+128	golden angle 111.25°	89	2	0.134654
+128	golden angle 111.25°	89	3	0.134106
+128	golden angle 111.25°	89	4	0.134594
+128	golden angle 111.25°	100	0	0.125688
+128	golden angle 111.25°	100	1	0.126025
+128	golden angle 111.25°	100	2	0.125883
+128	golden angle 111.25°	100	3	0.125133
+128	golden angle 111.25°	100	4	0.125692
+128	golden angle 111.25°	128	0	0.102711
+128	golden angle 111.25°	128	1	0.102802
+128	golden angle 111.25°	128	2	0.102785
+128	golden angle 111.25°	128	3	0.102136
+128	golden angle 111.25°	128	4	0.102539
+128	tiny golden ψ2 68.75°	5	0	1.22012
+128	tiny golden ψ2 68.75°	5	1	1.21661
+128	tiny golden ψ2 68.75°	5	2	1.21265
+128	tiny golden ψ2 68.75°	5	3	1.21458
+128	tiny golden ψ2 68.75°	5	4	1.20356
+128	tiny golden ψ2 68.75°	8	0	0.862558
+128	tiny golden ψ2 68.75°	8	1	0.865377
+128	tiny golden ψ2 68.75°	8	2	0.86201
+128	tiny golden ψ2 68.75°	8	3	0.864248
+128	tiny golden ψ2 68.75°	8	4	0.856258
+128	tiny golden ψ2 68.75°	10	0	0.753863
+128	tiny golden ψ2 68.75°	10	1	0.75694
+128	tiny golden ψ2 68.75°	10	2	0.754216
+128	tiny golden ψ2 68.75°	10	3	0.754718
+128	tiny golden ψ2 68.75°	10	4	0.752014
+128	tiny golden ψ2 68.75°	13	0	0.606197
+128	tiny golden ψ2 68.75°	13	1	0.605817
+128	tiny golden ψ2 68.75°	13	2	0.606266
+128	tiny golden ψ2 68.75°	13	3	0.605982
+128	tiny golden ψ2 68.75°	13	4	0.604045
+128	tiny golden ψ2 68.75°	20	0	0.447946
+128	tiny golden ψ2 68.75°	20	1	0.448027
+128	tiny golden ψ2 68.75°	20	2	0.448638
+128	tiny golden ψ2 68.75°	20	3	0.449603
+128	tiny golden ψ2 68.75°	20	4	0.447528
+128	tiny golden ψ2 68.75°	21	0	0.426336
+128	tiny golden ψ2 68.75°	21	1	0.426188
+128	tiny golden ψ2 68.75°	21	2	0.426191
+128	tiny golden ψ2 68.75°	21	3	0.426655
+128	tiny golden ψ2 68.75°	21	4	0.425801
+128	tiny golden ψ2 68.75°	30	0	0.33574
+128	tiny golden ψ2 68.75°	30	1	0.335241
+128	tiny golden ψ2 68.75°	30	2	0.335911
+128	tiny golden ψ2 68.75°	30	3	0.335967
+128	tiny golden ψ2 68.75°	30	4	0.335822
+128	tiny golden ψ2 68.75°	34	0	0.297539
+128	tiny golden ψ2 68.75°	34	1	0.297333
+128	tiny golden ψ2 68.75°	34	2	0.297916
+128	tiny golden ψ2 68.75°	34	3	0.297402
+128	tiny golden ψ2 68.75°	34	4	0.297053
+128	tiny golden ψ2 68.75°	40	0	0.270331
+128	tiny golden ψ2 68.75°	40	1	0.27055
+128	tiny golden ψ2 68.75°	40	2	0.27122
+128	tiny golden ψ2 68.75°	40	3	0.270575
+128	tiny golden ψ2 68.75°	40	4	0.27066
+128	tiny golden ψ2 68.75°	55	0	0.203199
+128	tiny golden ψ2 68.75°	55	1	0.203116
+128	tiny golden ψ2 68.75°	55	2	0.203761
+128	tiny golden ψ2 68.75°	55	3	0.203349
+128	tiny golden ψ2 68.75°	55	4	0.202996
+128	tiny golden ψ2 68.75°	60	0	0.193081
+128	tiny golden ψ2 68.75°	60	1	0.193116
+128	tiny golden ψ2 68.75°	60	2	0.193747
+128	tiny golden ψ2 68.75°	60	3	0.193301
+128	tiny golden ψ2 68.75°	60	4	0.193179
+128	tiny golden ψ2 68.75°	75	0	0.163731
+128	tiny golden ψ2 68.75°	75	1	0.163861
+128	tiny golden ψ2 68.75°	75	2	0.164073
+128	tiny golden ψ2 68.75°	75	3	0.163798
+128	tiny golden ψ2 68.75°	75	4	0.163382
+128	tiny golden ψ2 68.75°	89	0	0.134782
+128	tiny golden ψ2 68.75°	89	1	0.134888
+128	tiny golden ψ2 68.75°	89	2	0.135256
+128	tiny golden ψ2 68.75°	89	3	0.134759
+128	tiny golden ψ2 68.75°	89	4	0.134597
+128	tiny golden ψ2 68.75°	100	0	0.125495
+128	tiny golden ψ2 68.75°	100	1	0.125669
+128	tiny golden ψ2 68.75°	100	2	0.12612
+128	tiny golden ψ2 68.75°	100	3	0.125462
+128	tiny golden ψ2 68.75°	100	4	0.125341
+128	tiny golden ψ2 68.75°	128	0	0.102267
+128	tiny golden ψ2 68.75°	128	1	0.102378
+128	tiny golden ψ2 68.75°	128	2	0.103
+128	tiny golden ψ2 68.75°	128	3	0.102299
+128	tiny golden ψ2 68.75°	128	4	0.102417
+128	tiny golden ψ7 23.63°	5	0	1.39985
+128	tiny golden ψ7 23.63°	5	1	1.39546
+128	tiny golden ψ7 23.63°	5	2	1.40036
+128	tiny golden ψ7 23.63°	5	3	1.3997
+128	tiny golden ψ7 23.63°	5	4	1.37263
+128	tiny golden ψ7 23.63°	8	0	0.853482
+128	tiny golden ψ7 23.63°	8	1	0.854171
+128	tiny golden ψ7 23.63°	8	2	0.850349
+128	tiny golden ψ7 23.63°	8	3	0.855529
+128	tiny golden ψ7 23.63°	8	4	0.8447
+128	tiny golden ψ7 23.63°	10	0	0.760468
+128	tiny golden ψ7 23.63°	10	1	0.760876
+128	tiny golden ψ7 23.63°	10	2	0.758486
+128	tiny golden ψ7 23.63°	10	3	0.760992
+128	tiny golden ψ7 23.63°	10	4	0.755216
+128	tiny golden ψ7 23.63°	13	0	0.624913
+128	tiny golden ψ7 23.63°	13	1	0.624095
+128	tiny golden ψ7 23.63°	13	2	0.622353
+128	tiny golden ψ7 23.63°	13	3	0.623582
+128	tiny golden ψ7 23.63°	13	4	0.618563
+128	tiny golden ψ7 23.63°	20	0	0.448047
+128	tiny golden ψ7 23.63°	20	1	0.447699
+128	tiny golden ψ7 23.63°	20	2	0.447832
+128	tiny golden ψ7 23.63°	20	3	0.447915
+128	tiny golden ψ7 23.63°	20	4	0.446958
+128	tiny golden ψ7 23.63°	21	0	0.430948
+128	tiny golden ψ7 23.63°	21	1	0.431441
+128	tiny golden ψ7 23.63°	21	2	0.430656
+128	tiny golden ψ7 23.63°	21	3	0.431292
+128	tiny golden ψ7 23.63°	21	4	0.430058
+128	tiny golden ψ7 23.63°	30	0	0.334595
+128	tiny golden ψ7 23.63°	30	1	0.334085
+128	tiny golden ψ7 23.63°	30	2	0.334971
+128	tiny golden ψ7 23.63°	30	3	0.334046
+128	tiny golden ψ7 23.63°	30	4	0.334843
+128	tiny golden ψ7 23.63°	34	0	0.302489
+128	tiny golden ψ7 23.63°	34	1	0.301844
+128	tiny golden ψ7 23.63°	34	2	0.303499
+128	tiny golden ψ7 23.63°	34	3	0.301757
+128	tiny golden ψ7 23.63°	34	4	0.302795
+128	tiny golden ψ7 23.63°	40	0	0.260949
+128	tiny golden ψ7 23.63°	40	1	0.260593
+128	tiny golden ψ7 23.63°	40	2	0.261488
+128	tiny golden ψ7 23.63°	40	3	0.259884
+128	tiny golden ψ7 23.63°	40	4	0.261135
+128	tiny golden ψ7 23.63°	55	0	0.207195
+128	tiny golden ψ7 23.63°	55	1	0.206657
+128	tiny golden ψ7 23.63°	55	2	0.207518
+128	tiny golden ψ7 23.63°	55	3	0.20637
+128	tiny golden ψ7 23.63°	55	4	0.20728
+128	tiny golden ψ7 23.63°	60	0	0.187876
+128	tiny golden ψ7 23.63°	60	1	0.18787
+128	tiny golden ψ7 23.63°	60	2	0.187798
+128	tiny golden ψ7 23.63°	60	3	0.187137
+128	tiny golden ψ7 23.63°	60	4	0.187622
+128	tiny golden ψ7 23.63°	75	0	0.161287
+128	tiny golden ψ7 23.63°	75	1	0.161575
+128	tiny golden ψ7 23.63°	75	2	0.161616
+128	tiny golden ψ7 23.63°	75	3	0.160997
+128	tiny golden ψ7 23.63°	75	4	0.161493
+128	tiny golden ψ7 23.63°	89	0	0.138621
+128	tiny golden ψ7 23.63°	89	1	0.138744
+128	tiny golden ψ7 23.63°	89	2	0.138559
+128	tiny golden ψ7 23.63°	89	3	0.13792
+128	tiny golden ψ7 23.63°	89	4	0.138285
+128	tiny golden ψ7 23.63°	100	0	0.120932
+128	tiny golden ψ7 23.63°	100	1	0.121202
+128	tiny golden ψ7 23.63°	100	2	0.121139
+128	tiny golden ψ7 23.63°	100	3	0.120605
+128	tiny golden ψ7 23.63°	100	4	0.120771
+128	tiny golden ψ7 23.63°	128	0	0.102534
+128	tiny golden ψ7 23.63°	128	1	0.102721
+128	tiny golden ψ7 23.63°	128	2	0.102669
+128	tiny golden ψ7 23.63°	128	3	0.102151
+128	tiny golden ψ7 23.63°	128	4	0.102295
+128	RAGA 89/144 (nearest Fibonacci grid)	5	0	1.18457
+128	RAGA 89/144 (nearest Fibonacci grid)	5	1	1.18054
+128	RAGA 89/144 (nearest Fibonacci grid)	5	2	1.1859
+128	RAGA 89/144 (nearest Fibonacci grid)	5	3	1.18575
+128	RAGA 89/144 (nearest Fibonacci grid)	5	4	1.17713
+128	RAGA 89/144 (nearest Fibonacci grid)	8	0	0.844679
+128	RAGA 89/144 (nearest Fibonacci grid)	8	1	0.849591
+128	RAGA 89/144 (nearest Fibonacci grid)	8	2	0.845852
+128	RAGA 89/144 (nearest Fibonacci grid)	8	3	0.851415
+128	RAGA 89/144 (nearest Fibonacci grid)	8	4	0.844786
+128	RAGA 89/144 (nearest Fibonacci grid)	10	0	0.735168
+128	RAGA 89/144 (nearest Fibonacci grid)	10	1	0.741997
+128	RAGA 89/144 (nearest Fibonacci grid)	10	2	0.736212
+128	RAGA 89/144 (nearest Fibonacci grid)	10	3	0.740667
+128	RAGA 89/144 (nearest Fibonacci grid)	10	4	0.738486
+128	RAGA 89/144 (nearest Fibonacci grid)	13	0	0.594033
+128	RAGA 89/144 (nearest Fibonacci grid)	13	1	0.59716
+128	RAGA 89/144 (nearest Fibonacci grid)	13	2	0.593357
+128	RAGA 89/144 (nearest Fibonacci grid)	13	3	0.596369
+128	RAGA 89/144 (nearest Fibonacci grid)	13	4	0.594534
+128	RAGA 89/144 (nearest Fibonacci grid)	20	0	0.444674
+128	RAGA 89/144 (nearest Fibonacci grid)	20	1	0.447834
+128	RAGA 89/144 (nearest Fibonacci grid)	20	2	0.443503
+128	RAGA 89/144 (nearest Fibonacci grid)	20	3	0.444978
+128	RAGA 89/144 (nearest Fibonacci grid)	20	4	0.444991
+128	RAGA 89/144 (nearest Fibonacci grid)	21	0	0.421433
+128	RAGA 89/144 (nearest Fibonacci grid)	21	1	0.423305
+128	RAGA 89/144 (nearest Fibonacci grid)	21	2	0.419979
+128	RAGA 89/144 (nearest Fibonacci grid)	21	3	0.422061
+128	RAGA 89/144 (nearest Fibonacci grid)	21	4	0.421017
+128	RAGA 89/144 (nearest Fibonacci grid)	30	0	0.335469
+128	RAGA 89/144 (nearest Fibonacci grid)	30	1	0.335327
+128	RAGA 89/144 (nearest Fibonacci grid)	30	2	0.333968
+128	RAGA 89/144 (nearest Fibonacci grid)	30	3	0.334519
+128	RAGA 89/144 (nearest Fibonacci grid)	30	4	0.334047
+128	RAGA 89/144 (nearest Fibonacci grid)	34	0	0.294878
+128	RAGA 89/144 (nearest Fibonacci grid)	34	1	0.295229
+128	RAGA 89/144 (nearest Fibonacci grid)	34	2	0.294103
+128	RAGA 89/144 (nearest Fibonacci grid)	34	3	0.294499
+128	RAGA 89/144 (nearest Fibonacci grid)	34	4	0.293638
+128	RAGA 89/144 (nearest Fibonacci grid)	40	0	0.267712
+128	RAGA 89/144 (nearest Fibonacci grid)	40	1	0.26834
+128	RAGA 89/144 (nearest Fibonacci grid)	40	2	0.267304
+128	RAGA 89/144 (nearest Fibonacci grid)	40	3	0.266936
+128	RAGA 89/144 (nearest Fibonacci grid)	40	4	0.266855
+128	RAGA 89/144 (nearest Fibonacci grid)	55	0	0.19915
+128	RAGA 89/144 (nearest Fibonacci grid)	55	1	0.19987
+128	RAGA 89/144 (nearest Fibonacci grid)	55	2	0.199443
+128	RAGA 89/144 (nearest Fibonacci grid)	55	3	0.199419
+128	RAGA 89/144 (nearest Fibonacci grid)	55	4	0.199198
+128	RAGA 89/144 (nearest Fibonacci grid)	60	0	0.189952
+128	RAGA 89/144 (nearest Fibonacci grid)	60	1	0.190781
+128	RAGA 89/144 (nearest Fibonacci grid)	60	2	0.190189
+128	RAGA 89/144 (nearest Fibonacci grid)	60	3	0.190046
+128	RAGA 89/144 (nearest Fibonacci grid)	60	4	0.190249
+128	RAGA 89/144 (nearest Fibonacci grid)	75	0	0.162863
+128	RAGA 89/144 (nearest Fibonacci grid)	75	1	0.163475
+128	RAGA 89/144 (nearest Fibonacci grid)	75	2	0.163396
+128	RAGA 89/144 (nearest Fibonacci grid)	75	3	0.16288
+128	RAGA 89/144 (nearest Fibonacci grid)	75	4	0.16311
+128	RAGA 89/144 (nearest Fibonacci grid)	89	0	0.136541
+128	RAGA 89/144 (nearest Fibonacci grid)	89	1	0.136964
+128	RAGA 89/144 (nearest Fibonacci grid)	89	2	0.136544
+128	RAGA 89/144 (nearest Fibonacci grid)	89	3	0.136162
+128	RAGA 89/144 (nearest Fibonacci grid)	89	4	0.136635
+128	RAGA 89/144 (nearest Fibonacci grid)	100	0	0.126154
+128	RAGA 89/144 (nearest Fibonacci grid)	100	1	0.126535
+128	RAGA 89/144 (nearest Fibonacci grid)	100	2	0.126263
+128	RAGA 89/144 (nearest Fibonacci grid)	100	3	0.12576
+128	RAGA 89/144 (nearest Fibonacci grid)	100	4	0.126273
+128	RAGA 89/144 (nearest Fibonacci grid)	128	0	0.100262
+128	RAGA 89/144 (nearest Fibonacci grid)	128	1	0.100648
+128	RAGA 89/144 (nearest Fibonacci grid)	128	2	0.100193
+128	RAGA 89/144 (nearest Fibonacci grid)	128	3	0.0999282
+128	RAGA 89/144 (nearest Fibonacci grid)	128	4	0.100488
+128	sequential	5	0	2.33653
+128	sequential	5	1	2.34127
+128	sequential	5	2	2.35683
+128	sequential	5	3	2.33966
+128	sequential	5	4	2.31988
+128	sequential	8	0	2.25537
+128	sequential	8	1	2.27676
+128	sequential	8	2	2.26764
+128	sequential	8	3	2.26988
+128	sequential	8	4	2.24
+128	sequential	10	0	2.18656
+128	sequential	10	1	2.17449
+128	sequential	10	2	2.18866
+128	sequential	10	3	2.15978
+128	sequential	10	4	2.16988
+128	sequential	13	0	2.10119
+128	sequential	13	1	2.0889
+128	sequential	13	2	2.1216
+128	sequential	13	3	2.08276
+128	sequential	13	4	2.08249
+128	sequential	20	0	1.94013
+128	sequential	20	1	1.94361
+128	sequential	20	2	1.94214
+128	sequential	20	3	1.91704
+128	sequential	20	4	1.93064
+128	sequential	21	0	1.93611
+128	sequential	21	1	1.93049
+128	sequential	21	2	1.94484
+128	sequential	21	3	1.93181
+128	sequential	21	4	1.91843
+128	sequential	30	0	1.70323
+128	sequential	30	1	1.68091
+128	sequential	30	2	1.71364
+128	sequential	30	3	1.69329
+128	sequential	30	4	1.6771
+128	sequential	34	0	1.63035
+128	sequential	34	1	1.61461
+128	sequential	34	2	1.63212
+128	sequential	34	3	1.61955
+128	sequential	34	4	1.60794
+128	sequential	40	0	1.46955
+128	sequential	40	1	1.45823
+128	sequential	40	2	1.46696
+128	sequential	40	3	1.4512
+128	sequential	40	4	1.45149
+128	sequential	55	0	1.1687
+128	sequential	55	1	1.16941
+128	sequential	55	2	1.17975
+128	sequential	55	3	1.16558
+128	sequential	55	4	1.17638
+128	sequential	60	0	1.07763
+128	sequential	60	1	1.06775
+128	sequential	60	2	1.09131
+128	sequential	60	3	1.06688
+128	sequential	60	4	1.06638
+128	sequential	75	0	0.773855
+128	sequential	75	1	0.774023
+128	sequential	75	2	0.776192
+128	sequential	75	3	0.767251
+128	sequential	75	4	0.761503
+128	sequential	89	0	0.54688
+128	sequential	89	1	0.538786
+128	sequential	89	2	0.541694
+128	sequential	89	3	0.538135
+128	sequential	89	4	0.53372
+128	sequential	100	0	0.389352
+128	sequential	100	1	0.386563
+128	sequential	100	2	0.387746
+128	sequential	100	3	0.385523
+128	sequential	100	4	0.382898
+128	sequential	128	0	0.0940103
+128	sequential	128	1	0.0941039
+128	sequential	128	2	0.093765
+128	sequential	128	3	0.0932409
+128	sequential	128	4	0.0936473
+128	nearest-golden p_g=79	5	0	1.1898
+128	nearest-golden p_g=79	5	1	1.1908
+128	nearest-golden p_g=79	5	2	1.18861
+128	nearest-golden p_g=79	5	3	1.18808
+128	nearest-golden p_g=79	5	4	1.18298
+128	nearest-golden p_g=79	8	0	0.847577
+128	nearest-golden p_g=79	8	1	0.855588
+128	nearest-golden p_g=79	8	2	0.849524
+128	nearest-golden p_g=79	8	3	0.851058
+128	nearest-golden p_g=79	8	4	0.847756
+128	nearest-golden p_g=79	10	0	0.733569
+128	nearest-golden p_g=79	10	1	0.742997
+128	nearest-golden p_g=79	10	2	0.73531
+128	nearest-golden p_g=79	10	3	0.736256
+128	nearest-golden p_g=79	10	4	0.736996
+128	nearest-golden p_g=79	13	0	0.592358
+128	nearest-golden p_g=79	13	1	0.597997
+128	nearest-golden p_g=79	13	2	0.592287
+128	nearest-golden p_g=79	13	3	0.594063
+128	nearest-golden p_g=79	13	4	0.592957
+128	nearest-golden p_g=79	20	0	0.45215
+128	nearest-golden p_g=79	20	1	0.455484
+128	nearest-golden p_g=79	20	2	0.451399
+128	nearest-golden p_g=79	20	3	0.453894
+128	nearest-golden p_g=79	20	4	0.452555
+128	nearest-golden p_g=79	21	0	0.431993
+128	nearest-golden p_g=79	21	1	0.434152
+128	nearest-golden p_g=79	21	2	0.430792
+128	nearest-golden p_g=79	21	3	0.433698
+128	nearest-golden p_g=79	21	4	0.431948
+128	nearest-golden p_g=79	30	0	0.332854
+128	nearest-golden p_g=79	30	1	0.3338
+128	nearest-golden p_g=79	30	2	0.331943
+128	nearest-golden p_g=79	30	3	0.333491
+128	nearest-golden p_g=79	30	4	0.332735
+128	nearest-golden p_g=79	34	0	0.295741
+128	nearest-golden p_g=79	34	1	0.29697
+128	nearest-golden p_g=79	34	2	0.295069
+128	nearest-golden p_g=79	34	3	0.296164
+128	nearest-golden p_g=79	34	4	0.295364
+128	nearest-golden p_g=79	40	0	0.265341
+128	nearest-golden p_g=79	40	1	0.266535
+128	nearest-golden p_g=79	40	2	0.264781
+128	nearest-golden p_g=79	40	3	0.265733
+128	nearest-golden p_g=79	40	4	0.2651
+128	nearest-golden p_g=79	55	0	0.209491
+128	nearest-golden p_g=79	55	1	0.209504
+128	nearest-golden p_g=79	55	2	0.208676
+128	nearest-golden p_g=79	55	3	0.209628
+128	nearest-golden p_g=79	55	4	0.209617
+128	nearest-golden p_g=79	60	0	0.198272
+128	nearest-golden p_g=79	60	1	0.198154
+128	nearest-golden p_g=79	60	2	0.197579
+128	nearest-golden p_g=79	60	3	0.198164
+128	nearest-golden p_g=79	60	4	0.198253
+128	nearest-golden p_g=79	75	0	0.163757
+128	nearest-golden p_g=79	75	1	0.163646
+128	nearest-golden p_g=79	75	2	0.163016
+128	nearest-golden p_g=79	75	3	0.163124
+128	nearest-golden p_g=79	75	4	0.163481
+128	nearest-golden p_g=79	89	0	0.13911
+128	nearest-golden p_g=79	89	1	0.138957
+128	nearest-golden p_g=79	89	2	0.138774
+128	nearest-golden p_g=79	89	3	0.138772
+128	nearest-golden p_g=79	89	4	0.138876
+128	nearest-golden p_g=79	100	0	0.127197
+128	nearest-golden p_g=79	100	1	0.126855
+128	nearest-golden p_g=79	100	2	0.126635
+128	nearest-golden p_g=79	100	3	0.126418
+128	nearest-golden p_g=79	100	4	0.126707
+128	nearest-golden p_g=79	128	0	0.0939913
+128	nearest-golden p_g=79	128	1	0.0940276
+128	nearest-golden p_g=79	128	2	0.0937711
+128	nearest-golden p_g=79	128	3	0.0937564
+128	nearest-golden p_g=79	128	4	0.0938442
+200	Zaremba p=53	5	0	1.26154
+200	Zaremba p=53	5	1	1.25184
+200	Zaremba p=53	5	2	1.27946
+200	Zaremba p=53	5	3	1.24358
+200	Zaremba p=53	5	4	1.25266
+200	Zaremba p=53	8	0	0.86792
+200	Zaremba p=53	8	1	0.858761
+200	Zaremba p=53	8	2	0.866993
+200	Zaremba p=53	8	3	0.861795
+200	Zaremba p=53	8	4	0.860395
+200	Zaremba p=53	10	0	0.753578
+200	Zaremba p=53	10	1	0.749456
+200	Zaremba p=53	10	2	0.752104
+200	Zaremba p=53	10	3	0.748599
+200	Zaremba p=53	10	4	0.751049
+200	Zaremba p=53	13	0	0.6149
+200	Zaremba p=53	13	1	0.615318
+200	Zaremba p=53	13	2	0.619335
+200	Zaremba p=53	13	3	0.614227
+200	Zaremba p=53	13	4	0.617943
+200	Zaremba p=53	20	0	0.448132
+200	Zaremba p=53	20	1	0.447897
+200	Zaremba p=53	20	2	0.448346
+200	Zaremba p=53	20	3	0.447462
+200	Zaremba p=53	20	4	0.450361
+200	Zaremba p=53	21	0	0.436468
+200	Zaremba p=53	21	1	0.436723
+200	Zaremba p=53	21	2	0.437112
+200	Zaremba p=53	21	3	0.435884
+200	Zaremba p=53	21	4	0.439113
+200	Zaremba p=53	30	0	0.330832
+200	Zaremba p=53	30	1	0.332115
+200	Zaremba p=53	30	2	0.33283
+200	Zaremba p=53	30	3	0.331167
+200	Zaremba p=53	30	4	0.331996
+200	Zaremba p=53	34	0	0.291488
+200	Zaremba p=53	34	1	0.292448
+200	Zaremba p=53	34	2	0.293361
+200	Zaremba p=53	34	3	0.292339
+200	Zaremba p=53	34	4	0.293289
+200	Zaremba p=53	40	0	0.26587
+200	Zaremba p=53	40	1	0.266778
+200	Zaremba p=53	40	2	0.266604
+200	Zaremba p=53	40	3	0.266449
+200	Zaremba p=53	40	4	0.26756
+200	Zaremba p=53	55	0	0.21125
+200	Zaremba p=53	55	1	0.211658
+200	Zaremba p=53	55	2	0.211351
+200	Zaremba p=53	55	3	0.21172
+200	Zaremba p=53	55	4	0.21222
+200	Zaremba p=53	60	0	0.198386
+200	Zaremba p=53	60	1	0.19854
+200	Zaremba p=53	60	2	0.198034
+200	Zaremba p=53	60	3	0.198396
+200	Zaremba p=53	60	4	0.19912
+200	Zaremba p=53	75	0	0.160622
+200	Zaremba p=53	75	1	0.160291
+200	Zaremba p=53	75	2	0.159872
+200	Zaremba p=53	75	3	0.159945
+200	Zaremba p=53	75	4	0.160868
+200	Zaremba p=53	89	0	0.135719
+200	Zaremba p=53	89	1	0.135543
+200	Zaremba p=53	89	2	0.134943
+200	Zaremba p=53	89	3	0.135168
+200	Zaremba p=53	89	4	0.136223
+200	Zaremba p=53	100	0	0.125033
+200	Zaremba p=53	100	1	0.124819
+200	Zaremba p=53	100	2	0.124278
+200	Zaremba p=53	100	3	0.124656
+200	Zaremba p=53	100	4	0.125387
+200	Zaremba p=53	200	0	0.0647925
+200	Zaremba p=53	200	1	0.0648295
+200	Zaremba p=53	200	2	0.0646117
+200	Zaremba p=53	200	3	0.0646502
+200	Zaremba p=53	200	4	0.0649326
+200	golden angle 111.25°	5	0	1.18839
+200	golden angle 111.25°	5	1	1.18586
+200	golden angle 111.25°	5	2	1.19369
+200	golden angle 111.25°	5	3	1.1824
+200	golden angle 111.25°	5	4	1.17842
+200	golden angle 111.25°	8	0	0.85159
+200	golden angle 111.25°	8	1	0.851485
+200	golden angle 111.25°	8	2	0.850034
+200	golden angle 111.25°	8	3	0.849278
+200	golden angle 111.25°	8	4	0.848819
+200	golden angle 111.25°	10	0	0.740975
+200	golden angle 111.25°	10	1	0.742688
+200	golden angle 111.25°	10	2	0.740254
+200	golden angle 111.25°	10	3	0.738819
+200	golden angle 111.25°	10	4	0.741106
+200	golden angle 111.25°	13	0	0.596438
+200	golden angle 111.25°	13	1	0.597008
+200	golden angle 111.25°	13	2	0.596368
+200	golden angle 111.25°	13	3	0.596196
+200	golden angle 111.25°	13	4	0.596556
+200	golden angle 111.25°	20	0	0.446734
+200	golden angle 111.25°	20	1	0.448572
+200	golden angle 111.25°	20	2	0.44606
+200	golden angle 111.25°	20	3	0.446079
+200	golden angle 111.25°	20	4	0.447295
+200	golden angle 111.25°	21	0	0.423041
+200	golden angle 111.25°	21	1	0.425034
+200	golden angle 111.25°	21	2	0.423155
+200	golden angle 111.25°	21	3	0.422759
+200	golden angle 111.25°	21	4	0.423609
+200	golden angle 111.25°	30	0	0.335528
+200	golden angle 111.25°	30	1	0.33725
+200	golden angle 111.25°	30	2	0.335442
+200	golden angle 111.25°	30	3	0.335532
+200	golden angle 111.25°	30	4	0.335926
+200	golden angle 111.25°	34	0	0.29517
+200	golden angle 111.25°	34	1	0.296456
+200	golden angle 111.25°	34	2	0.294522
+200	golden angle 111.25°	34	3	0.294932
+200	golden angle 111.25°	34	4	0.295276
+200	golden angle 111.25°	40	0	0.268746
+200	golden angle 111.25°	40	1	0.269974
+200	golden angle 111.25°	40	2	0.268056
+200	golden angle 111.25°	40	3	0.268555
+200	golden angle 111.25°	40	4	0.269391
+200	golden angle 111.25°	55	0	0.202411
+200	golden angle 111.25°	55	1	0.203156
+200	golden angle 111.25°	55	2	0.201564
+200	golden angle 111.25°	55	3	0.201885
+200	golden angle 111.25°	55	4	0.202399
+200	golden angle 111.25°	60	0	0.192646
+200	golden angle 111.25°	60	1	0.193144
+200	golden angle 111.25°	60	2	0.191666
+200	golden angle 111.25°	60	3	0.191966
+200	golden angle 111.25°	60	4	0.192718
+200	golden angle 111.25°	75	0	0.163841
+200	golden angle 111.25°	75	1	0.164002
+200	golden angle 111.25°	75	2	0.16307
+200	golden angle 111.25°	75	3	0.163213
+200	golden angle 111.25°	75	4	0.163656
+200	golden angle 111.25°	89	0	0.134942
+200	golden angle 111.25°	89	1	0.135369
+200	golden angle 111.25°	89	2	0.13425
+200	golden angle 111.25°	89	3	0.134229
+200	golden angle 111.25°	89	4	0.134916
+200	golden angle 111.25°	100	0	0.125922
+200	golden angle 111.25°	100	1	0.126123
+200	golden angle 111.25°	100	2	0.125245
+200	golden angle 111.25°	100	3	0.12519
+200	golden angle 111.25°	100	4	0.125808
+200	golden angle 111.25°	200	0	0.0704131
+200	golden angle 111.25°	200	1	0.0706602
+200	golden angle 111.25°	200	2	0.0705576
+200	golden angle 111.25°	200	3	0.070009
+200	golden angle 111.25°	200	4	0.07064
+200	tiny golden ψ2 68.75°	5	0	1.21623
+200	tiny golden ψ2 68.75°	5	1	1.20646
+200	tiny golden ψ2 68.75°	5	2	1.22311
+200	tiny golden ψ2 68.75°	5	3	1.2079
+200	tiny golden ψ2 68.75°	5	4	1.20413
+200	tiny golden ψ2 68.75°	8	0	0.865553
+200	tiny golden ψ2 68.75°	8	1	0.858758
+200	tiny golden ψ2 68.75°	8	2	0.861526
+200	tiny golden ψ2 68.75°	8	3	0.862124
+200	tiny golden ψ2 68.75°	8	4	0.860333
+200	tiny golden ψ2 68.75°	10	0	0.757087
+200	tiny golden ψ2 68.75°	10	1	0.753585
+200	tiny golden ψ2 68.75°	10	2	0.75324
+200	tiny golden ψ2 68.75°	10	3	0.75491
+200	tiny golden ψ2 68.75°	10	4	0.755187
+200	tiny golden ψ2 68.75°	13	0	0.606929
+200	tiny golden ψ2 68.75°	13	1	0.605652
+200	tiny golden ψ2 68.75°	13	2	0.603256
+200	tiny golden ψ2 68.75°	13	3	0.605494
+200	tiny golden ψ2 68.75°	13	4	0.605736
+200	tiny golden ψ2 68.75°	20	0	0.448812
+200	tiny golden ψ2 68.75°	20	1	0.450669
+200	tiny golden ψ2 68.75°	20	2	0.446947
+200	tiny golden ψ2 68.75°	20	3	0.447869
+200	tiny golden ψ2 68.75°	20	4	0.44869
+200	tiny golden ψ2 68.75°	21	0	0.426722
+200	tiny golden ψ2 68.75°	21	1	0.428667
+200	tiny golden ψ2 68.75°	21	2	0.42566
+200	tiny golden ψ2 68.75°	21	3	0.425753
+200	tiny golden ψ2 68.75°	21	4	0.426515
+200	tiny golden ψ2 68.75°	30	0	0.336488
+200	tiny golden ψ2 68.75°	30	1	0.338057
+200	tiny golden ψ2 68.75°	30	2	0.335284
+200	tiny golden ψ2 68.75°	30	3	0.334467
+200	tiny golden ψ2 68.75°	30	4	0.335553
+200	tiny golden ψ2 68.75°	34	0	0.298232
+200	tiny golden ψ2 68.75°	34	1	0.298052
+200	tiny golden ψ2 68.75°	34	2	0.2967
+200	tiny golden ψ2 68.75°	34	3	0.295927
+200	tiny golden ψ2 68.75°	34	4	0.296717
+200	tiny golden ψ2 68.75°	40	0	0.271232
+200	tiny golden ψ2 68.75°	40	1	0.271189
+200	tiny golden ψ2 68.75°	40	2	0.26973
+200	tiny golden ψ2 68.75°	40	3	0.26895
+200	tiny golden ψ2 68.75°	40	4	0.270066
+200	tiny golden ψ2 68.75°	55	0	0.204006
+200	tiny golden ψ2 68.75°	55	1	0.203606
+200	tiny golden ψ2 68.75°	55	2	0.202652
+200	tiny golden ψ2 68.75°	55	3	0.201812
+200	tiny golden ψ2 68.75°	55	4	0.202518
+200	tiny golden ψ2 68.75°	60	0	0.193871
+200	tiny golden ψ2 68.75°	60	1	0.193669
+200	tiny golden ψ2 68.75°	60	2	0.192368
+200	tiny golden ψ2 68.75°	60	3	0.191819
+200	tiny golden ψ2 68.75°	60	4	0.19252
+200	tiny golden ψ2 68.75°	75	0	0.164439
+200	tiny golden ψ2 68.75°	75	1	0.164176
+200	tiny golden ψ2 68.75°	75	2	0.163629
+200	tiny golden ψ2 68.75°	75	3	0.162805
+200	tiny golden ψ2 68.75°	75	4	0.163256
+200	tiny golden ψ2 68.75°	89	0	0.135552
+200	tiny golden ψ2 68.75°	89	1	0.135276
+200	tiny golden ψ2 68.75°	89	2	0.134427
+200	tiny golden ψ2 68.75°	89	3	0.134413
+200	tiny golden ψ2 68.75°	89	4	0.134666
+200	tiny golden ψ2 68.75°	100	0	0.126153
+200	tiny golden ψ2 68.75°	100	1	0.126028
+200	tiny golden ψ2 68.75°	100	2	0.125442
+200	tiny golden ψ2 68.75°	100	3	0.125204
+200	tiny golden ψ2 68.75°	100	4	0.125453
+200	tiny golden ψ2 68.75°	200	0	0.0704028
+200	tiny golden ψ2 68.75°	200	1	0.0708363
+200	tiny golden ψ2 68.75°	200	2	0.0702922
+200	tiny golden ψ2 68.75°	200	3	0.0702154
+200	tiny golden ψ2 68.75°	200	4	0.0703491
+200	tiny golden ψ7 23.63°	5	0	1.38703
+200	tiny golden ψ7 23.63°	5	1	1.39321
+200	tiny golden ψ7 23.63°	5	2	1.39688
+200	tiny golden ψ7 23.63°	5	3	1.39057
+200	tiny golden ψ7 23.63°	5	4	1.38028
+200	tiny golden ψ7 23.63°	8	0	0.855086
+200	tiny golden ψ7 23.63°	8	1	0.848006
+200	tiny golden ψ7 23.63°	8	2	0.851625
+200	tiny golden ψ7 23.63°	8	3	0.849046
+200	tiny golden ψ7 23.63°	8	4	0.847259
+200	tiny golden ψ7 23.63°	10	0	0.763696
+200	tiny golden ψ7 23.63°	10	1	0.759411
+200	tiny golden ψ7 23.63°	10	2	0.758832
+200	tiny golden ψ7 23.63°	10	3	0.757603
+200	tiny golden ψ7 23.63°	10	4	0.75909
+200	tiny golden ψ7 23.63°	13	0	0.626555
+200	tiny golden ψ7 23.63°	13	1	0.619791
+200	tiny golden ψ7 23.63°	13	2	0.619253
+200	tiny golden ψ7 23.63°	13	3	0.621684
+200	tiny golden ψ7 23.63°	13	4	0.622494
+200	tiny golden ψ7 23.63°	20	0	0.448126
+200	tiny golden ψ7 23.63°	20	1	0.44739
+200	tiny golden ψ7 23.63°	20	2	0.446872
+200	tiny golden ψ7 23.63°	20	3	0.44788
+200	tiny golden ψ7 23.63°	20	4	0.447862
+200	tiny golden ψ7 23.63°	21	0	0.431777
+200	tiny golden ψ7 23.63°	21	1	0.431101
+200	tiny golden ψ7 23.63°	21	2	0.430416
+200	tiny golden ψ7 23.63°	21	3	0.43108
+200	tiny golden ψ7 23.63°	21	4	0.431622
+200	tiny golden ψ7 23.63°	30	0	0.33433
+200	tiny golden ψ7 23.63°	30	1	0.334911
+200	tiny golden ψ7 23.63°	30	2	0.335102
+200	tiny golden ψ7 23.63°	30	3	0.335028
+200	tiny golden ψ7 23.63°	30	4	0.33569
+200	tiny golden ψ7 23.63°	34	0	0.302812
+200	tiny golden ψ7 23.63°	34	1	0.302437
+200	tiny golden ψ7 23.63°	34	2	0.303085
+200	tiny golden ψ7 23.63°	34	3	0.302877
+200	tiny golden ψ7 23.63°	34	4	0.303134
+200	tiny golden ψ7 23.63°	40	0	0.261378
+200	tiny golden ψ7 23.63°	40	1	0.261085
+200	tiny golden ψ7 23.63°	40	2	0.261395
+200	tiny golden ψ7 23.63°	40	3	0.261245
+200	tiny golden ψ7 23.63°	40	4	0.261668
+200	tiny golden ψ7 23.63°	55	0	0.207482
+200	tiny golden ψ7 23.63°	55	1	0.20747
+200	tiny golden ψ7 23.63°	55	2	0.207249
+200	tiny golden ψ7 23.63°	55	3	0.207531
+200	tiny golden ψ7 23.63°	55	4	0.207255
+200	tiny golden ψ7 23.63°	60	0	0.187959
+200	tiny golden ψ7 23.63°	60	1	0.188163
+200	tiny golden ψ7 23.63°	60	2	0.187707
+200	tiny golden ψ7 23.63°	60	3	0.187812
+200	tiny golden ψ7 23.63°	60	4	0.187327
+200	tiny golden ψ7 23.63°	75	0	0.161616
+200	tiny golden ψ7 23.63°	75	1	0.161958
+200	tiny golden ψ7 23.63°	75	2	0.161431
+200	tiny golden ψ7 23.63°	75	3	0.161254
+200	tiny golden ψ7 23.63°	75	4	0.16114
+200	tiny golden ψ7 23.63°	89	0	0.138619
+200	tiny golden ψ7 23.63°	89	1	0.139149
+200	tiny golden ψ7 23.63°	89	2	0.138499
+200	tiny golden ψ7 23.63°	89	3	0.138076
+200	tiny golden ψ7 23.63°	89	4	0.13842
+200	tiny golden ψ7 23.63°	100	0	0.120822
+200	tiny golden ψ7 23.63°	100	1	0.12136
+200	tiny golden ψ7 23.63°	100	2	0.120932
+200	tiny golden ψ7 23.63°	100	3	0.120678
+200	tiny golden ψ7 23.63°	100	4	0.12095
+200	tiny golden ψ7 23.63°	200	0	0.0701014
+200	tiny golden ψ7 23.63°	200	1	0.0705619
+200	tiny golden ψ7 23.63°	200	2	0.0701395
+200	tiny golden ψ7 23.63°	200	3	0.0701944
+200	tiny golden ψ7 23.63°	200	4	0.0705519
+200	RAGA 144/233 (nearest Fibonacci grid)	5	0	1.18837
+200	RAGA 144/233 (nearest Fibonacci grid)	5	1	1.18589
+200	RAGA 144/233 (nearest Fibonacci grid)	5	2	1.19369
+200	RAGA 144/233 (nearest Fibonacci grid)	5	3	1.18241
+200	RAGA 144/233 (nearest Fibonacci grid)	5	4	1.17844
+200	RAGA 144/233 (nearest Fibonacci grid)	8	0	0.851518
+200	RAGA 144/233 (nearest Fibonacci grid)	8	1	0.85145
+200	RAGA 144/233 (nearest Fibonacci grid)	8	2	0.849981
+200	RAGA 144/233 (nearest Fibonacci grid)	8	3	0.849257
+200	RAGA 144/233 (nearest Fibonacci grid)	8	4	0.848799
+200	RAGA 144/233 (nearest Fibonacci grid)	10	0	0.740864
+200	RAGA 144/233 (nearest Fibonacci grid)	10	1	0.742586
+200	RAGA 144/233 (nearest Fibonacci grid)	10	2	0.740136
+200	RAGA 144/233 (nearest Fibonacci grid)	10	3	0.738767
+200	RAGA 144/233 (nearest Fibonacci grid)	10	4	0.741016
+200	RAGA 144/233 (nearest Fibonacci grid)	13	0	0.596348
+200	RAGA 144/233 (nearest Fibonacci grid)	13	1	0.596927
+200	RAGA 144/233 (nearest Fibonacci grid)	13	2	0.596289
+200	RAGA 144/233 (nearest Fibonacci grid)	13	3	0.596189
+200	RAGA 144/233 (nearest Fibonacci grid)	13	4	0.596488
+200	RAGA 144/233 (nearest Fibonacci grid)	20	0	0.446821
+200	RAGA 144/233 (nearest Fibonacci grid)	20	1	0.448675
+200	RAGA 144/233 (nearest Fibonacci grid)	20	2	0.44617
+200	RAGA 144/233 (nearest Fibonacci grid)	20	3	0.446244
+200	RAGA 144/233 (nearest Fibonacci grid)	20	4	0.447422
+200	RAGA 144/233 (nearest Fibonacci grid)	21	0	0.42319
+200	RAGA 144/233 (nearest Fibonacci grid)	21	1	0.425191
+200	RAGA 144/233 (nearest Fibonacci grid)	21	2	0.423302
+200	RAGA 144/233 (nearest Fibonacci grid)	21	3	0.422953
+200	RAGA 144/233 (nearest Fibonacci grid)	21	4	0.423756
+200	RAGA 144/233 (nearest Fibonacci grid)	30	0	0.335497
+200	RAGA 144/233 (nearest Fibonacci grid)	30	1	0.337256
+200	RAGA 144/233 (nearest Fibonacci grid)	30	2	0.335427
+200	RAGA 144/233 (nearest Fibonacci grid)	30	3	0.335516
+200	RAGA 144/233 (nearest Fibonacci grid)	30	4	0.335883
+200	RAGA 144/233 (nearest Fibonacci grid)	34	0	0.295007
+200	RAGA 144/233 (nearest Fibonacci grid)	34	1	0.29636
+200	RAGA 144/233 (nearest Fibonacci grid)	34	2	0.294395
+200	RAGA 144/233 (nearest Fibonacci grid)	34	3	0.294792
+200	RAGA 144/233 (nearest Fibonacci grid)	34	4	0.295124
+200	RAGA 144/233 (nearest Fibonacci grid)	40	0	0.268824
+200	RAGA 144/233 (nearest Fibonacci grid)	40	1	0.270114
+200	RAGA 144/233 (nearest Fibonacci grid)	40	2	0.268154
+200	RAGA 144/233 (nearest Fibonacci grid)	40	3	0.268639
+200	RAGA 144/233 (nearest Fibonacci grid)	40	4	0.26946
+200	RAGA 144/233 (nearest Fibonacci grid)	55	0	0.203001
+200	RAGA 144/233 (nearest Fibonacci grid)	55	1	0.203803
+200	RAGA 144/233 (nearest Fibonacci grid)	55	2	0.202148
+200	RAGA 144/233 (nearest Fibonacci grid)	55	3	0.202496
+200	RAGA 144/233 (nearest Fibonacci grid)	55	4	0.202979
+200	RAGA 144/233 (nearest Fibonacci grid)	60	0	0.19304
+200	RAGA 144/233 (nearest Fibonacci grid)	60	1	0.193579
+200	RAGA 144/233 (nearest Fibonacci grid)	60	2	0.192027
+200	RAGA 144/233 (nearest Fibonacci grid)	60	3	0.19235
+200	RAGA 144/233 (nearest Fibonacci grid)	60	4	0.193084
+200	RAGA 144/233 (nearest Fibonacci grid)	75	0	0.163631
+200	RAGA 144/233 (nearest Fibonacci grid)	75	1	0.163883
+200	RAGA 144/233 (nearest Fibonacci grid)	75	2	0.162818
+200	RAGA 144/233 (nearest Fibonacci grid)	75	3	0.163029
+200	RAGA 144/233 (nearest Fibonacci grid)	75	4	0.163457
+200	RAGA 144/233 (nearest Fibonacci grid)	89	0	0.134171
+200	RAGA 144/233 (nearest Fibonacci grid)	89	1	0.134609
+200	RAGA 144/233 (nearest Fibonacci grid)	89	2	0.133434
+200	RAGA 144/233 (nearest Fibonacci grid)	89	3	0.133479
+200	RAGA 144/233 (nearest Fibonacci grid)	89	4	0.134144
+200	RAGA 144/233 (nearest Fibonacci grid)	100	0	0.125889
+200	RAGA 144/233 (nearest Fibonacci grid)	100	1	0.126128
+200	RAGA 144/233 (nearest Fibonacci grid)	100	2	0.125193
+200	RAGA 144/233 (nearest Fibonacci grid)	100	3	0.125175
+200	RAGA 144/233 (nearest Fibonacci grid)	100	4	0.125804
+200	RAGA 144/233 (nearest Fibonacci grid)	200	0	0.0706961
+200	RAGA 144/233 (nearest Fibonacci grid)	200	1	0.0710918
+200	RAGA 144/233 (nearest Fibonacci grid)	200	2	0.0709047
+200	RAGA 144/233 (nearest Fibonacci grid)	200	3	0.0704985
+200	RAGA 144/233 (nearest Fibonacci grid)	200	4	0.0710632
+200	sequential	5	0	2.41853
+200	sequential	5	1	2.40477
+200	sequential	5	2	2.41818
+200	sequential	5	3	2.41438
+200	sequential	5	4	2.40231
+200	sequential	8	0	2.28914
+200	sequential	8	1	2.30037
+200	sequential	8	2	2.29873
+200	sequential	8	3	2.31654
+200	sequential	8	4	2.30241
+200	sequential	10	0	2.23221
+200	sequential	10	1	2.28232
+200	sequential	10	2	2.25992
+200	sequential	10	3	2.25831
+200	sequential	10	4	2.23445
+200	sequential	13	0	2.24104
+200	sequential	13	1	2.23607
+200	sequential	13	2	2.24495
+200	sequential	13	3	2.2235
+200	sequential	13	4	2.22626
+200	sequential	20	0	2.09626
+200	sequential	20	1	2.09696
+200	sequential	20	2	2.08765
+200	sequential	20	3	2.09495
+200	sequential	20	4	2.08458
+200	sequential	21	0	2.10751
+200	sequential	21	1	2.1124
+200	sequential	21	2	2.1093
+200	sequential	21	3	2.09816
+200	sequential	21	4	2.09745
+200	sequential	30	0	1.95014
+200	sequential	30	1	1.96677
+200	sequential	30	2	1.95004
+200	sequential	30	3	1.9673
+200	sequential	30	4	1.92682
+200	sequential	34	0	1.9478
+200	sequential	34	1	1.93388
+200	sequential	34	2	1.95614
+200	sequential	34	3	1.93844
+200	sequential	34	4	1.9214
+200	sequential	40	0	1.78859
+200	sequential	40	1	1.79616
+200	sequential	40	2	1.77021
+200	sequential	40	3	1.80037
+200	sequential	40	4	1.78143
+200	sequential	55	0	1.57433
+200	sequential	55	1	1.56529
+200	sequential	55	2	1.54036
+200	sequential	55	3	1.56309
+200	sequential	55	4	1.56011
+200	sequential	60	0	1.48174
+200	sequential	60	1	1.49067
+200	sequential	60	2	1.47995
+200	sequential	60	3	1.49534
+200	sequential	60	4	1.46501
+200	sequential	75	0	1.32325
+200	sequential	75	1	1.31871
+200	sequential	75	2	1.30467
+200	sequential	75	3	1.31874
+200	sequential	75	4	1.30944
+200	sequential	89	0	1.11981
+200	sequential	89	1	1.1047
+200	sequential	89	2	1.11459
+200	sequential	89	3	1.12787
+200	sequential	89	4	1.10284
+200	sequential	100	0	0.985283
+200	sequential	100	1	0.989958
+200	sequential	100	2	0.991052
+200	sequential	100	3	0.996983
+200	sequential	100	4	0.977043
+200	sequential	200	0	0.0646605
+200	sequential	200	1	0.0649144
+200	sequential	200	2	0.064934
+200	sequential	200	3	0.0647404
+200	sequential	200	4	0.0649059
+200	nearest-golden p_g=123	5	0	1.19444
+200	nearest-golden p_g=123	5	1	1.18815
+200	nearest-golden p_g=123	5	2	1.20294
+200	nearest-golden p_g=123	5	3	1.18857
+200	nearest-golden p_g=123	5	4	1.18267
+200	nearest-golden p_g=123	8	0	0.858509
+200	nearest-golden p_g=123	8	1	0.853682
+200	nearest-golden p_g=123	8	2	0.855465
+200	nearest-golden p_g=123	8	3	0.855882
+200	nearest-golden p_g=123	8	4	0.856213
+200	nearest-golden p_g=123	10	0	0.73331
+200	nearest-golden p_g=123	10	1	0.729894
+200	nearest-golden p_g=123	10	2	0.731284
+200	nearest-golden p_g=123	10	3	0.73126
+200	nearest-golden p_g=123	10	4	0.734743
+200	nearest-golden p_g=123	13	0	0.594428
+200	nearest-golden p_g=123	13	1	0.593246
+200	nearest-golden p_g=123	13	2	0.593919
+200	nearest-golden p_g=123	13	3	0.593158
+200	nearest-golden p_g=123	13	4	0.595477
+200	nearest-golden p_g=123	20	0	0.494286
+200	nearest-golden p_g=123	20	1	0.494623
+200	nearest-golden p_g=123	20	2	0.494615
+200	nearest-golden p_g=123	20	3	0.493469
+200	nearest-golden p_g=123	20	4	0.496653
+200	nearest-golden p_g=123	21	0	0.480651
+200	nearest-golden p_g=123	21	1	0.481554
+200	nearest-golden p_g=123	21	2	0.481736
+200	nearest-golden p_g=123	21	3	0.480123
+200	nearest-golden p_g=123	21	4	0.482952
+200	nearest-golden p_g=123	30	0	0.405073
+200	nearest-golden p_g=123	30	1	0.406196
+200	nearest-golden p_g=123	30	2	0.405285
+200	nearest-golden p_g=123	30	3	0.405762
+200	nearest-golden p_g=123	30	4	0.405411
+200	nearest-golden p_g=123	34	0	0.391297
+200	nearest-golden p_g=123	34	1	0.391541
+200	nearest-golden p_g=123	34	2	0.390908
+200	nearest-golden p_g=123	34	3	0.390988
+200	nearest-golden p_g=123	34	4	0.392101
+200	nearest-golden p_g=123	40	0	0.372347
+200	nearest-golden p_g=123	40	1	0.37119
+200	nearest-golden p_g=123	40	2	0.371238
+200	nearest-golden p_g=123	40	3	0.371895
+200	nearest-golden p_g=123	40	4	0.372808
+200	nearest-golden p_g=123	55	0	0.329155
+200	nearest-golden p_g=123	55	1	0.329872
+200	nearest-golden p_g=123	55	2	0.329739
+200	nearest-golden p_g=123	55	3	0.32954
+200	nearest-golden p_g=123	55	4	0.330814
+200	nearest-golden p_g=123	60	0	0.317929
+200	nearest-golden p_g=123	60	1	0.318707
+200	nearest-golden p_g=123	60	2	0.318328
+200	nearest-golden p_g=123	60	3	0.317538
+200	nearest-golden p_g=123	60	4	0.319125
+200	nearest-golden p_g=123	75	0	0.281798
+200	nearest-golden p_g=123	75	1	0.28121
+200	nearest-golden p_g=123	75	2	0.281793
+200	nearest-golden p_g=123	75	3	0.281239
+200	nearest-golden p_g=123	75	4	0.281558
+200	nearest-golden p_g=123	89	0	0.247745
+200	nearest-golden p_g=123	89	1	0.247624
+200	nearest-golden p_g=123	89	2	0.247326
+200	nearest-golden p_g=123	89	3	0.247392
+200	nearest-golden p_g=123	89	4	0.248148
+200	nearest-golden p_g=123	100	0	0.223556
+200	nearest-golden p_g=123	100	1	0.22407
+200	nearest-golden p_g=123	100	2	0.224094
+200	nearest-golden p_g=123	100	3	0.224242
+200	nearest-golden p_g=123	100	4	0.223472
+200	nearest-golden p_g=123	200	0	0.0646435
+200	nearest-golden p_g=123	200	1	0.0650263
+200	nearest-golden p_g=123	200	2	0.0647225
+200	nearest-golden p_g=123	200	3	0.0648674
+200	nearest-golden p_g=123	200	4	0.0651543
+256	Zaremba p=75	5	0	1.22493
+256	Zaremba p=75	5	1	1.22424
+256	Zaremba p=75	5	2	1.22639
+256	Zaremba p=75	5	3	1.22608
+256	Zaremba p=75	5	4	1.23219
+256	Zaremba p=75	8	0	0.87199
+256	Zaremba p=75	8	1	0.874006
+256	Zaremba p=75	8	2	0.876184
+256	Zaremba p=75	8	3	0.878185
+256	Zaremba p=75	8	4	0.878722
+256	Zaremba p=75	10	0	0.743425
+256	Zaremba p=75	10	1	0.742614
+256	Zaremba p=75	10	2	0.747991
+256	Zaremba p=75	10	3	0.745892
+256	Zaremba p=75	10	4	0.747853
+256	Zaremba p=75	13	0	0.6277
+256	Zaremba p=75	13	1	0.627111
+256	Zaremba p=75	13	2	0.632627
+256	Zaremba p=75	13	3	0.630341
+256	Zaremba p=75	13	4	0.632251
+256	Zaremba p=75	20	0	0.451766
+256	Zaremba p=75	20	1	0.451178
+256	Zaremba p=75	20	2	0.451555
+256	Zaremba p=75	20	3	0.453458
+256	Zaremba p=75	20	4	0.45235
+256	Zaremba p=75	21	0	0.438577
+256	Zaremba p=75	21	1	0.438004
+256	Zaremba p=75	21	2	0.438885
+256	Zaremba p=75	21	3	0.440198
+256	Zaremba p=75	21	4	0.439198
+256	Zaremba p=75	30	0	0.340033
+256	Zaremba p=75	30	1	0.339719
+256	Zaremba p=75	30	2	0.339117
+256	Zaremba p=75	30	3	0.340821
+256	Zaremba p=75	30	4	0.340274
+256	Zaremba p=75	34	0	0.302428
+256	Zaremba p=75	34	1	0.302852
+256	Zaremba p=75	34	2	0.301483
+256	Zaremba p=75	34	3	0.303196
+256	Zaremba p=75	34	4	0.303669
+256	Zaremba p=75	40	0	0.26235
+256	Zaremba p=75	40	1	0.262344
+256	Zaremba p=75	40	2	0.261888
+256	Zaremba p=75	40	3	0.262108
+256	Zaremba p=75	40	4	0.262475
+256	Zaremba p=75	55	0	0.20383
+256	Zaremba p=75	55	1	0.203661
+256	Zaremba p=75	55	2	0.203272
+256	Zaremba p=75	55	3	0.203706
+256	Zaremba p=75	55	4	0.204257
+256	Zaremba p=75	60	0	0.188343
+256	Zaremba p=75	60	1	0.18822
+256	Zaremba p=75	60	2	0.188165
+256	Zaremba p=75	60	3	0.188393
+256	Zaremba p=75	60	4	0.189136
+256	Zaremba p=75	75	0	0.162974
+256	Zaremba p=75	75	1	0.163021
+256	Zaremba p=75	75	2	0.163195
+256	Zaremba p=75	75	3	0.163245
+256	Zaremba p=75	75	4	0.16359
+256	Zaremba p=75	89	0	0.138755
+256	Zaremba p=75	89	1	0.13868
+256	Zaremba p=75	89	2	0.139254
+256	Zaremba p=75	89	3	0.139072
+256	Zaremba p=75	89	4	0.139032
+256	Zaremba p=75	100	0	0.119797
+256	Zaremba p=75	100	1	0.119843
+256	Zaremba p=75	100	2	0.120411
+256	Zaremba p=75	100	3	0.120475
+256	Zaremba p=75	100	4	0.120041
+256	Zaremba p=75	256	0	0.0539126
+256	Zaremba p=75	256	1	0.0540401
+256	Zaremba p=75	256	2	0.0541812
+256	Zaremba p=75	256	3	0.0539798
+256	Zaremba p=75	256	4	0.0541338
+256	golden angle 111.25°	5	0	1.18031
+256	golden angle 111.25°	5	1	1.17992
+256	golden angle 111.25°	5	2	1.18636
+256	golden angle 111.25°	5	3	1.18597
+256	golden angle 111.25°	5	4	1.18959
+256	golden angle 111.25°	8	0	0.846683
+256	golden angle 111.25°	8	1	0.845671
+256	golden angle 111.25°	8	2	0.849995
+256	golden angle 111.25°	8	3	0.85408
+256	golden angle 111.25°	8	4	0.853816
+256	golden angle 111.25°	10	0	0.738493
+256	golden angle 111.25°	10	1	0.735397
+256	golden angle 111.25°	10	2	0.739821
+256	golden angle 111.25°	10	3	0.74322
+256	golden angle 111.25°	10	4	0.74268
+256	golden angle 111.25°	13	0	0.594891
+256	golden angle 111.25°	13	1	0.593172
+256	golden angle 111.25°	13	2	0.595494
+256	golden angle 111.25°	13	3	0.598646
+256	golden angle 111.25°	13	4	0.600265
+256	golden angle 111.25°	20	0	0.445962
+256	golden angle 111.25°	20	1	0.444732
+256	golden angle 111.25°	20	2	0.446025
+256	golden angle 111.25°	20	3	0.44849
+256	golden angle 111.25°	20	4	0.448271
+256	golden angle 111.25°	21	0	0.422008
+256	golden angle 111.25°	21	1	0.421722
+256	golden angle 111.25°	21	2	0.422721
+256	golden angle 111.25°	21	3	0.42481
+256	golden angle 111.25°	21	4	0.424493
+256	golden angle 111.25°	30	0	0.335338
+256	golden angle 111.25°	30	1	0.33477
+256	golden angle 111.25°	30	2	0.335221
+256	golden angle 111.25°	30	3	0.336391
+256	golden angle 111.25°	30	4	0.33641
+256	golden angle 111.25°	34	0	0.294825
+256	golden angle 111.25°	34	1	0.294216
+256	golden angle 111.25°	34	2	0.294591
+256	golden angle 111.25°	34	3	0.296205
+256	golden angle 111.25°	34	4	0.295495
+256	golden angle 111.25°	40	0	0.268825
+256	golden angle 111.25°	40	1	0.268072
+256	golden angle 111.25°	40	2	0.268211
+256	golden angle 111.25°	40	3	0.269513
+256	golden angle 111.25°	40	4	0.269224
+256	golden angle 111.25°	55	0	0.201915
+256	golden angle 111.25°	55	1	0.201708
+256	golden angle 111.25°	55	2	0.201791
+256	golden angle 111.25°	55	3	0.202272
+256	golden angle 111.25°	55	4	0.202871
+256	golden angle 111.25°	60	0	0.192114
+256	golden angle 111.25°	60	1	0.19197
+256	golden angle 111.25°	60	2	0.191991
+256	golden angle 111.25°	60	3	0.192269
+256	golden angle 111.25°	60	4	0.192924
+256	golden angle 111.25°	75	0	0.163141
+256	golden angle 111.25°	75	1	0.163047
+256	golden angle 111.25°	75	2	0.163593
+256	golden angle 111.25°	75	3	0.16337
+256	golden angle 111.25°	75	4	0.164005
+256	golden angle 111.25°	89	0	0.134829
+256	golden angle 111.25°	89	1	0.134719
+256	golden angle 111.25°	89	2	0.134859
+256	golden angle 111.25°	89	3	0.134668
+256	golden angle 111.25°	89	4	0.135524
+256	golden angle 111.25°	100	0	0.125819
+256	golden angle 111.25°	100	1	0.125631
+256	golden angle 111.25°	100	2	0.125868
+256	golden angle 111.25°	100	3	0.125696
+256	golden angle 111.25°	100	4	0.126286
+256	golden angle 111.25°	256	0	0.056865
+256	golden angle 111.25°	256	1	0.0569815
+256	golden angle 111.25°	256	2	0.0569644
+256	golden angle 111.25°	256	3	0.0570719
+256	golden angle 111.25°	256	4	0.0570993
+256	tiny golden ψ2 68.75°	5	0	1.20554
+256	tiny golden ψ2 68.75°	5	1	1.21084
+256	tiny golden ψ2 68.75°	5	2	1.21159
+256	tiny golden ψ2 68.75°	5	3	1.2168
+256	tiny golden ψ2 68.75°	5	4	1.2174
+256	tiny golden ψ2 68.75°	8	0	0.859024
+256	tiny golden ψ2 68.75°	8	1	0.860431
+256	tiny golden ψ2 68.75°	8	2	0.860621
+256	tiny golden ψ2 68.75°	8	3	0.865466
+256	tiny golden ψ2 68.75°	8	4	0.869376
+256	tiny golden ψ2 68.75°	10	0	0.751757
+256	tiny golden ψ2 68.75°	10	1	0.752326
+256	tiny golden ψ2 68.75°	10	2	0.75421
+256	tiny golden ψ2 68.75°	10	3	0.757213
+256	tiny golden ψ2 68.75°	10	4	0.759896
+256	tiny golden ψ2 68.75°	13	0	0.602955
+256	tiny golden ψ2 68.75°	13	1	0.604348
+256	tiny golden ψ2 68.75°	13	2	0.606488
+256	tiny golden ψ2 68.75°	13	3	0.606927
+256	tiny golden ψ2 68.75°	13	4	0.610761
+256	tiny golden ψ2 68.75°	20	0	0.447283
+256	tiny golden ψ2 68.75°	20	1	0.446451
+256	tiny golden ψ2 68.75°	20	2	0.44895
+256	tiny golden ψ2 68.75°	20	3	0.449527
+256	tiny golden ψ2 68.75°	20	4	0.450563
+256	tiny golden ψ2 68.75°	21	0	0.425011
+256	tiny golden ψ2 68.75°	21	1	0.426046
+256	tiny golden ψ2 68.75°	21	2	0.426492
+256	tiny golden ψ2 68.75°	21	3	0.426972
+256	tiny golden ψ2 68.75°	21	4	0.42782
+256	tiny golden ψ2 68.75°	30	0	0.334691
+256	tiny golden ψ2 68.75°	30	1	0.335123
+256	tiny golden ψ2 68.75°	30	2	0.334732
+256	tiny golden ψ2 68.75°	30	3	0.33547
+256	tiny golden ψ2 68.75°	30	4	0.336733
+256	tiny golden ψ2 68.75°	34	0	0.296467
+256	tiny golden ψ2 68.75°	34	1	0.296677
+256	tiny golden ψ2 68.75°	34	2	0.295779
+256	tiny golden ψ2 68.75°	34	3	0.297351
+256	tiny golden ψ2 68.75°	34	4	0.298293
+256	tiny golden ψ2 68.75°	40	0	0.269859
+256	tiny golden ψ2 68.75°	40	1	0.269783
+256	tiny golden ψ2 68.75°	40	2	0.269191
+256	tiny golden ψ2 68.75°	40	3	0.270189
+256	tiny golden ψ2 68.75°	40	4	0.271162
+256	tiny golden ψ2 68.75°	55	0	0.202552
+256	tiny golden ψ2 68.75°	55	1	0.202487
+256	tiny golden ψ2 68.75°	55	2	0.202346
+256	tiny golden ψ2 68.75°	55	3	0.203108
+256	tiny golden ψ2 68.75°	55	4	0.204084
+256	tiny golden ψ2 68.75°	60	0	0.192581
+256	tiny golden ψ2 68.75°	60	1	0.192389
+256	tiny golden ψ2 68.75°	60	2	0.192349
+256	tiny golden ψ2 68.75°	60	3	0.192909
+256	tiny golden ψ2 68.75°	60	4	0.193934
+256	tiny golden ψ2 68.75°	75	0	0.163266
+256	tiny golden ψ2 68.75°	75	1	0.163175
+256	tiny golden ψ2 68.75°	75	2	0.163285
+256	tiny golden ψ2 68.75°	75	3	0.163526
+256	tiny golden ψ2 68.75°	75	4	0.16431
+256	tiny golden ψ2 68.75°	89	0	0.134775
+256	tiny golden ψ2 68.75°	89	1	0.13457
+256	tiny golden ψ2 68.75°	89	2	0.134768
+256	tiny golden ψ2 68.75°	89	3	0.134683
+256	tiny golden ψ2 68.75°	89	4	0.135369
+256	tiny golden ψ2 68.75°	100	0	0.125562
+256	tiny golden ψ2 68.75°	100	1	0.125429
+256	tiny golden ψ2 68.75°	100	2	0.125497
+256	tiny golden ψ2 68.75°	100	3	0.125549
+256	tiny golden ψ2 68.75°	100	4	0.125928
+256	tiny golden ψ2 68.75°	256	0	0.0569356
+256	tiny golden ψ2 68.75°	256	1	0.0570591
+256	tiny golden ψ2 68.75°	256	2	0.0566489
+256	tiny golden ψ2 68.75°	256	3	0.0566605
+256	tiny golden ψ2 68.75°	256	4	0.0569076
+256	tiny golden ψ7 23.63°	5	0	1.38439
+256	tiny golden ψ7 23.63°	5	1	1.37882
+256	tiny golden ψ7 23.63°	5	2	1.39423
+256	tiny golden ψ7 23.63°	5	3	1.3856
+256	tiny golden ψ7 23.63°	5	4	1.39105
+256	tiny golden ψ7 23.63°	8	0	0.847313
+256	tiny golden ψ7 23.63°	8	1	0.847096
+256	tiny golden ψ7 23.63°	8	2	0.848885
+256	tiny golden ψ7 23.63°	8	3	0.852818
+256	tiny golden ψ7 23.63°	8	4	0.851062
+256	tiny golden ψ7 23.63°	10	0	0.757213
+256	tiny golden ψ7 23.63°	10	1	0.756455
+256	tiny golden ψ7 23.63°	10	2	0.758125
+256	tiny golden ψ7 23.63°	10	3	0.760015
+256	tiny golden ψ7 23.63°	10	4	0.757995
+256	tiny golden ψ7 23.63°	13	0	0.620239
+256	tiny golden ψ7 23.63°	13	1	0.619691
+256	tiny golden ψ7 23.63°	13	2	0.622642
+256	tiny golden ψ7 23.63°	13	3	0.62407
+256	tiny golden ψ7 23.63°	13	4	0.624422
+256	tiny golden ψ7 23.63°	20	0	0.445811
+256	tiny golden ψ7 23.63°	20	1	0.445759
+256	tiny golden ψ7 23.63°	20	2	0.44666
+256	tiny golden ψ7 23.63°	20	3	0.448682
+256	tiny golden ψ7 23.63°	20	4	0.449355
+256	tiny golden ψ7 23.63°	21	0	0.428882
+256	tiny golden ψ7 23.63°	21	1	0.429555
+256	tiny golden ψ7 23.63°	21	2	0.430554
+256	tiny golden ψ7 23.63°	21	3	0.431855
+256	tiny golden ψ7 23.63°	21	4	0.432229
+256	tiny golden ψ7 23.63°	30	0	0.333179
+256	tiny golden ψ7 23.63°	30	1	0.334124
+256	tiny golden ψ7 23.63°	30	2	0.33435
+256	tiny golden ψ7 23.63°	30	3	0.335469
+256	tiny golden ψ7 23.63°	30	4	0.33575
+256	tiny golden ψ7 23.63°	34	0	0.300917
+256	tiny golden ψ7 23.63°	34	1	0.302353
+256	tiny golden ψ7 23.63°	34	2	0.301297
+256	tiny golden ψ7 23.63°	34	3	0.303766
+256	tiny golden ψ7 23.63°	34	4	0.303512
+256	tiny golden ψ7 23.63°	40	0	0.259752
+256	tiny golden ψ7 23.63°	40	1	0.26055
+256	tiny golden ψ7 23.63°	40	2	0.260001
+256	tiny golden ψ7 23.63°	40	3	0.261613
+256	tiny golden ψ7 23.63°	40	4	0.26109
+256	tiny golden ψ7 23.63°	55	0	0.206184
+256	tiny golden ψ7 23.63°	55	1	0.206831
+256	tiny golden ψ7 23.63°	55	2	0.206527
+256	tiny golden ψ7 23.63°	55	3	0.2072
+256	tiny golden ψ7 23.63°	55	4	0.207271
+256	tiny golden ψ7 23.63°	60	0	0.187178
+256	tiny golden ψ7 23.63°	60	1	0.187669
+256	tiny golden ψ7 23.63°	60	2	0.187146
+256	tiny golden ψ7 23.63°	60	3	0.187961
+256	tiny golden ψ7 23.63°	60	4	0.187835
+256	tiny golden ψ7 23.63°	75	0	0.161267
+256	tiny golden ψ7 23.63°	75	1	0.161762
+256	tiny golden ψ7 23.63°	75	2	0.161153
+256	tiny golden ψ7 23.63°	75	3	0.161436
+256	tiny golden ψ7 23.63°	75	4	0.161642
+256	tiny golden ψ7 23.63°	89	0	0.138346
+256	tiny golden ψ7 23.63°	89	1	0.138746
+256	tiny golden ψ7 23.63°	89	2	0.138285
+256	tiny golden ψ7 23.63°	89	3	0.138547
+256	tiny golden ψ7 23.63°	89	4	0.138551
+256	tiny golden ψ7 23.63°	100	0	0.121111
+256	tiny golden ψ7 23.63°	100	1	0.12142
+256	tiny golden ψ7 23.63°	100	2	0.120986
+256	tiny golden ψ7 23.63°	100	3	0.12102
+256	tiny golden ψ7 23.63°	100	4	0.121079
+256	tiny golden ψ7 23.63°	256	0	0.0559532
+256	tiny golden ψ7 23.63°	256	1	0.0561725
+256	tiny golden ψ7 23.63°	256	2	0.0559946
+256	tiny golden ψ7 23.63°	256	3	0.0559287
+256	tiny golden ψ7 23.63°	256	4	0.0560308
+256	RAGA 144/233 (nearest Fibonacci grid)	5	0	1.18031
+256	RAGA 144/233 (nearest Fibonacci grid)	5	1	1.17995
+256	RAGA 144/233 (nearest Fibonacci grid)	5	2	1.18642
+256	RAGA 144/233 (nearest Fibonacci grid)	5	3	1.18597
+256	RAGA 144/233 (nearest Fibonacci grid)	5	4	1.18959
+256	RAGA 144/233 (nearest Fibonacci grid)	8	0	0.846617
+256	RAGA 144/233 (nearest Fibonacci grid)	8	1	0.845649
+256	RAGA 144/233 (nearest Fibonacci grid)	8	2	0.850006
+256	RAGA 144/233 (nearest Fibonacci grid)	8	3	0.854014
+256	RAGA 144/233 (nearest Fibonacci grid)	8	4	0.853772
+256	RAGA 144/233 (nearest Fibonacci grid)	10	0	0.738362
+256	RAGA 144/233 (nearest Fibonacci grid)	10	1	0.735322
+256	RAGA 144/233 (nearest Fibonacci grid)	10	2	0.739764
+256	RAGA 144/233 (nearest Fibonacci grid)	10	3	0.743097
+256	RAGA 144/233 (nearest Fibonacci grid)	10	4	0.742602
+256	RAGA 144/233 (nearest Fibonacci grid)	13	0	0.594817
+256	RAGA 144/233 (nearest Fibonacci grid)	13	1	0.593128
+256	RAGA 144/233 (nearest Fibonacci grid)	13	2	0.595483
+256	RAGA 144/233 (nearest Fibonacci grid)	13	3	0.598583
+256	RAGA 144/233 (nearest Fibonacci grid)	13	4	0.600233
+256	RAGA 144/233 (nearest Fibonacci grid)	20	0	0.446081
+256	RAGA 144/233 (nearest Fibonacci grid)	20	1	0.444861
+256	RAGA 144/233 (nearest Fibonacci grid)	20	2	0.446182
+256	RAGA 144/233 (nearest Fibonacci grid)	20	3	0.448617
+256	RAGA 144/233 (nearest Fibonacci grid)	20	4	0.448419
+256	RAGA 144/233 (nearest Fibonacci grid)	21	0	0.422193
+256	RAGA 144/233 (nearest Fibonacci grid)	21	1	0.421889
+256	RAGA 144/233 (nearest Fibonacci grid)	21	2	0.422907
+256	RAGA 144/233 (nearest Fibonacci grid)	21	3	0.424976
+256	RAGA 144/233 (nearest Fibonacci grid)	21	4	0.424687
+256	RAGA 144/233 (nearest Fibonacci grid)	30	0	0.335357
+256	RAGA 144/233 (nearest Fibonacci grid)	30	1	0.334788
+256	RAGA 144/233 (nearest Fibonacci grid)	30	2	0.335256
+256	RAGA 144/233 (nearest Fibonacci grid)	30	3	0.336382
+256	RAGA 144/233 (nearest Fibonacci grid)	30	4	0.336417
+256	RAGA 144/233 (nearest Fibonacci grid)	34	0	0.294698
+256	RAGA 144/233 (nearest Fibonacci grid)	34	1	0.29415
+256	RAGA 144/233 (nearest Fibonacci grid)	34	2	0.294514
+256	RAGA 144/233 (nearest Fibonacci grid)	34	3	0.296051
+256	RAGA 144/233 (nearest Fibonacci grid)	34	4	0.295397
+256	RAGA 144/233 (nearest Fibonacci grid)	40	0	0.268927
+256	RAGA 144/233 (nearest Fibonacci grid)	40	1	0.268238
+256	RAGA 144/233 (nearest Fibonacci grid)	40	2	0.268377
+256	RAGA 144/233 (nearest Fibonacci grid)	40	3	0.269599
+256	RAGA 144/233 (nearest Fibonacci grid)	40	4	0.269387
+256	RAGA 144/233 (nearest Fibonacci grid)	55	0	0.202514
+256	RAGA 144/233 (nearest Fibonacci grid)	55	1	0.20237
+256	RAGA 144/233 (nearest Fibonacci grid)	55	2	0.202461
+256	RAGA 144/233 (nearest Fibonacci grid)	55	3	0.202872
+256	RAGA 144/233 (nearest Fibonacci grid)	55	4	0.203503
+256	RAGA 144/233 (nearest Fibonacci grid)	60	0	0.192499
+256	RAGA 144/233 (nearest Fibonacci grid)	60	1	0.192401
+256	RAGA 144/233 (nearest Fibonacci grid)	60	2	0.192442
+256	RAGA 144/233 (nearest Fibonacci grid)	60	3	0.19267
+256	RAGA 144/233 (nearest Fibonacci grid)	60	4	0.193339
+256	RAGA 144/233 (nearest Fibonacci grid)	75	0	0.162927
+256	RAGA 144/233 (nearest Fibonacci grid)	75	1	0.162901
+256	RAGA 144/233 (nearest Fibonacci grid)	75	2	0.163446
+256	RAGA 144/233 (nearest Fibonacci grid)	75	3	0.163225
+256	RAGA 144/233 (nearest Fibonacci grid)	75	4	0.163835
+256	RAGA 144/233 (nearest Fibonacci grid)	89	0	0.134066
+256	RAGA 144/233 (nearest Fibonacci grid)	89	1	0.134005
+256	RAGA 144/233 (nearest Fibonacci grid)	89	2	0.134099
+256	RAGA 144/233 (nearest Fibonacci grid)	89	3	0.133899
+256	RAGA 144/233 (nearest Fibonacci grid)	89	4	0.134721
+256	RAGA 144/233 (nearest Fibonacci grid)	100	0	0.125792
+256	RAGA 144/233 (nearest Fibonacci grid)	100	1	0.125679
+256	RAGA 144/233 (nearest Fibonacci grid)	100	2	0.125865
+256	RAGA 144/233 (nearest Fibonacci grid)	100	3	0.125667
+256	RAGA 144/233 (nearest Fibonacci grid)	100	4	0.126226
+256	RAGA 144/233 (nearest Fibonacci grid)	256	0	0.055981
+256	RAGA 144/233 (nearest Fibonacci grid)	256	1	0.0561169
+256	RAGA 144/233 (nearest Fibonacci grid)	256	2	0.056133
+256	RAGA 144/233 (nearest Fibonacci grid)	256	3	0.056173
+256	RAGA 144/233 (nearest Fibonacci grid)	256	4	0.0560946
+256	sequential	5	0	2.4419
+256	sequential	5	1	2.44569
+256	sequential	5	2	2.47853
+256	sequential	5	3	2.46099
+256	sequential	5	4	2.48554
+256	sequential	8	0	2.31466
+256	sequential	8	1	2.28215
+256	sequential	8	2	2.32726
+256	sequential	8	3	2.33137
+256	sequential	8	4	2.35309
+256	sequential	10	0	2.30633
+256	sequential	10	1	2.2894
+256	sequential	10	2	2.30841
+256	sequential	10	3	2.28157
+256	sequential	10	4	2.3049
+256	sequential	13	0	2.24199
+256	sequential	13	1	2.23994
+256	sequential	13	2	2.25374
+256	sequential	13	3	2.25206
+256	sequential	13	4	2.26986
+256	sequential	20	0	2.16037
+256	sequential	20	1	2.14049
+256	sequential	20	2	2.16017
+256	sequential	20	3	2.17136
+256	sequential	20	4	2.17163
+256	sequential	21	0	2.108
+256	sequential	21	1	2.10021
+256	sequential	21	2	2.12556
+256	sequential	21	3	2.12133
+256	sequential	21	4	2.13393
+256	sequential	30	0	2.01601
+256	sequential	30	1	2.01815
+256	sequential	30	2	2.02955
+256	sequential	30	3	2.01703
+256	sequential	30	4	2.03475
+256	sequential	34	0	2.00506
+256	sequential	34	1	2.00465
+256	sequential	34	2	2.01451
+256	sequential	34	3	1.99551
+256	sequential	34	4	2.0157
+256	sequential	40	0	1.90504
+256	sequential	40	1	1.90778
+256	sequential	40	2	1.92292
+256	sequential	40	3	1.91619
+256	sequential	40	4	1.92829
+256	sequential	55	0	1.73551
+256	sequential	55	1	1.71875
+256	sequential	55	2	1.74678
+256	sequential	55	3	1.74461
+256	sequential	55	4	1.77783
+256	sequential	60	0	1.67274
+256	sequential	60	1	1.67357
+256	sequential	60	2	1.68256
+256	sequential	60	3	1.68907
+256	sequential	60	4	1.67815
+256	sequential	75	0	1.49589
+256	sequential	75	1	1.48696
+256	sequential	75	2	1.50261
+256	sequential	75	3	1.48418
+256	sequential	75	4	1.50942
+256	sequential	89	0	1.38685
+256	sequential	89	1	1.39144
+256	sequential	89	2	1.39273
+256	sequential	89	3	1.38863
+256	sequential	89	4	1.39947
+256	sequential	100	0	1.22363
+256	sequential	100	1	1.22303
+256	sequential	100	2	1.23108
+256	sequential	100	3	1.21897
+256	sequential	100	4	1.24184
+256	sequential	256	0	0.0541232
+256	sequential	256	1	0.0540098
+256	sequential	256	2	0.0541009
+256	sequential	256	3	0.0540087
+256	sequential	256	4	0.0540161
+256	nearest-golden p_g=159	5	0	1.18646
+256	nearest-golden p_g=159	5	1	1.18526
+256	nearest-golden p_g=159	5	2	1.19089
+256	nearest-golden p_g=159	5	3	1.19105
+256	nearest-golden p_g=159	5	4	1.20112
+256	nearest-golden p_g=159	8	0	0.848903
+256	nearest-golden p_g=159	8	1	0.843701
+256	nearest-golden p_g=159	8	2	0.848329
+256	nearest-golden p_g=159	8	3	0.851468
+256	nearest-golden p_g=159	8	4	0.856973
+256	nearest-golden p_g=159	10	0	0.755078
+256	nearest-golden p_g=159	10	1	0.748832
+256	nearest-golden p_g=159	10	2	0.754547
+256	nearest-golden p_g=159	10	3	0.755433
+256	nearest-golden p_g=159	10	4	0.760193
+256	nearest-golden p_g=159	13	0	0.620483
+256	nearest-golden p_g=159	13	1	0.617354
+256	nearest-golden p_g=159	13	2	0.621023
+256	nearest-golden p_g=159	13	3	0.620789
+256	nearest-golden p_g=159	13	4	0.624766
+256	nearest-golden p_g=159	20	0	0.451235
+256	nearest-golden p_g=159	20	1	0.449496
+256	nearest-golden p_g=159	20	2	0.451464
+256	nearest-golden p_g=159	20	3	0.45273
+256	nearest-golden p_g=159	20	4	0.453477
+256	nearest-golden p_g=159	21	0	0.432791
+256	nearest-golden p_g=159	21	1	0.431097
+256	nearest-golden p_g=159	21	2	0.432918
+256	nearest-golden p_g=159	21	3	0.434392
+256	nearest-golden p_g=159	21	4	0.435163
+256	nearest-golden p_g=159	30	0	0.322416
+256	nearest-golden p_g=159	30	1	0.320961
+256	nearest-golden p_g=159	30	2	0.320831
+256	nearest-golden p_g=159	30	3	0.322087
+256	nearest-golden p_g=159	30	4	0.322435
+256	nearest-golden p_g=159	34	0	0.299093
+256	nearest-golden p_g=159	34	1	0.297821
+256	nearest-golden p_g=159	34	2	0.297941
+256	nearest-golden p_g=159	34	3	0.298337
+256	nearest-golden p_g=159	34	4	0.298915
+256	nearest-golden p_g=159	40	0	0.269255
+256	nearest-golden p_g=159	40	1	0.268713
+256	nearest-golden p_g=159	40	2	0.268505
+256	nearest-golden p_g=159	40	3	0.269557
+256	nearest-golden p_g=159	40	4	0.269131
+256	nearest-golden p_g=159	55	0	0.21084
+256	nearest-golden p_g=159	55	1	0.210486
+256	nearest-golden p_g=159	55	2	0.210828
+256	nearest-golden p_g=159	55	3	0.210323
+256	nearest-golden p_g=159	55	4	0.21056
+256	nearest-golden p_g=159	60	0	0.192671
+256	nearest-golden p_g=159	60	1	0.192365
+256	nearest-golden p_g=159	60	2	0.19299
+256	nearest-golden p_g=159	60	3	0.19276
+256	nearest-golden p_g=159	60	4	0.192812
+256	nearest-golden p_g=159	75	0	0.159026
+256	nearest-golden p_g=159	75	1	0.159104
+256	nearest-golden p_g=159	75	2	0.159285
+256	nearest-golden p_g=159	75	3	0.159465
+256	nearest-golden p_g=159	75	4	0.15949
+256	nearest-golden p_g=159	89	0	0.135874
+256	nearest-golden p_g=159	89	1	0.136062
+256	nearest-golden p_g=159	89	2	0.135714
+256	nearest-golden p_g=159	89	3	0.135967
+256	nearest-golden p_g=159	89	4	0.136092
+256	nearest-golden p_g=159	100	0	0.122001
+256	nearest-golden p_g=159	100	1	0.122206
+256	nearest-golden p_g=159	100	2	0.122037
+256	nearest-golden p_g=159	100	3	0.122162
+256	nearest-golden p_g=159	100	4	0.122239
+256	nearest-golden p_g=159	256	0	0.0541119
+256	nearest-golden p_g=159	256	1	0.0540681
+256	nearest-golden p_g=159	256	2	0.0540458
+256	nearest-golden p_g=159	256	3	0.0539541
+256	nearest-golden p_g=159	256	4	0.0541641
+360	Zaremba p=157	5	0	1.22751
+360	Zaremba p=157	5	1	1.23647
+360	Zaremba p=157	5	2	1.23078
+360	Zaremba p=157	5	3	1.22558
+360	Zaremba p=157	5	4	1.23367
+360	Zaremba p=157	8	0	0.864187
+360	Zaremba p=157	8	1	0.869057
+360	Zaremba p=157	8	2	0.86442
+360	Zaremba p=157	8	3	0.865642
+360	Zaremba p=157	8	4	0.867835
+360	Zaremba p=157	10	0	0.751227
+360	Zaremba p=157	10	1	0.751338
+360	Zaremba p=157	10	2	0.749657
+360	Zaremba p=157	10	3	0.750062
+360	Zaremba p=157	10	4	0.751889
+360	Zaremba p=157	13	0	0.626889
+360	Zaremba p=157	13	1	0.625534
+360	Zaremba p=157	13	2	0.626313
+360	Zaremba p=157	13	3	0.625199
+360	Zaremba p=157	13	4	0.625988
+360	Zaremba p=157	20	0	0.454042
+360	Zaremba p=157	20	1	0.453519
+360	Zaremba p=157	20	2	0.452178
+360	Zaremba p=157	20	3	0.452518
+360	Zaremba p=157	20	4	0.451995
+360	Zaremba p=157	21	0	0.436736
+360	Zaremba p=157	21	1	0.436451
+360	Zaremba p=157	21	2	0.435281
+360	Zaremba p=157	21	3	0.435306
+360	Zaremba p=157	21	4	0.434963
+360	Zaremba p=157	30	0	0.337252
+360	Zaremba p=157	30	1	0.336486
+360	Zaremba p=157	30	2	0.336533
+360	Zaremba p=157	30	3	0.336267
+360	Zaremba p=157	30	4	0.336053
+360	Zaremba p=157	34	0	0.302002
+360	Zaremba p=157	34	1	0.301557
+360	Zaremba p=157	34	2	0.301706
+360	Zaremba p=157	34	3	0.301651
+360	Zaremba p=157	34	4	0.301208
+360	Zaremba p=157	40	0	0.259534
+360	Zaremba p=157	40	1	0.259022
+360	Zaremba p=157	40	2	0.258984
+360	Zaremba p=157	40	3	0.259156
+360	Zaremba p=157	40	4	0.259067
+360	Zaremba p=157	55	0	0.208833
+360	Zaremba p=157	55	1	0.208889
+360	Zaremba p=157	55	2	0.208954
+360	Zaremba p=157	55	3	0.208565
+360	Zaremba p=157	55	4	0.208834
+360	Zaremba p=157	60	0	0.198478
+360	Zaremba p=157	60	1	0.198055
+360	Zaremba p=157	60	2	0.198485
+360	Zaremba p=157	60	3	0.198198
+360	Zaremba p=157	60	4	0.198425
+360	Zaremba p=157	75	0	0.165487
+360	Zaremba p=157	75	1	0.165165
+360	Zaremba p=157	75	2	0.165202
+360	Zaremba p=157	75	3	0.165144
+360	Zaremba p=157	75	4	0.165489
+360	Zaremba p=157	89	0	0.137965
+360	Zaremba p=157	89	1	0.13763
+360	Zaremba p=157	89	2	0.1377
+360	Zaremba p=157	89	3	0.137653
+360	Zaremba p=157	89	4	0.138126
+360	Zaremba p=157	100	0	0.123336
+360	Zaremba p=157	100	1	0.123088
+360	Zaremba p=157	100	2	0.123165
+360	Zaremba p=157	100	3	0.123113
+360	Zaremba p=157	100	4	0.123421
+360	Zaremba p=157	360	0	0.0435044
+360	Zaremba p=157	360	1	0.0434392
+360	Zaremba p=157	360	2	0.0435105
+360	Zaremba p=157	360	3	0.0434573
+360	Zaremba p=157	360	4	0.0433293
+360	golden angle 111.25°	5	0	1.17982
+360	golden angle 111.25°	5	1	1.19187
+360	golden angle 111.25°	5	2	1.18872
+360	golden angle 111.25°	5	3	1.18102
+360	golden angle 111.25°	5	4	1.19192
+360	golden angle 111.25°	8	0	0.847289
+360	golden angle 111.25°	8	1	0.852181
+360	golden angle 111.25°	8	2	0.851464
+360	golden angle 111.25°	8	3	0.84764
+360	golden angle 111.25°	8	4	0.852765
+360	golden angle 111.25°	10	0	0.738557
+360	golden angle 111.25°	10	1	0.743579
+360	golden angle 111.25°	10	2	0.741715
+360	golden angle 111.25°	10	3	0.737646
+360	golden angle 111.25°	10	4	0.74254
+360	golden angle 111.25°	13	0	0.595965
+360	golden angle 111.25°	13	1	0.598493
+360	golden angle 111.25°	13	2	0.598337
+360	golden angle 111.25°	13	3	0.594883
+360	golden angle 111.25°	13	4	0.598688
+360	golden angle 111.25°	20	0	0.446653
+360	golden angle 111.25°	20	1	0.447422
+360	golden angle 111.25°	20	2	0.447647
+360	golden angle 111.25°	20	3	0.445675
+360	golden angle 111.25°	20	4	0.448303
+360	golden angle 111.25°	21	0	0.42338
+360	golden angle 111.25°	21	1	0.423885
+360	golden angle 111.25°	21	2	0.423812
+360	golden angle 111.25°	21	3	0.422284
+360	golden angle 111.25°	21	4	0.425344
+360	golden angle 111.25°	30	0	0.335988
+360	golden angle 111.25°	30	1	0.335717
+360	golden angle 111.25°	30	2	0.336723
+360	golden angle 111.25°	30	3	0.335418
+360	golden angle 111.25°	30	4	0.337935
+360	golden angle 111.25°	34	0	0.294935
+360	golden angle 111.25°	34	1	0.294928
+360	golden angle 111.25°	34	2	0.29558
+360	golden angle 111.25°	34	3	0.294894
+360	golden angle 111.25°	34	4	0.296709
+360	golden angle 111.25°	40	0	0.268444
+360	golden angle 111.25°	40	1	0.26833
+360	golden angle 111.25°	40	2	0.268893
+360	golden angle 111.25°	40	3	0.268512
+360	golden angle 111.25°	40	4	0.270092
+360	golden angle 111.25°	55	0	0.202073
+360	golden angle 111.25°	55	1	0.201648
+360	golden angle 111.25°	55	2	0.20227
+360	golden angle 111.25°	55	3	0.202196
+360	golden angle 111.25°	55	4	0.203099
+360	golden angle 111.25°	60	0	0.192281
+360	golden angle 111.25°	60	1	0.191654
+360	golden angle 111.25°	60	2	0.19226
+360	golden angle 111.25°	60	3	0.192278
+360	golden angle 111.25°	60	4	0.193363
+360	golden angle 111.25°	75	0	0.163651
+360	golden angle 111.25°	75	1	0.162989
+360	golden angle 111.25°	75	2	0.163406
+360	golden angle 111.25°	75	3	0.163814
+360	golden angle 111.25°	75	4	0.164225
+360	golden angle 111.25°	89	0	0.134794
+360	golden angle 111.25°	89	1	0.134518
+360	golden angle 111.25°	89	2	0.134534
+360	golden angle 111.25°	89	3	0.134811
+360	golden angle 111.25°	89	4	0.135364
+360	golden angle 111.25°	100	0	0.1258
+360	golden angle 111.25°	100	1	0.125489
+360	golden angle 111.25°	100	2	0.125507
+360	golden angle 111.25°	100	3	0.125966
+360	golden angle 111.25°	100	4	0.126243
+360	golden angle 111.25°	360	0	0.0448535
+360	golden angle 111.25°	360	1	0.0449913
+360	golden angle 111.25°	360	2	0.0450192
+360	golden angle 111.25°	360	3	0.045173
+360	golden angle 111.25°	360	4	0.0448667
+360	tiny golden ψ2 68.75°	5	0	1.20788
+360	tiny golden ψ2 68.75°	5	1	1.22834
+360	tiny golden ψ2 68.75°	5	2	1.20878
+360	tiny golden ψ2 68.75°	5	3	1.20378
+360	tiny golden ψ2 68.75°	5	4	1.21128
+360	tiny golden ψ2 68.75°	8	0	0.860936
+360	tiny golden ψ2 68.75°	8	1	0.86965
+360	tiny golden ψ2 68.75°	8	2	0.863217
+360	tiny golden ψ2 68.75°	8	3	0.859581
+360	tiny golden ψ2 68.75°	8	4	0.863056
+360	tiny golden ψ2 68.75°	10	0	0.754068
+360	tiny golden ψ2 68.75°	10	1	0.761116
+360	tiny golden ψ2 68.75°	10	2	0.757835
+360	tiny golden ψ2 68.75°	10	3	0.75322
+360	tiny golden ψ2 68.75°	10	4	0.754985
+360	tiny golden ψ2 68.75°	13	0	0.60695
+360	tiny golden ψ2 68.75°	13	1	0.61072
+360	tiny golden ψ2 68.75°	13	2	0.608026
+360	tiny golden ψ2 68.75°	13	3	0.605325
+360	tiny golden ψ2 68.75°	13	4	0.606394
+360	tiny golden ψ2 68.75°	20	0	0.450349
+360	tiny golden ψ2 68.75°	20	1	0.450515
+360	tiny golden ψ2 68.75°	20	2	0.449649
+360	tiny golden ψ2 68.75°	20	3	0.448144
+360	tiny golden ψ2 68.75°	20	4	0.44852
+360	tiny golden ψ2 68.75°	21	0	0.42784
+360	tiny golden ψ2 68.75°	21	1	0.428
+360	tiny golden ψ2 68.75°	21	2	0.426689
+360	tiny golden ψ2 68.75°	21	3	0.425512
+360	tiny golden ψ2 68.75°	21	4	0.426483
+360	tiny golden ψ2 68.75°	30	0	0.336542
+360	tiny golden ψ2 68.75°	30	1	0.33547
+360	tiny golden ψ2 68.75°	30	2	0.336785
+360	tiny golden ψ2 68.75°	30	3	0.335051
+360	tiny golden ψ2 68.75°	30	4	0.336797
+360	tiny golden ψ2 68.75°	34	0	0.297681
+360	tiny golden ψ2 68.75°	34	1	0.296869
+360	tiny golden ψ2 68.75°	34	2	0.29754
+360	tiny golden ψ2 68.75°	34	3	0.296765
+360	tiny golden ψ2 68.75°	34	4	0.298051
+360	tiny golden ψ2 68.75°	40	0	0.270825
+360	tiny golden ψ2 68.75°	40	1	0.270049
+360	tiny golden ψ2 68.75°	40	2	0.270495
+360	tiny golden ψ2 68.75°	40	3	0.269953
+360	tiny golden ψ2 68.75°	40	4	0.271258
+360	tiny golden ψ2 68.75°	55	0	0.203202
+360	tiny golden ψ2 68.75°	55	1	0.20368
+360	tiny golden ψ2 68.75°	55	2	0.203102
+360	tiny golden ψ2 68.75°	55	3	0.202643
+360	tiny golden ψ2 68.75°	55	4	0.204004
+360	tiny golden ψ2 68.75°	60	0	0.193329
+360	tiny golden ψ2 68.75°	60	1	0.193414
+360	tiny golden ψ2 68.75°	60	2	0.192967
+360	tiny golden ψ2 68.75°	60	3	0.192776
+360	tiny golden ψ2 68.75°	60	4	0.193855
+360	tiny golden ψ2 68.75°	75	0	0.163963
+360	tiny golden ψ2 68.75°	75	1	0.164177
+360	tiny golden ψ2 68.75°	75	2	0.163715
+360	tiny golden ψ2 68.75°	75	3	0.163687
+360	tiny golden ψ2 68.75°	75	4	0.164299
+360	tiny golden ψ2 68.75°	89	0	0.13517
+360	tiny golden ψ2 68.75°	89	1	0.135576
+360	tiny golden ψ2 68.75°	89	2	0.134623
+360	tiny golden ψ2 68.75°	89	3	0.134771
+360	tiny golden ψ2 68.75°	89	4	0.135217
+360	tiny golden ψ2 68.75°	100	0	0.126058
+360	tiny golden ψ2 68.75°	100	1	0.126176
+360	tiny golden ψ2 68.75°	100	2	0.125413
+360	tiny golden ψ2 68.75°	100	3	0.125622
+360	tiny golden ψ2 68.75°	100	4	0.125895
+360	tiny golden ψ2 68.75°	360	0	0.0450301
+360	tiny golden ψ2 68.75°	360	1	0.0448809
+360	tiny golden ψ2 68.75°	360	2	0.044854
+360	tiny golden ψ2 68.75°	360	3	0.0450472
+360	tiny golden ψ2 68.75°	360	4	0.045156
+360	tiny golden ψ7 23.63°	5	0	1.38402
+360	tiny golden ψ7 23.63°	5	1	1.40242
+360	tiny golden ψ7 23.63°	5	2	1.39059
+360	tiny golden ψ7 23.63°	5	3	1.37818
+360	tiny golden ψ7 23.63°	5	4	1.39385
+360	tiny golden ψ7 23.63°	8	0	0.848158
+360	tiny golden ψ7 23.63°	8	1	0.856489
+360	tiny golden ψ7 23.63°	8	2	0.850756
+360	tiny golden ψ7 23.63°	8	3	0.847535
+360	tiny golden ψ7 23.63°	8	4	0.850193
+360	tiny golden ψ7 23.63°	10	0	0.757547
+360	tiny golden ψ7 23.63°	10	1	0.763533
+360	tiny golden ψ7 23.63°	10	2	0.759436
+360	tiny golden ψ7 23.63°	10	3	0.756596
+360	tiny golden ψ7 23.63°	10	4	0.758572
+360	tiny golden ψ7 23.63°	13	0	0.620967
+360	tiny golden ψ7 23.63°	13	1	0.623981
+360	tiny golden ψ7 23.63°	13	2	0.624242
+360	tiny golden ψ7 23.63°	13	3	0.621463
+360	tiny golden ψ7 23.63°	13	4	0.62212
+360	tiny golden ψ7 23.63°	20	0	0.447111
+360	tiny golden ψ7 23.63°	20	1	0.447283
+360	tiny golden ψ7 23.63°	20	2	0.449213
+360	tiny golden ψ7 23.63°	20	3	0.447069
+360	tiny golden ψ7 23.63°	20	4	0.448691
+360	tiny golden ψ7 23.63°	21	0	0.430742
+360	tiny golden ψ7 23.63°	21	1	0.430788
+360	tiny golden ψ7 23.63°	21	2	0.432105
+360	tiny golden ψ7 23.63°	21	3	0.43034
+360	tiny golden ψ7 23.63°	21	4	0.431847
+360	tiny golden ψ7 23.63°	30	0	0.334897
+360	tiny golden ψ7 23.63°	30	1	0.334707
+360	tiny golden ψ7 23.63°	30	2	0.335926
+360	tiny golden ψ7 23.63°	30	3	0.334362
+360	tiny golden ψ7 23.63°	30	4	0.335474
+360	tiny golden ψ7 23.63°	34	0	0.302733
+360	tiny golden ψ7 23.63°	34	1	0.302464
+360	tiny golden ψ7 23.63°	34	2	0.303208
+360	tiny golden ψ7 23.63°	34	3	0.302626
+360	tiny golden ψ7 23.63°	34	4	0.303384
+360	tiny golden ψ7 23.63°	40	0	0.260785
+360	tiny golden ψ7 23.63°	40	1	0.261133
+360	tiny golden ψ7 23.63°	40	2	0.261452
+360	tiny golden ψ7 23.63°	40	3	0.260898
+360	tiny golden ψ7 23.63°	40	4	0.261432
+360	tiny golden ψ7 23.63°	55	0	0.207368
+360	tiny golden ψ7 23.63°	55	1	0.207223
+360	tiny golden ψ7 23.63°	55	2	0.207237
+360	tiny golden ψ7 23.63°	55	3	0.20683
+360	tiny golden ψ7 23.63°	55	4	0.207283
+360	tiny golden ψ7 23.63°	60	0	0.18799
+360	tiny golden ψ7 23.63°	60	1	0.187992
+360	tiny golden ψ7 23.63°	60	2	0.187681
+360	tiny golden ψ7 23.63°	60	3	0.187519
+360	tiny golden ψ7 23.63°	60	4	0.187949
+360	tiny golden ψ7 23.63°	75	0	0.161783
+360	tiny golden ψ7 23.63°	75	1	0.161712
+360	tiny golden ψ7 23.63°	75	2	0.16132
+360	tiny golden ψ7 23.63°	75	3	0.161272
+360	tiny golden ψ7 23.63°	75	4	0.161735
+360	tiny golden ψ7 23.63°	89	0	0.138665
+360	tiny golden ψ7 23.63°	89	1	0.138782
+360	tiny golden ψ7 23.63°	89	2	0.138194
+360	tiny golden ψ7 23.63°	89	3	0.138374
+360	tiny golden ψ7 23.63°	89	4	0.138509
+360	tiny golden ψ7 23.63°	100	0	0.12104
+360	tiny golden ψ7 23.63°	100	1	0.121309
+360	tiny golden ψ7 23.63°	100	2	0.120942
+360	tiny golden ψ7 23.63°	100	3	0.12087
+360	tiny golden ψ7 23.63°	100	4	0.121034
+360	tiny golden ψ7 23.63°	360	0	0.045704
+360	tiny golden ψ7 23.63°	360	1	0.0454841
+360	tiny golden ψ7 23.63°	360	2	0.0459828
+360	tiny golden ψ7 23.63°	360	3	0.0458424
+360	tiny golden ψ7 23.63°	360	4	0.0458299
+360	RAGA 233/377 (nearest Fibonacci grid)	5	0	1.17982
+360	RAGA 233/377 (nearest Fibonacci grid)	5	1	1.19185
+360	RAGA 233/377 (nearest Fibonacci grid)	5	2	1.18871
+360	RAGA 233/377 (nearest Fibonacci grid)	5	3	1.18103
+360	RAGA 233/377 (nearest Fibonacci grid)	5	4	1.19191
+360	RAGA 233/377 (nearest Fibonacci grid)	8	0	0.847304
+360	RAGA 233/377 (nearest Fibonacci grid)	8	1	0.85219
+360	RAGA 233/377 (nearest Fibonacci grid)	8	2	0.851469
+360	RAGA 233/377 (nearest Fibonacci grid)	8	3	0.847647
+360	RAGA 233/377 (nearest Fibonacci grid)	8	4	0.852782
+360	RAGA 233/377 (nearest Fibonacci grid)	10	0	0.738592
+360	RAGA 233/377 (nearest Fibonacci grid)	10	1	0.743615
+360	RAGA 233/377 (nearest Fibonacci grid)	10	2	0.741743
+360	RAGA 233/377 (nearest Fibonacci grid)	10	3	0.737665
+360	RAGA 233/377 (nearest Fibonacci grid)	10	4	0.742577
+360	RAGA 233/377 (nearest Fibonacci grid)	13	0	0.595983
+360	RAGA 233/377 (nearest Fibonacci grid)	13	1	0.598526
+360	RAGA 233/377 (nearest Fibonacci grid)	13	2	0.598353
+360	RAGA 233/377 (nearest Fibonacci grid)	13	3	0.594894
+360	RAGA 233/377 (nearest Fibonacci grid)	13	4	0.598707
+360	RAGA 233/377 (nearest Fibonacci grid)	20	0	0.446582
+360	RAGA 233/377 (nearest Fibonacci grid)	20	1	0.447377
+360	RAGA 233/377 (nearest Fibonacci grid)	20	2	0.447576
+360	RAGA 233/377 (nearest Fibonacci grid)	20	3	0.44561
+360	RAGA 233/377 (nearest Fibonacci grid)	20	4	0.448263
+360	RAGA 233/377 (nearest Fibonacci grid)	21	0	0.423293
+360	RAGA 233/377 (nearest Fibonacci grid)	21	1	0.423816
+360	RAGA 233/377 (nearest Fibonacci grid)	21	2	0.423721
+360	RAGA 233/377 (nearest Fibonacci grid)	21	3	0.422204
+360	RAGA 233/377 (nearest Fibonacci grid)	21	4	0.425281
+360	RAGA 233/377 (nearest Fibonacci grid)	30	0	0.335963
+360	RAGA 233/377 (nearest Fibonacci grid)	30	1	0.335683
+360	RAGA 233/377 (nearest Fibonacci grid)	30	2	0.33669
+360	RAGA 233/377 (nearest Fibonacci grid)	30	3	0.335411
+360	RAGA 233/377 (nearest Fibonacci grid)	30	4	0.337922
+360	RAGA 233/377 (nearest Fibonacci grid)	34	0	0.294958
+360	RAGA 233/377 (nearest Fibonacci grid)	34	1	0.294934
+360	RAGA 233/377 (nearest Fibonacci grid)	34	2	0.295593
+360	RAGA 233/377 (nearest Fibonacci grid)	34	3	0.294937
+360	RAGA 233/377 (nearest Fibonacci grid)	34	4	0.296727
+360	RAGA 233/377 (nearest Fibonacci grid)	40	0	0.26837
+360	RAGA 233/377 (nearest Fibonacci grid)	40	1	0.268244
+360	RAGA 233/377 (nearest Fibonacci grid)	40	2	0.268805
+360	RAGA 233/377 (nearest Fibonacci grid)	40	3	0.268462
+360	RAGA 233/377 (nearest Fibonacci grid)	40	4	0.27
+360	RAGA 233/377 (nearest Fibonacci grid)	55	0	0.20178
+360	RAGA 233/377 (nearest Fibonacci grid)	55	1	0.201364
+360	RAGA 233/377 (nearest Fibonacci grid)	55	2	0.201986
+360	RAGA 233/377 (nearest Fibonacci grid)	55	3	0.201923
+360	RAGA 233/377 (nearest Fibonacci grid)	55	4	0.202809
+360	RAGA 233/377 (nearest Fibonacci grid)	60	0	0.192077
+360	RAGA 233/377 (nearest Fibonacci grid)	60	1	0.191451
+360	RAGA 233/377 (nearest Fibonacci grid)	60	2	0.192067
+360	RAGA 233/377 (nearest Fibonacci grid)	60	3	0.192087
+360	RAGA 233/377 (nearest Fibonacci grid)	60	4	0.193154
+360	RAGA 233/377 (nearest Fibonacci grid)	75	0	0.163659
+360	RAGA 233/377 (nearest Fibonacci grid)	75	1	0.162998
+360	RAGA 233/377 (nearest Fibonacci grid)	75	2	0.163417
+360	RAGA 233/377 (nearest Fibonacci grid)	75	3	0.163821
+360	RAGA 233/377 (nearest Fibonacci grid)	75	4	0.164235
+360	RAGA 233/377 (nearest Fibonacci grid)	89	0	0.135032
+360	RAGA 233/377 (nearest Fibonacci grid)	89	1	0.13473
+360	RAGA 233/377 (nearest Fibonacci grid)	89	2	0.134762
+360	RAGA 233/377 (nearest Fibonacci grid)	89	3	0.13504
+360	RAGA 233/377 (nearest Fibonacci grid)	89	4	0.135588
+360	RAGA 233/377 (nearest Fibonacci grid)	100	0	0.125759
+360	RAGA 233/377 (nearest Fibonacci grid)	100	1	0.125425
+360	RAGA 233/377 (nearest Fibonacci grid)	100	2	0.125452
+360	RAGA 233/377 (nearest Fibonacci grid)	100	3	0.125924
+360	RAGA 233/377 (nearest Fibonacci grid)	100	4	0.126191
+360	RAGA 233/377 (nearest Fibonacci grid)	360	0	0.0446238
+360	RAGA 233/377 (nearest Fibonacci grid)	360	1	0.0447508
+360	RAGA 233/377 (nearest Fibonacci grid)	360	2	0.0447491
+360	RAGA 233/377 (nearest Fibonacci grid)	360	3	0.0448932
+360	RAGA 233/377 (nearest Fibonacci grid)	360	4	0.044626
+360	sequential	5	0	2.53725
+360	sequential	5	1	2.54768
+360	sequential	5	2	2.55102
+360	sequential	5	3	2.52739
+360	sequential	5	4	2.55316
+360	sequential	8	0	2.4126
+360	sequential	8	1	2.42879
+360	sequential	8	2	2.442
+360	sequential	8	3	2.43375
+360	sequential	8	4	2.41578
+360	sequential	10	0	2.32699
+360	sequential	10	1	2.37199
+360	sequential	10	2	2.35015
+360	sequential	10	3	2.32187
+360	sequential	10	4	2.33028
+360	sequential	13	0	2.28819
+360	sequential	13	1	2.32993
+360	sequential	13	2	2.3312
+360	sequential	13	3	2.30501
+360	sequential	13	4	2.31372
+360	sequential	20	0	2.23409
+360	sequential	20	1	2.2729
+360	sequential	20	2	2.25654
+360	sequential	20	3	2.23431
+360	sequential	20	4	2.24248
+360	sequential	21	0	2.24252
+360	sequential	21	1	2.27249
+360	sequential	21	2	2.25908
+360	sequential	21	3	2.24462
+360	sequential	21	4	2.26478
+360	sequential	30	0	2.08811
+360	sequential	30	1	2.14622
+360	sequential	30	2	2.12361
+360	sequential	30	3	2.10827
+360	sequential	30	4	2.12219
+360	sequential	34	0	2.06912
+360	sequential	34	1	2.0966
+360	sequential	34	2	2.08231
+360	sequential	34	3	2.07031
+360	sequential	34	4	2.06555
+360	sequential	40	0	2.05124
+360	sequential	40	1	2.06142
+360	sequential	40	2	2.05891
+360	sequential	40	3	2.02551
+360	sequential	40	4	2.02992
+360	sequential	55	0	1.91122
+360	sequential	55	1	1.94314
+360	sequential	55	2	1.92606
+360	sequential	55	3	1.91486
+360	sequential	55	4	1.91571
+360	sequential	60	0	1.92932
+360	sequential	60	1	1.968
+360	sequential	60	2	1.96147
+360	sequential	60	3	1.96453
+360	sequential	60	4	1.94428
+360	sequential	75	0	1.75329
+360	sequential	75	1	1.77632
+360	sequential	75	2	1.77282
+360	sequential	75	3	1.75415
+360	sequential	75	4	1.76106
+360	sequential	89	0	1.63864
+360	sequential	89	1	1.67585
+360	sequential	89	2	1.66171
+360	sequential	89	3	1.65615
+360	sequential	89	4	1.65576
+360	sequential	100	0	1.51064
+360	sequential	100	1	1.55469
+360	sequential	100	2	1.53674
+360	sequential	100	3	1.51746
+360	sequential	100	4	1.53683
+360	sequential	360	0	0.0434368
+360	sequential	360	1	0.0435151
+360	sequential	360	2	0.0434554
+360	sequential	360	3	0.0435036
+360	sequential	360	4	0.0435067
+360	nearest-golden p_g=223	5	0	1.18144
+360	nearest-golden p_g=223	5	1	1.19465
+360	nearest-golden p_g=223	5	2	1.19015
+360	nearest-golden p_g=223	5	3	1.18316
+360	nearest-golden p_g=223	5	4	1.188
+360	nearest-golden p_g=223	8	0	0.85386
+360	nearest-golden p_g=223	8	1	0.858823
+360	nearest-golden p_g=223	8	2	0.857172
+360	nearest-golden p_g=223	8	3	0.853789
+360	nearest-golden p_g=223	8	4	0.855148
+360	nearest-golden p_g=223	10	0	0.751397
+360	nearest-golden p_g=223	10	1	0.754849
+360	nearest-golden p_g=223	10	2	0.754017
+360	nearest-golden p_g=223	10	3	0.750898
+360	nearest-golden p_g=223	10	4	0.750871
+360	nearest-golden p_g=223	13	0	0.608489
+360	nearest-golden p_g=223	13	1	0.610014
+360	nearest-golden p_g=223	13	2	0.610692
+360	nearest-golden p_g=223	13	3	0.608387
+360	nearest-golden p_g=223	13	4	0.608573
+360	nearest-golden p_g=223	20	0	0.443096
+360	nearest-golden p_g=223	20	1	0.443784
+360	nearest-golden p_g=223	20	2	0.446049
+360	nearest-golden p_g=223	20	3	0.444991
+360	nearest-golden p_g=223	20	4	0.443636
+360	nearest-golden p_g=223	21	0	0.417419
+360	nearest-golden p_g=223	21	1	0.418292
+360	nearest-golden p_g=223	21	2	0.419561
+360	nearest-golden p_g=223	21	3	0.41847
+360	nearest-golden p_g=223	21	4	0.41836
+360	nearest-golden p_g=223	30	0	0.347598
+360	nearest-golden p_g=223	30	1	0.347353
+360	nearest-golden p_g=223	30	2	0.349752
+360	nearest-golden p_g=223	30	3	0.349085
+360	nearest-golden p_g=223	30	4	0.348626
+360	nearest-golden p_g=223	34	0	0.323598
+360	nearest-golden p_g=223	34	1	0.32343
+360	nearest-golden p_g=223	34	2	0.325694
+360	nearest-golden p_g=223	34	3	0.325107
+360	nearest-golden p_g=223	34	4	0.324671
+360	nearest-golden p_g=223	40	0	0.284111
+360	nearest-golden p_g=223	40	1	0.284278
+360	nearest-golden p_g=223	40	2	0.285247
+360	nearest-golden p_g=223	40	3	0.284822
+360	nearest-golden p_g=223	40	4	0.284923
+360	nearest-golden p_g=223	55	0	0.23383
+360	nearest-golden p_g=223	55	1	0.233956
+360	nearest-golden p_g=223	55	2	0.234563
+360	nearest-golden p_g=223	55	3	0.233882
+360	nearest-golden p_g=223	55	4	0.234422
+360	nearest-golden p_g=223	60	0	0.220603
+360	nearest-golden p_g=223	60	1	0.220727
+360	nearest-golden p_g=223	60	2	0.221267
+360	nearest-golden p_g=223	60	3	0.220979
+360	nearest-golden p_g=223	60	4	0.221541
+360	nearest-golden p_g=223	75	0	0.181807
+360	nearest-golden p_g=223	75	1	0.181434
+360	nearest-golden p_g=223	75	2	0.181689
+360	nearest-golden p_g=223	75	3	0.182085
+360	nearest-golden p_g=223	75	4	0.182237
+360	nearest-golden p_g=223	89	0	0.149044
+360	nearest-golden p_g=223	89	1	0.148969
+360	nearest-golden p_g=223	89	2	0.148827
+360	nearest-golden p_g=223	89	3	0.14873
+360	nearest-golden p_g=223	89	4	0.149217
+360	nearest-golden p_g=223	100	0	0.128937
+360	nearest-golden p_g=223	100	1	0.128906
+360	nearest-golden p_g=223	100	2	0.128988
+360	nearest-golden p_g=223	100	3	0.128624
+360	nearest-golden p_g=223	100	4	0.129013
+360	nearest-golden p_g=223	360	0	0.0435149
+360	nearest-golden p_g=223	360	1	0.0435889
+360	nearest-golden p_g=223	360	2	0.0434378
+360	nearest-golden p_g=223	360	3	0.0434734
+360	nearest-golden p_g=223	360	4	0.0434256
+400	Zaremba p=117	5	0	1.21891
+400	Zaremba p=117	5	1	1.21631
+400	Zaremba p=117	5	2	1.23985
+400	Zaremba p=117	5	3	1.21789
+400	Zaremba p=117	5	4	1.21954
+400	Zaremba p=117	8	0	0.875321
+400	Zaremba p=117	8	1	0.875141
+400	Zaremba p=117	8	2	0.882172
+400	Zaremba p=117	8	3	0.871243
+400	Zaremba p=117	8	4	0.871733
+400	Zaremba p=117	10	0	0.749771
+400	Zaremba p=117	10	1	0.749581
+400	Zaremba p=117	10	2	0.754127
+400	Zaremba p=117	10	3	0.746734
+400	Zaremba p=117	10	4	0.747878
+400	Zaremba p=117	13	0	0.632764
+400	Zaremba p=117	13	1	0.633185
+400	Zaremba p=117	13	2	0.636524
+400	Zaremba p=117	13	3	0.630785
+400	Zaremba p=117	13	4	0.631118
+400	Zaremba p=117	20	0	0.445977
+400	Zaremba p=117	20	1	0.445326
+400	Zaremba p=117	20	2	0.446835
+400	Zaremba p=117	20	3	0.446993
+400	Zaremba p=117	20	4	0.445875
+400	Zaremba p=117	21	0	0.431917
+400	Zaremba p=117	21	1	0.431333
+400	Zaremba p=117	21	2	0.432597
+400	Zaremba p=117	21	3	0.432825
+400	Zaremba p=117	21	4	0.431414
+400	Zaremba p=117	30	0	0.335699
+400	Zaremba p=117	30	1	0.334751
+400	Zaremba p=117	30	2	0.335665
+400	Zaremba p=117	30	3	0.337045
+400	Zaremba p=117	30	4	0.335274
+400	Zaremba p=117	34	0	0.304577
+400	Zaremba p=117	34	1	0.303077
+400	Zaremba p=117	34	2	0.30409
+400	Zaremba p=117	34	3	0.304773
+400	Zaremba p=117	34	4	0.303951
+400	Zaremba p=117	40	0	0.260295
+400	Zaremba p=117	40	1	0.258562
+400	Zaremba p=117	40	2	0.25955
+400	Zaremba p=117	40	3	0.259877
+400	Zaremba p=117	40	4	0.25883
+400	Zaremba p=117	55	0	0.214166
+400	Zaremba p=117	55	1	0.212834
+400	Zaremba p=117	55	2	0.213359
+400	Zaremba p=117	55	3	0.213689
+400	Zaremba p=117	55	4	0.212865
+400	Zaremba p=117	60	0	0.2003
+400	Zaremba p=117	60	1	0.199046
+400	Zaremba p=117	60	2	0.199735
+400	Zaremba p=117	60	3	0.199484
+400	Zaremba p=117	60	4	0.198776
+400	Zaremba p=117	75	0	0.167006
+400	Zaremba p=117	75	1	0.166085
+400	Zaremba p=117	75	2	0.166662
+400	Zaremba p=117	75	3	0.166547
+400	Zaremba p=117	75	4	0.165852
+400	Zaremba p=117	89	0	0.143852
+400	Zaremba p=117	89	1	0.14309
+400	Zaremba p=117	89	2	0.143773
+400	Zaremba p=117	89	3	0.143423
+400	Zaremba p=117	89	4	0.143268
+400	Zaremba p=117	100	0	0.126339
+400	Zaremba p=117	100	1	0.125581
+400	Zaremba p=117	100	2	0.126199
+400	Zaremba p=117	100	3	0.126075
+400	Zaremba p=117	100	4	0.125874
+400	Zaremba p=117	400	0	0.0408724
+400	Zaremba p=117	400	1	0.0407756
+400	Zaremba p=117	400	2	0.040756
+400	Zaremba p=117	400	3	0.0404794
+400	Zaremba p=117	400	4	0.040751
+400	golden angle 111.25°	5	0	1.18918
+400	golden angle 111.25°	5	1	1.1858
+400	golden angle 111.25°	5	2	1.19101
+400	golden angle 111.25°	5	3	1.17923
+400	golden angle 111.25°	5	4	1.17732
+400	golden angle 111.25°	8	0	0.852688
+400	golden angle 111.25°	8	1	0.851658
+400	golden angle 111.25°	8	2	0.851451
+400	golden angle 111.25°	8	3	0.844518
+400	golden angle 111.25°	8	4	0.844319
+400	golden angle 111.25°	10	0	0.742768
+400	golden angle 111.25°	10	1	0.741758
+400	golden angle 111.25°	10	2	0.742048
+400	golden angle 111.25°	10	3	0.736743
+400	golden angle 111.25°	10	4	0.735598
+400	golden angle 111.25°	13	0	0.599016
+400	golden angle 111.25°	13	1	0.598557
+400	golden angle 111.25°	13	2	0.597753
+400	golden angle 111.25°	13	3	0.594349
+400	golden angle 111.25°	13	4	0.593428
+400	golden angle 111.25°	20	0	0.448066
+400	golden angle 111.25°	20	1	0.448816
+400	golden angle 111.25°	20	2	0.44639
+400	golden angle 111.25°	20	3	0.44889
+400	golden angle 111.25°	20	4	0.444027
+400	golden angle 111.25°	21	0	0.424528
+400	golden angle 111.25°	21	1	0.425166
+400	golden angle 111.25°	21	2	0.422996
+400	golden angle 111.25°	21	3	0.425333
+400	golden angle 111.25°	21	4	0.421246
+400	golden angle 111.25°	30	0	0.336716
+400	golden angle 111.25°	30	1	0.337078
+400	golden angle 111.25°	30	2	0.335418
+400	golden angle 111.25°	30	3	0.338168
+400	golden angle 111.25°	30	4	0.334815
+400	golden angle 111.25°	34	0	0.296065
+400	golden angle 111.25°	34	1	0.295587
+400	golden angle 111.25°	34	2	0.295059
+400	golden angle 111.25°	34	3	0.297257
+400	golden angle 111.25°	34	4	0.294173
+400	golden angle 111.25°	40	0	0.26933
+400	golden angle 111.25°	40	1	0.269236
+400	golden angle 111.25°	40	2	0.268574
+400	golden angle 111.25°	40	3	0.270693
+400	golden angle 111.25°	40	4	0.26815
+400	golden angle 111.25°	55	0	0.202641
+400	golden angle 111.25°	55	1	0.202226
+400	golden angle 111.25°	55	2	0.202447
+400	golden angle 111.25°	55	3	0.202778
+400	golden angle 111.25°	55	4	0.201869
+400	golden angle 111.25°	60	0	0.192842
+400	golden angle 111.25°	60	1	0.192305
+400	golden angle 111.25°	60	2	0.192671
+400	golden angle 111.25°	60	3	0.193004
+400	golden angle 111.25°	60	4	0.191989
+400	golden angle 111.25°	75	0	0.163685
+400	golden angle 111.25°	75	1	0.163388
+400	golden angle 111.25°	75	2	0.163885
+400	golden angle 111.25°	75	3	0.163777
+400	golden angle 111.25°	75	4	0.163207
+400	golden angle 111.25°	89	0	0.134765
+400	golden angle 111.25°	89	1	0.135007
+400	golden angle 111.25°	89	2	0.135157
+400	golden angle 111.25°	89	3	0.134722
+400	golden angle 111.25°	89	4	0.134648
+400	golden angle 111.25°	100	0	0.125695
+400	golden angle 111.25°	100	1	0.125828
+400	golden angle 111.25°	100	2	0.126217
+400	golden angle 111.25°	100	3	0.125697
+400	golden angle 111.25°	100	4	0.12572
+400	golden angle 111.25°	400	0	0.041774
+400	golden angle 111.25°	400	1	0.0417154
+400	golden angle 111.25°	400	2	0.0419247
+400	golden angle 111.25°	400	3	0.0417174
+400	golden angle 111.25°	400	4	0.041568
+400	tiny golden ψ2 68.75°	5	0	1.21683
+400	tiny golden ψ2 68.75°	5	1	1.20984
+400	tiny golden ψ2 68.75°	5	2	1.21207
+400	tiny golden ψ2 68.75°	5	3	1.20607
+400	tiny golden ψ2 68.75°	5	4	1.20275
+400	tiny golden ψ2 68.75°	8	0	0.866075
+400	tiny golden ψ2 68.75°	8	1	0.860259
+400	tiny golden ψ2 68.75°	8	2	0.859927
+400	tiny golden ψ2 68.75°	8	3	0.857318
+400	tiny golden ψ2 68.75°	8	4	0.855961
+400	tiny golden ψ2 68.75°	10	0	0.758016
+400	tiny golden ψ2 68.75°	10	1	0.753187
+400	tiny golden ψ2 68.75°	10	2	0.75432
+400	tiny golden ψ2 68.75°	10	3	0.751984
+400	tiny golden ψ2 68.75°	10	4	0.750276
+400	tiny golden ψ2 68.75°	13	0	0.606705
+400	tiny golden ψ2 68.75°	13	1	0.605905
+400	tiny golden ψ2 68.75°	13	2	0.606486
+400	tiny golden ψ2 68.75°	13	3	0.603806
+400	tiny golden ψ2 68.75°	13	4	0.602986
+400	tiny golden ψ2 68.75°	20	0	0.449557
+400	tiny golden ψ2 68.75°	20	1	0.449177
+400	tiny golden ψ2 68.75°	20	2	0.448524
+400	tiny golden ψ2 68.75°	20	3	0.449774
+400	tiny golden ψ2 68.75°	20	4	0.446594
+400	tiny golden ψ2 68.75°	21	0	0.42701
+400	tiny golden ψ2 68.75°	21	1	0.426715
+400	tiny golden ψ2 68.75°	21	2	0.426804
+400	tiny golden ψ2 68.75°	21	3	0.427487
+400	tiny golden ψ2 68.75°	21	4	0.425559
+400	tiny golden ψ2 68.75°	30	0	0.335452
+400	tiny golden ψ2 68.75°	30	1	0.335094
+400	tiny golden ψ2 68.75°	30	2	0.335235
+400	tiny golden ψ2 68.75°	30	3	0.336069
+400	tiny golden ψ2 68.75°	30	4	0.335704
+400	tiny golden ψ2 68.75°	34	0	0.297274
+400	tiny golden ψ2 68.75°	34	1	0.296519
+400	tiny golden ψ2 68.75°	34	2	0.296261
+400	tiny golden ψ2 68.75°	34	3	0.297696
+400	tiny golden ψ2 68.75°	34	4	0.296914
+400	tiny golden ψ2 68.75°	40	0	0.270235
+400	tiny golden ψ2 68.75°	40	1	0.269855
+400	tiny golden ψ2 68.75°	40	2	0.269559
+400	tiny golden ψ2 68.75°	40	3	0.270807
+400	tiny golden ψ2 68.75°	40	4	0.270136
+400	tiny golden ψ2 68.75°	55	0	0.203674
+400	tiny golden ψ2 68.75°	55	1	0.202856
+400	tiny golden ψ2 68.75°	55	2	0.202694
+400	tiny golden ψ2 68.75°	55	3	0.202822
+400	tiny golden ψ2 68.75°	55	4	0.202961
+400	tiny golden ψ2 68.75°	60	0	0.193651
+400	tiny golden ψ2 68.75°	60	1	0.192901
+400	tiny golden ψ2 68.75°	60	2	0.19288
+400	tiny golden ψ2 68.75°	60	3	0.193057
+400	tiny golden ψ2 68.75°	60	4	0.192957
+400	tiny golden ψ2 68.75°	75	0	0.16416
+400	tiny golden ψ2 68.75°	75	1	0.163699
+400	tiny golden ψ2 68.75°	75	2	0.163664
+400	tiny golden ψ2 68.75°	75	3	0.163658
+400	tiny golden ψ2 68.75°	75	4	0.163347
+400	tiny golden ψ2 68.75°	89	0	0.135355
+400	tiny golden ψ2 68.75°	89	1	0.134894
+400	tiny golden ψ2 68.75°	89	2	0.135109
+400	tiny golden ψ2 68.75°	89	3	0.134709
+400	tiny golden ψ2 68.75°	89	4	0.134694
+400	tiny golden ψ2 68.75°	100	0	0.126077
+400	tiny golden ψ2 68.75°	100	1	0.125591
+400	tiny golden ψ2 68.75°	100	2	0.125905
+400	tiny golden ψ2 68.75°	100	3	0.125549
+400	tiny golden ψ2 68.75°	100	4	0.125461
+400	tiny golden ψ2 68.75°	400	0	0.0417981
+400	tiny golden ψ2 68.75°	400	1	0.0416785
+400	tiny golden ψ2 68.75°	400	2	0.0419657
+400	tiny golden ψ2 68.75°	400	3	0.0417256
+400	tiny golden ψ2 68.75°	400	4	0.0417783
+400	tiny golden ψ7 23.63°	5	0	1.3926
+400	tiny golden ψ7 23.63°	5	1	1.38552
+400	tiny golden ψ7 23.63°	5	2	1.38146
+400	tiny golden ψ7 23.63°	5	3	1.3727
+400	tiny golden ψ7 23.63°	5	4	1.3797
+400	tiny golden ψ7 23.63°	8	0	0.851191
+400	tiny golden ψ7 23.63°	8	1	0.849775
+400	tiny golden ψ7 23.63°	8	2	0.847993
+400	tiny golden ψ7 23.63°	8	3	0.847626
+400	tiny golden ψ7 23.63°	8	4	0.847277
+400	tiny golden ψ7 23.63°	10	0	0.759545
+400	tiny golden ψ7 23.63°	10	1	0.758275
+400	tiny golden ψ7 23.63°	10	2	0.757064
+400	tiny golden ψ7 23.63°	10	3	0.757813
+400	tiny golden ψ7 23.63°	10	4	0.756453
+400	tiny golden ψ7 23.63°	13	0	0.623248
+400	tiny golden ψ7 23.63°	13	1	0.623984
+400	tiny golden ψ7 23.63°	13	2	0.621101
+400	tiny golden ψ7 23.63°	13	3	0.623078
+400	tiny golden ψ7 23.63°	13	4	0.619758
+400	tiny golden ψ7 23.63°	20	0	0.448861
+400	tiny golden ψ7 23.63°	20	1	0.447657
+400	tiny golden ψ7 23.63°	20	2	0.446519
+400	tiny golden ψ7 23.63°	20	3	0.450565
+400	tiny golden ψ7 23.63°	20	4	0.446632
+400	tiny golden ψ7 23.63°	21	0	0.43209
+400	tiny golden ψ7 23.63°	21	1	0.430863
+400	tiny golden ψ7 23.63°	21	2	0.430234
+400	tiny golden ψ7 23.63°	21	3	0.434364
+400	tiny golden ψ7 23.63°	21	4	0.430259
+400	tiny golden ψ7 23.63°	30	0	0.335877
+400	tiny golden ψ7 23.63°	30	1	0.334608
+400	tiny golden ψ7 23.63°	30	2	0.334556
+400	tiny golden ψ7 23.63°	30	3	0.337139
+400	tiny golden ψ7 23.63°	30	4	0.334338
+400	tiny golden ψ7 23.63°	34	0	0.303812
+400	tiny golden ψ7 23.63°	34	1	0.302271
+400	tiny golden ψ7 23.63°	34	2	0.302405
+400	tiny golden ψ7 23.63°	34	3	0.304176
+400	tiny golden ψ7 23.63°	34	4	0.302644
+400	tiny golden ψ7 23.63°	40	0	0.26169
+400	tiny golden ψ7 23.63°	40	1	0.261023
+400	tiny golden ψ7 23.63°	40	2	0.260591
+400	tiny golden ψ7 23.63°	40	3	0.262107
+400	tiny golden ψ7 23.63°	40	4	0.260842
+400	tiny golden ψ7 23.63°	55	0	0.207781
+400	tiny golden ψ7 23.63°	55	1	0.207151
+400	tiny golden ψ7 23.63°	55	2	0.206932
+400	tiny golden ψ7 23.63°	55	3	0.207573
+400	tiny golden ψ7 23.63°	55	4	0.207132
+400	tiny golden ψ7 23.63°	60	0	0.188325
+400	tiny golden ψ7 23.63°	60	1	0.187793
+400	tiny golden ψ7 23.63°	60	2	0.187885
+400	tiny golden ψ7 23.63°	60	3	0.18838
+400	tiny golden ψ7 23.63°	60	4	0.187469
+400	tiny golden ψ7 23.63°	75	0	0.161851
+400	tiny golden ψ7 23.63°	75	1	0.161626
+400	tiny golden ψ7 23.63°	75	2	0.161622
+400	tiny golden ψ7 23.63°	75	3	0.162089
+400	tiny golden ψ7 23.63°	75	4	0.161128
+400	tiny golden ψ7 23.63°	89	0	0.13878
+400	tiny golden ψ7 23.63°	89	1	0.138398
+400	tiny golden ψ7 23.63°	89	2	0.138779
+400	tiny golden ψ7 23.63°	89	3	0.139065
+400	tiny golden ψ7 23.63°	89	4	0.138208
+400	tiny golden ψ7 23.63°	100	0	0.12139
+400	tiny golden ψ7 23.63°	100	1	0.121022
+400	tiny golden ψ7 23.63°	100	2	0.121325
+400	tiny golden ψ7 23.63°	100	3	0.121613
+400	tiny golden ψ7 23.63°	100	4	0.120579
+400	tiny golden ψ7 23.63°	400	0	0.041997
+400	tiny golden ψ7 23.63°	400	1	0.0416987
+400	tiny golden ψ7 23.63°	400	2	0.0421413
+400	tiny golden ψ7 23.63°	400	3	0.0420761
+400	tiny golden ψ7 23.63°	400	4	0.0418415
+400	RAGA 233/377 (nearest Fibonacci grid)	5	0	1.18918
+400	RAGA 233/377 (nearest Fibonacci grid)	5	1	1.18579
+400	RAGA 233/377 (nearest Fibonacci grid)	5	2	1.19101
+400	RAGA 233/377 (nearest Fibonacci grid)	5	3	1.17924
+400	RAGA 233/377 (nearest Fibonacci grid)	5	4	1.17732
+400	RAGA 233/377 (nearest Fibonacci grid)	8	0	0.852706
+400	RAGA 233/377 (nearest Fibonacci grid)	8	1	0.851666
+400	RAGA 233/377 (nearest Fibonacci grid)	8	2	0.851447
+400	RAGA 233/377 (nearest Fibonacci grid)	8	3	0.844541
+400	RAGA 233/377 (nearest Fibonacci grid)	8	4	0.844328
+400	RAGA 233/377 (nearest Fibonacci grid)	10	0	0.742805
+400	RAGA 233/377 (nearest Fibonacci grid)	10	1	0.741785
+400	RAGA 233/377 (nearest Fibonacci grid)	10	2	0.742062
+400	RAGA 233/377 (nearest Fibonacci grid)	10	3	0.736784
+400	RAGA 233/377 (nearest Fibonacci grid)	10	4	0.735626
+400	RAGA 233/377 (nearest Fibonacci grid)	13	0	0.599016
+400	RAGA 233/377 (nearest Fibonacci grid)	13	1	0.598559
+400	RAGA 233/377 (nearest Fibonacci grid)	13	2	0.597754
+400	RAGA 233/377 (nearest Fibonacci grid)	13	3	0.594366
+400	RAGA 233/377 (nearest Fibonacci grid)	13	4	0.593454
+400	RAGA 233/377 (nearest Fibonacci grid)	20	0	0.447975
+400	RAGA 233/377 (nearest Fibonacci grid)	20	1	0.448746
+400	RAGA 233/377 (nearest Fibonacci grid)	20	2	0.446323
+400	RAGA 233/377 (nearest Fibonacci grid)	20	3	0.448825
+400	RAGA 233/377 (nearest Fibonacci grid)	20	4	0.443968
+400	RAGA 233/377 (nearest Fibonacci grid)	21	0	0.424419
+400	RAGA 233/377 (nearest Fibonacci grid)	21	1	0.425081
+400	RAGA 233/377 (nearest Fibonacci grid)	21	2	0.42291
+400	RAGA 233/377 (nearest Fibonacci grid)	21	3	0.425248
+400	RAGA 233/377 (nearest Fibonacci grid)	21	4	0.421168
+400	RAGA 233/377 (nearest Fibonacci grid)	30	0	0.336666
+400	RAGA 233/377 (nearest Fibonacci grid)	30	1	0.33704
+400	RAGA 233/377 (nearest Fibonacci grid)	30	2	0.335384
+400	RAGA 233/377 (nearest Fibonacci grid)	30	3	0.338141
+400	RAGA 233/377 (nearest Fibonacci grid)	30	4	0.334791
+400	RAGA 233/377 (nearest Fibonacci grid)	34	0	0.296067
+400	RAGA 233/377 (nearest Fibonacci grid)	34	1	0.295591
+400	RAGA 233/377 (nearest Fibonacci grid)	34	2	0.295053
+400	RAGA 233/377 (nearest Fibonacci grid)	34	3	0.297263
+400	RAGA 233/377 (nearest Fibonacci grid)	34	4	0.294188
+400	RAGA 233/377 (nearest Fibonacci grid)	40	0	0.269241
+400	RAGA 233/377 (nearest Fibonacci grid)	40	1	0.269141
+400	RAGA 233/377 (nearest Fibonacci grid)	40	2	0.268472
+400	RAGA 233/377 (nearest Fibonacci grid)	40	3	0.270603
+400	RAGA 233/377 (nearest Fibonacci grid)	40	4	0.268071
+400	RAGA 233/377 (nearest Fibonacci grid)	55	0	0.202347
+400	RAGA 233/377 (nearest Fibonacci grid)	55	1	0.201926
+400	RAGA 233/377 (nearest Fibonacci grid)	55	2	0.202142
+400	RAGA 233/377 (nearest Fibonacci grid)	55	3	0.202477
+400	RAGA 233/377 (nearest Fibonacci grid)	55	4	0.201576
+400	RAGA 233/377 (nearest Fibonacci grid)	60	0	0.192633
+400	RAGA 233/377 (nearest Fibonacci grid)	60	1	0.192093
+400	RAGA 233/377 (nearest Fibonacci grid)	60	2	0.192448
+400	RAGA 233/377 (nearest Fibonacci grid)	60	3	0.192785
+400	RAGA 233/377 (nearest Fibonacci grid)	60	4	0.191784
+400	RAGA 233/377 (nearest Fibonacci grid)	75	0	0.163701
+400	RAGA 233/377 (nearest Fibonacci grid)	75	1	0.163381
+400	RAGA 233/377 (nearest Fibonacci grid)	75	2	0.163871
+400	RAGA 233/377 (nearest Fibonacci grid)	75	3	0.163776
+400	RAGA 233/377 (nearest Fibonacci grid)	75	4	0.163216
+400	RAGA 233/377 (nearest Fibonacci grid)	89	0	0.134967
+400	RAGA 233/377 (nearest Fibonacci grid)	89	1	0.135218
+400	RAGA 233/377 (nearest Fibonacci grid)	89	2	0.135351
+400	RAGA 233/377 (nearest Fibonacci grid)	89	3	0.134942
+400	RAGA 233/377 (nearest Fibonacci grid)	89	4	0.134895
+400	RAGA 233/377 (nearest Fibonacci grid)	100	0	0.125623
+400	RAGA 233/377 (nearest Fibonacci grid)	100	1	0.125765
+400	RAGA 233/377 (nearest Fibonacci grid)	100	2	0.126126
+400	RAGA 233/377 (nearest Fibonacci grid)	100	3	0.125633
+400	RAGA 233/377 (nearest Fibonacci grid)	100	4	0.125695
+400	RAGA 233/377 (nearest Fibonacci grid)	400	0	0.0414924
+400	RAGA 233/377 (nearest Fibonacci grid)	400	1	0.041389
+400	RAGA 233/377 (nearest Fibonacci grid)	400	2	0.0416999
+400	RAGA 233/377 (nearest Fibonacci grid)	400	3	0.0413586
+400	RAGA 233/377 (nearest Fibonacci grid)	400	4	0.0411871
+400	sequential	5	0	2.59013
+400	sequential	5	1	2.56852
+400	sequential	5	2	2.55105
+400	sequential	5	3	2.53469
+400	sequential	5	4	2.54056
+400	sequential	8	0	2.45747
+400	sequential	8	1	2.45505
+400	sequential	8	2	2.45085
+400	sequential	8	3	2.45125
+400	sequential	8	4	2.42506
+400	sequential	10	0	2.35541
+400	sequential	10	1	2.35254
+400	sequential	10	2	2.33766
+400	sequential	10	3	2.35176
+400	sequential	10	4	2.35544
+400	sequential	13	0	2.32908
+400	sequential	13	1	2.33501
+400	sequential	13	2	2.30703
+400	sequential	13	3	2.31456
+400	sequential	13	4	2.31487
+400	sequential	20	0	2.2419
+400	sequential	20	1	2.2454
+400	sequential	20	2	2.23043
+400	sequential	20	3	2.2417
+400	sequential	20	4	2.24185
+400	sequential	21	0	2.24907
+400	sequential	21	1	2.24081
+400	sequential	21	2	2.21595
+400	sequential	21	3	2.236
+400	sequential	21	4	2.2255
+400	sequential	30	0	2.16687
+400	sequential	30	1	2.1364
+400	sequential	30	2	2.14125
+400	sequential	30	3	2.12613
+400	sequential	30	4	2.1526
+400	sequential	34	0	2.11561
+400	sequential	34	1	2.11503
+400	sequential	34	2	2.07978
+400	sequential	34	3	2.08904
+400	sequential	34	4	2.11375
+400	sequential	40	0	2.09951
+400	sequential	40	1	2.09984
+400	sequential	40	2	2.07378
+400	sequential	40	3	2.09231
+400	sequential	40	4	2.08923
+400	sequential	55	0	1.95198
+400	sequential	55	1	1.96206
+400	sequential	55	2	1.92964
+400	sequential	55	3	1.95042
+400	sequential	55	4	1.97554
+400	sequential	60	0	1.92104
+400	sequential	60	1	1.91535
+400	sequential	60	2	1.89883
+400	sequential	60	3	1.90632
+400	sequential	60	4	1.92843
+400	sequential	75	0	1.80734
+400	sequential	75	1	1.81614
+400	sequential	75	2	1.79031
+400	sequential	75	3	1.80371
+400	sequential	75	4	1.81182
+400	sequential	89	0	1.70472
+400	sequential	89	1	1.67527
+400	sequential	89	2	1.66526
+400	sequential	89	3	1.68808
+400	sequential	89	4	1.67939
+400	sequential	100	0	1.65759
+400	sequential	100	1	1.6646
+400	sequential	100	2	1.64779
+400	sequential	100	3	1.63998
+400	sequential	100	4	1.6446
+400	sequential	400	0	0.0406206
+400	sequential	400	1	0.0407694
+400	sequential	400	2	0.0408686
+400	sequential	400	3	0.0408912
+400	sequential	400	4	0.0407532
+400	nearest-golden p_g=247	5	0	1.18957
+400	nearest-golden p_g=247	5	1	1.18544
+400	nearest-golden p_g=247	5	2	1.19003
+400	nearest-golden p_g=247	5	3	1.17709
+400	nearest-golden p_g=247	5	4	1.17813
+400	nearest-golden p_g=247	8	0	0.852319
+400	nearest-golden p_g=247	8	1	0.849771
+400	nearest-golden p_g=247	8	2	0.851702
+400	nearest-golden p_g=247	8	3	0.845003
+400	nearest-golden p_g=247	8	4	0.843468
+400	nearest-golden p_g=247	10	0	0.741156
+400	nearest-golden p_g=247	10	1	0.73819
+400	nearest-golden p_g=247	10	2	0.741845
+400	nearest-golden p_g=247	10	3	0.737219
+400	nearest-golden p_g=247	10	4	0.735194
+400	nearest-golden p_g=247	13	0	0.596917
+400	nearest-golden p_g=247	13	1	0.595975
+400	nearest-golden p_g=247	13	2	0.599173
+400	nearest-golden p_g=247	13	3	0.594801
+400	nearest-golden p_g=247	13	4	0.593228
+400	nearest-golden p_g=247	20	0	0.452533
+400	nearest-golden p_g=247	20	1	0.453256
+400	nearest-golden p_g=247	20	2	0.453991
+400	nearest-golden p_g=247	20	3	0.454718
+400	nearest-golden p_g=247	20	4	0.450011
+400	nearest-golden p_g=247	21	0	0.430295
+400	nearest-golden p_g=247	21	1	0.430459
+400	nearest-golden p_g=247	21	2	0.431008
+400	nearest-golden p_g=247	21	3	0.432032
+400	nearest-golden p_g=247	21	4	0.427944
+400	nearest-golden p_g=247	30	0	0.334144
+400	nearest-golden p_g=247	30	1	0.333815
+400	nearest-golden p_g=247	30	2	0.333442
+400	nearest-golden p_g=247	30	3	0.335156
+400	nearest-golden p_g=247	30	4	0.33206
+400	nearest-golden p_g=247	34	0	0.292616
+400	nearest-golden p_g=247	34	1	0.292694
+400	nearest-golden p_g=247	34	2	0.29276
+400	nearest-golden p_g=247	34	3	0.293391
+400	nearest-golden p_g=247	34	4	0.291205
+400	nearest-golden p_g=247	40	0	0.272943
+400	nearest-golden p_g=247	40	1	0.273113
+400	nearest-golden p_g=247	40	2	0.273177
+400	nearest-golden p_g=247	40	3	0.27413
+400	nearest-golden p_g=247	40	4	0.271744
+400	nearest-golden p_g=247	55	0	0.230388
+400	nearest-golden p_g=247	55	1	0.230154
+400	nearest-golden p_g=247	55	2	0.230266
+400	nearest-golden p_g=247	55	3	0.230593
+400	nearest-golden p_g=247	55	4	0.229405
+400	nearest-golden p_g=247	60	0	0.218136
+400	nearest-golden p_g=247	60	1	0.217803
+400	nearest-golden p_g=247	60	2	0.217838
+400	nearest-golden p_g=247	60	3	0.217916
+400	nearest-golden p_g=247	60	4	0.216944
+400	nearest-golden p_g=247	75	0	0.186559
+400	nearest-golden p_g=247	75	1	0.186936
+400	nearest-golden p_g=247	75	2	0.186623
+400	nearest-golden p_g=247	75	3	0.187159
+400	nearest-golden p_g=247	75	4	0.186056
+400	nearest-golden p_g=247	89	0	0.166884
+400	nearest-golden p_g=247	89	1	0.167367
+400	nearest-golden p_g=247	89	2	0.167423
+400	nearest-golden p_g=247	89	3	0.1675
+400	nearest-golden p_g=247	89	4	0.167045
+400	nearest-golden p_g=247	100	0	0.152715
+400	nearest-golden p_g=247	100	1	0.152622
+400	nearest-golden p_g=247	100	2	0.153061
+400	nearest-golden p_g=247	100	3	0.152863
+400	nearest-golden p_g=247	100	4	0.152774
+400	nearest-golden p_g=247	400	0	0.0408792
+400	nearest-golden p_g=247	400	1	0.0408998
+400	nearest-golden p_g=247	400	2	0.0408456
+400	nearest-golden p_g=247	400	3	0.0408999
+400	nearest-golden p_g=247	400	4	0.0407101
+512	Zaremba p=149	5	0	1.21228
+512	Zaremba p=149	5	1	1.22583
+512	Zaremba p=149	5	2	1.21413
+512	Zaremba p=149	5	3	1.23002
+512	Zaremba p=149	5	4	1.23402
+512	Zaremba p=149	8	0	0.86765
+512	Zaremba p=149	8	1	0.876869
+512	Zaremba p=149	8	2	0.872267
+512	Zaremba p=149	8	3	0.878143
+512	Zaremba p=149	8	4	0.876462
+512	Zaremba p=149	10	0	0.753694
+512	Zaremba p=149	10	1	0.759289
+512	Zaremba p=149	10	2	0.753981
+512	Zaremba p=149	10	3	0.760266
+512	Zaremba p=149	10	4	0.758509
+512	Zaremba p=149	13	0	0.627028
+512	Zaremba p=149	13	1	0.629951
+512	Zaremba p=149	13	2	0.626732
+512	Zaremba p=149	13	3	0.630319
+512	Zaremba p=149	13	4	0.629145
+512	Zaremba p=149	20	0	0.453778
+512	Zaremba p=149	20	1	0.455818
+512	Zaremba p=149	20	2	0.455239
+512	Zaremba p=149	20	3	0.455067
+512	Zaremba p=149	20	4	0.454513
+512	Zaremba p=149	21	0	0.436904
+512	Zaremba p=149	21	1	0.438502
+512	Zaremba p=149	21	2	0.438588
+512	Zaremba p=149	21	3	0.437618
+512	Zaremba p=149	21	4	0.437639
+512	Zaremba p=149	30	0	0.328174
+512	Zaremba p=149	30	1	0.329285
+512	Zaremba p=149	30	2	0.329076
+512	Zaremba p=149	30	3	0.328852
+512	Zaremba p=149	30	4	0.328549
+512	Zaremba p=149	34	0	0.304603
+512	Zaremba p=149	34	1	0.305455
+512	Zaremba p=149	34	2	0.305453
+512	Zaremba p=149	34	3	0.304813
+512	Zaremba p=149	34	4	0.30441
+512	Zaremba p=149	40	0	0.27382
+512	Zaremba p=149	40	1	0.274468
+512	Zaremba p=149	40	2	0.274933
+512	Zaremba p=149	40	3	0.273678
+512	Zaremba p=149	40	4	0.273895
+512	Zaremba p=149	55	0	0.198908
+512	Zaremba p=149	55	1	0.199281
+512	Zaremba p=149	55	2	0.199455
+512	Zaremba p=149	55	3	0.198973
+512	Zaremba p=149	55	4	0.198953
+512	Zaremba p=149	60	0	0.190536
+512	Zaremba p=149	60	1	0.190661
+512	Zaremba p=149	60	2	0.191045
+512	Zaremba p=149	60	3	0.190205
+512	Zaremba p=149	60	4	0.190319
+512	Zaremba p=149	75	0	0.163435
+512	Zaremba p=149	75	1	0.163548
+512	Zaremba p=149	75	2	0.163887
+512	Zaremba p=149	75	3	0.163235
+512	Zaremba p=149	75	4	0.163469
+512	Zaremba p=149	89	0	0.145161
+512	Zaremba p=149	89	1	0.145146
+512	Zaremba p=149	89	2	0.145582
+512	Zaremba p=149	89	3	0.144834
+512	Zaremba p=149	89	4	0.14534
+512	Zaremba p=149	100	0	0.132256
+512	Zaremba p=149	100	1	0.131997
+512	Zaremba p=149	100	2	0.132428
+512	Zaremba p=149	100	3	0.131975
+512	Zaremba p=149	100	4	0.132295
+512	Zaremba p=149	512	0	0.0353929
+512	Zaremba p=149	512	1	0.0352739
+512	Zaremba p=149	512	2	0.0354254
+512	Zaremba p=149	512	3	0.0354457
+512	Zaremba p=149	512	4	0.035294
+512	golden angle 111.25°	5	0	1.17673
+512	golden angle 111.25°	5	1	1.18587
+512	golden angle 111.25°	5	2	1.18228
+512	golden angle 111.25°	5	3	1.19308
+512	golden angle 111.25°	5	4	1.191
+512	golden angle 111.25°	8	0	0.843658
+512	golden angle 111.25°	8	1	0.853266
+512	golden angle 111.25°	8	2	0.846285
+512	golden angle 111.25°	8	3	0.851704
+512	golden angle 111.25°	8	4	0.846589
+512	golden angle 111.25°	10	0	0.736287
+512	golden angle 111.25°	10	1	0.744039
+512	golden angle 111.25°	10	2	0.737872
+512	golden angle 111.25°	10	3	0.742381
+512	golden angle 111.25°	10	4	0.735089
+512	golden angle 111.25°	13	0	0.594263
+512	golden angle 111.25°	13	1	0.600273
+512	golden angle 111.25°	13	2	0.594374
+512	golden angle 111.25°	13	3	0.597844
+512	golden angle 111.25°	13	4	0.59213
+512	golden angle 111.25°	20	0	0.445812
+512	golden angle 111.25°	20	1	0.448304
+512	golden angle 111.25°	20	2	0.446475
+512	golden angle 111.25°	20	3	0.447382
+512	golden angle 111.25°	20	4	0.444182
+512	golden angle 111.25°	21	0	0.422389
+512	golden angle 111.25°	21	1	0.424843
+512	golden angle 111.25°	21	2	0.422632
+512	golden angle 111.25°	21	3	0.42349
+512	golden angle 111.25°	21	4	0.421597
+512	golden angle 111.25°	30	0	0.335266
+512	golden angle 111.25°	30	1	0.336343
+512	golden angle 111.25°	30	2	0.335881
+512	golden angle 111.25°	30	3	0.334749
+512	golden angle 111.25°	30	4	0.335438
+512	golden angle 111.25°	34	0	0.29451
+512	golden angle 111.25°	34	1	0.295483
+512	golden angle 111.25°	34	2	0.295524
+512	golden angle 111.25°	34	3	0.294572
+512	golden angle 111.25°	34	4	0.294792
+512	golden angle 111.25°	40	0	0.268347
+512	golden angle 111.25°	40	1	0.26907
+512	golden angle 111.25°	40	2	0.269198
+512	golden angle 111.25°	40	3	0.267889
+512	golden angle 111.25°	40	4	0.268524
+512	golden angle 111.25°	55	0	0.201936
+512	golden angle 111.25°	55	1	0.202713
+512	golden angle 111.25°	55	2	0.203363
+512	golden angle 111.25°	55	3	0.201581
+512	golden angle 111.25°	55	4	0.202156
+512	golden angle 111.25°	60	0	0.192264
+512	golden angle 111.25°	60	1	0.19288
+512	golden angle 111.25°	60	2	0.193667
+512	golden angle 111.25°	60	3	0.191677
+512	golden angle 111.25°	60	4	0.192347
+512	golden angle 111.25°	75	0	0.163399
+512	golden angle 111.25°	75	1	0.163981
+512	golden angle 111.25°	75	2	0.164499
+512	golden angle 111.25°	75	3	0.163237
+512	golden angle 111.25°	75	4	0.163652
+512	golden angle 111.25°	89	0	0.134945
+512	golden angle 111.25°	89	1	0.1355
+512	golden angle 111.25°	89	2	0.135412
+512	golden angle 111.25°	89	3	0.134889
+512	golden angle 111.25°	89	4	0.134894
+512	golden angle 111.25°	100	0	0.125884
+512	golden angle 111.25°	100	1	0.126341
+512	golden angle 111.25°	100	2	0.12631
+512	golden angle 111.25°	100	3	0.125778
+512	golden angle 111.25°	100	4	0.126047
+512	golden angle 111.25°	512	0	0.0369243
+512	golden angle 111.25°	512	1	0.036726
+512	golden angle 111.25°	512	2	0.0368338
+512	golden angle 111.25°	512	3	0.0368213
+512	golden angle 111.25°	512	4	0.036606
+512	tiny golden ψ2 68.75°	5	0	1.20571
+512	tiny golden ψ2 68.75°	5	1	1.21933
+512	tiny golden ψ2 68.75°	5	2	1.20127
+512	tiny golden ψ2 68.75°	5	3	1.22434
+512	tiny golden ψ2 68.75°	5	4	1.22536
+512	tiny golden ψ2 68.75°	8	0	0.857193
+512	tiny golden ψ2 68.75°	8	1	0.868376
+512	tiny golden ψ2 68.75°	8	2	0.854862
+512	tiny golden ψ2 68.75°	8	3	0.865371
+512	tiny golden ψ2 68.75°	8	4	0.864353
+512	tiny golden ψ2 68.75°	10	0	0.751623
+512	tiny golden ψ2 68.75°	10	1	0.760131
+512	tiny golden ψ2 68.75°	10	2	0.750231
+512	tiny golden ψ2 68.75°	10	3	0.75642
+512	tiny golden ψ2 68.75°	10	4	0.754751
+512	tiny golden ψ2 68.75°	13	0	0.603991
+512	tiny golden ψ2 68.75°	13	1	0.611796
+512	tiny golden ψ2 68.75°	13	2	0.602412
+512	tiny golden ψ2 68.75°	13	3	0.606677
+512	tiny golden ψ2 68.75°	13	4	0.604584
+512	tiny golden ψ2 68.75°	20	0	0.448113
+512	tiny golden ψ2 68.75°	20	1	0.452376
+512	tiny golden ψ2 68.75°	20	2	0.448326
+512	tiny golden ψ2 68.75°	20	3	0.448457
+512	tiny golden ψ2 68.75°	20	4	0.44744
+512	tiny golden ψ2 68.75°	21	0	0.426469
+512	tiny golden ψ2 68.75°	21	1	0.429765
+512	tiny golden ψ2 68.75°	21	2	0.426877
+512	tiny golden ψ2 68.75°	21	3	0.426381
+512	tiny golden ψ2 68.75°	21	4	0.42576
+512	tiny golden ψ2 68.75°	30	0	0.336379
+512	tiny golden ψ2 68.75°	30	1	0.337698
+512	tiny golden ψ2 68.75°	30	2	0.336955
+512	tiny golden ψ2 68.75°	30	3	0.335621
+512	tiny golden ψ2 68.75°	30	4	0.336094
+512	tiny golden ψ2 68.75°	34	0	0.297933
+512	tiny golden ψ2 68.75°	34	1	0.298712
+512	tiny golden ψ2 68.75°	34	2	0.298387
+512	tiny golden ψ2 68.75°	34	3	0.297466
+512	tiny golden ψ2 68.75°	34	4	0.297235
+512	tiny golden ψ2 68.75°	40	0	0.271301
+512	tiny golden ψ2 68.75°	40	1	0.271449
+512	tiny golden ψ2 68.75°	40	2	0.271736
+512	tiny golden ψ2 68.75°	40	3	0.270262
+512	tiny golden ψ2 68.75°	40	4	0.270019
+512	tiny golden ψ2 68.75°	55	0	0.204023
+512	tiny golden ψ2 68.75°	55	1	0.203971
+512	tiny golden ψ2 68.75°	55	2	0.204187
+512	tiny golden ψ2 68.75°	55	3	0.202795
+512	tiny golden ψ2 68.75°	55	4	0.203078
+512	tiny golden ψ2 68.75°	60	0	0.193881
+512	tiny golden ψ2 68.75°	60	1	0.193804
+512	tiny golden ψ2 68.75°	60	2	0.194212
+512	tiny golden ψ2 68.75°	60	3	0.192807
+512	tiny golden ψ2 68.75°	60	4	0.192754
+512	tiny golden ψ2 68.75°	75	0	0.164334
+512	tiny golden ψ2 68.75°	75	1	0.163889
+512	tiny golden ψ2 68.75°	75	2	0.164542
+512	tiny golden ψ2 68.75°	75	3	0.163524
+512	tiny golden ψ2 68.75°	75	4	0.16352
+512	tiny golden ψ2 68.75°	89	0	0.135314
+512	tiny golden ψ2 68.75°	89	1	0.135253
+512	tiny golden ψ2 68.75°	89	2	0.135668
+512	tiny golden ψ2 68.75°	89	3	0.134707
+512	tiny golden ψ2 68.75°	89	4	0.134769
+512	tiny golden ψ2 68.75°	100	0	0.125985
+512	tiny golden ψ2 68.75°	100	1	0.125834
+512	tiny golden ψ2 68.75°	100	2	0.126541
+512	tiny golden ψ2 68.75°	100	3	0.125413
+512	tiny golden ψ2 68.75°	100	4	0.125606
+512	tiny golden ψ2 68.75°	512	0	0.0368043
+512	tiny golden ψ2 68.75°	512	1	0.0368203
+512	tiny golden ψ2 68.75°	512	2	0.0368773
+512	tiny golden ψ2 68.75°	512	3	0.036653
+512	tiny golden ψ2 68.75°	512	4	0.0366893
+512	tiny golden ψ7 23.63°	5	0	1.37753
+512	tiny golden ψ7 23.63°	5	1	1.39046
+512	tiny golden ψ7 23.63°	5	2	1.38436
+512	tiny golden ψ7 23.63°	5	3	1.39581
+512	tiny golden ψ7 23.63°	5	4	1.39154
+512	tiny golden ψ7 23.63°	8	0	0.842656
+512	tiny golden ψ7 23.63°	8	1	0.852742
+512	tiny golden ψ7 23.63°	8	2	0.849057
+512	tiny golden ψ7 23.63°	8	3	0.857122
+512	tiny golden ψ7 23.63°	8	4	0.851306
+512	tiny golden ψ7 23.63°	10	0	0.751824
+512	tiny golden ψ7 23.63°	10	1	0.760295
+512	tiny golden ψ7 23.63°	10	2	0.757375
+512	tiny golden ψ7 23.63°	10	3	0.762945
+512	tiny golden ψ7 23.63°	10	4	0.756969
+512	tiny golden ψ7 23.63°	13	0	0.619316
+512	tiny golden ψ7 23.63°	13	1	0.624714
+512	tiny golden ψ7 23.63°	13	2	0.620825
+512	tiny golden ψ7 23.63°	13	3	0.624339
+512	tiny golden ψ7 23.63°	13	4	0.622397
+512	tiny golden ψ7 23.63°	20	0	0.447322
+512	tiny golden ψ7 23.63°	20	1	0.448405
+512	tiny golden ψ7 23.63°	20	2	0.448013
+512	tiny golden ψ7 23.63°	20	3	0.448239
+512	tiny golden ψ7 23.63°	20	4	0.447931
+512	tiny golden ψ7 23.63°	21	0	0.430635
+512	tiny golden ψ7 23.63°	21	1	0.430987
+512	tiny golden ψ7 23.63°	21	2	0.431152
+512	tiny golden ψ7 23.63°	21	3	0.431413
+512	tiny golden ψ7 23.63°	21	4	0.431913
+512	tiny golden ψ7 23.63°	30	0	0.334672
+512	tiny golden ψ7 23.63°	30	1	0.334846
+512	tiny golden ψ7 23.63°	30	2	0.335428
+512	tiny golden ψ7 23.63°	30	3	0.335072
+512	tiny golden ψ7 23.63°	30	4	0.335429
+512	tiny golden ψ7 23.63°	34	0	0.302862
+512	tiny golden ψ7 23.63°	34	1	0.302338
+512	tiny golden ψ7 23.63°	34	2	0.30294
+512	tiny golden ψ7 23.63°	34	3	0.303447
+512	tiny golden ψ7 23.63°	34	4	0.303448
+512	tiny golden ψ7 23.63°	40	0	0.26035
+512	tiny golden ψ7 23.63°	40	1	0.261019
+512	tiny golden ψ7 23.63°	40	2	0.261138
+512	tiny golden ψ7 23.63°	40	3	0.261417
+512	tiny golden ψ7 23.63°	40	4	0.261236
+512	tiny golden ψ7 23.63°	55	0	0.206691
+512	tiny golden ψ7 23.63°	55	1	0.207359
+512	tiny golden ψ7 23.63°	55	2	0.207131
+512	tiny golden ψ7 23.63°	55	3	0.207377
+512	tiny golden ψ7 23.63°	55	4	0.207076
+512	tiny golden ψ7 23.63°	60	0	0.187551
+512	tiny golden ψ7 23.63°	60	1	0.188399
+512	tiny golden ψ7 23.63°	60	2	0.187796
+512	tiny golden ψ7 23.63°	60	3	0.187926
+512	tiny golden ψ7 23.63°	60	4	0.187886
+512	tiny golden ψ7 23.63°	75	0	0.161543
+512	tiny golden ψ7 23.63°	75	1	0.161863
+512	tiny golden ψ7 23.63°	75	2	0.161809
+512	tiny golden ψ7 23.63°	75	3	0.161586
+512	tiny golden ψ7 23.63°	75	4	0.161458
+512	tiny golden ψ7 23.63°	89	0	0.138487
+512	tiny golden ψ7 23.63°	89	1	0.138939
+512	tiny golden ψ7 23.63°	89	2	0.138579
+512	tiny golden ψ7 23.63°	89	3	0.138492
+512	tiny golden ψ7 23.63°	89	4	0.138417
+512	tiny golden ψ7 23.63°	100	0	0.12118
+512	tiny golden ψ7 23.63°	100	1	0.121198
+512	tiny golden ψ7 23.63°	100	2	0.121475
+512	tiny golden ψ7 23.63°	100	3	0.121114
+512	tiny golden ψ7 23.63°	100	4	0.120758
+512	tiny golden ψ7 23.63°	512	0	0.0364436
+512	tiny golden ψ7 23.63°	512	1	0.0366453
+512	tiny golden ψ7 23.63°	512	2	0.0366152
+512	tiny golden ψ7 23.63°	512	3	0.0365636
+512	tiny golden ψ7 23.63°	512	4	0.036424
+512	RAGA 377/610 (nearest Fibonacci grid)	5	0	1.17673
+512	RAGA 377/610 (nearest Fibonacci grid)	5	1	1.18588
+512	RAGA 377/610 (nearest Fibonacci grid)	5	2	1.18228
+512	RAGA 377/610 (nearest Fibonacci grid)	5	3	1.19308
+512	RAGA 377/610 (nearest Fibonacci grid)	5	4	1.191
+512	RAGA 377/610 (nearest Fibonacci grid)	8	0	0.843656
+512	RAGA 377/610 (nearest Fibonacci grid)	8	1	0.853262
+512	RAGA 377/610 (nearest Fibonacci grid)	8	2	0.846278
+512	RAGA 377/610 (nearest Fibonacci grid)	8	3	0.851703
+512	RAGA 377/610 (nearest Fibonacci grid)	8	4	0.846583
+512	RAGA 377/610 (nearest Fibonacci grid)	10	0	0.736279
+512	RAGA 377/610 (nearest Fibonacci grid)	10	1	0.744027
+512	RAGA 377/610 (nearest Fibonacci grid)	10	2	0.737859
+512	RAGA 377/610 (nearest Fibonacci grid)	10	3	0.742372
+512	RAGA 377/610 (nearest Fibonacci grid)	10	4	0.735076
+512	RAGA 377/610 (nearest Fibonacci grid)	13	0	0.594261
+512	RAGA 377/610 (nearest Fibonacci grid)	13	1	0.600266
+512	RAGA 377/610 (nearest Fibonacci grid)	13	2	0.594366
+512	RAGA 377/610 (nearest Fibonacci grid)	13	3	0.597842
+512	RAGA 377/610 (nearest Fibonacci grid)	13	4	0.592123
+512	RAGA 377/610 (nearest Fibonacci grid)	20	0	0.445839
+512	RAGA 377/610 (nearest Fibonacci grid)	20	1	0.448329
+512	RAGA 377/610 (nearest Fibonacci grid)	20	2	0.446492
+512	RAGA 377/610 (nearest Fibonacci grid)	20	3	0.447403
+512	RAGA 377/610 (nearest Fibonacci grid)	20	4	0.444199
+512	RAGA 377/610 (nearest Fibonacci grid)	21	0	0.422421
+512	RAGA 377/610 (nearest Fibonacci grid)	21	1	0.424877
+512	RAGA 377/610 (nearest Fibonacci grid)	21	2	0.422653
+512	RAGA 377/610 (nearest Fibonacci grid)	21	3	0.423518
+512	RAGA 377/610 (nearest Fibonacci grid)	21	4	0.421619
+512	RAGA 377/610 (nearest Fibonacci grid)	30	0	0.335271
+512	RAGA 377/610 (nearest Fibonacci grid)	30	1	0.336358
+512	RAGA 377/610 (nearest Fibonacci grid)	30	2	0.335879
+512	RAGA 377/610 (nearest Fibonacci grid)	30	3	0.334748
+512	RAGA 377/610 (nearest Fibonacci grid)	30	4	0.335436
+512	RAGA 377/610 (nearest Fibonacci grid)	34	0	0.294501
+512	RAGA 377/610 (nearest Fibonacci grid)	34	1	0.295478
+512	RAGA 377/610 (nearest Fibonacci grid)	34	2	0.295504
+512	RAGA 377/610 (nearest Fibonacci grid)	34	3	0.294559
+512	RAGA 377/610 (nearest Fibonacci grid)	34	4	0.294778
+512	RAGA 377/610 (nearest Fibonacci grid)	40	0	0.268373
+512	RAGA 377/610 (nearest Fibonacci grid)	40	1	0.269098
+512	RAGA 377/610 (nearest Fibonacci grid)	40	2	0.269216
+512	RAGA 377/610 (nearest Fibonacci grid)	40	3	0.267912
+512	RAGA 377/610 (nearest Fibonacci grid)	40	4	0.268543
+512	RAGA 377/610 (nearest Fibonacci grid)	55	0	0.202044
+512	RAGA 377/610 (nearest Fibonacci grid)	55	1	0.202812
+512	RAGA 377/610 (nearest Fibonacci grid)	55	2	0.203461
+512	RAGA 377/610 (nearest Fibonacci grid)	55	3	0.201684
+512	RAGA 377/610 (nearest Fibonacci grid)	55	4	0.202256
+512	RAGA 377/610 (nearest Fibonacci grid)	60	0	0.19234
+512	RAGA 377/610 (nearest Fibonacci grid)	60	1	0.192946
+512	RAGA 377/610 (nearest Fibonacci grid)	60	2	0.193732
+512	RAGA 377/610 (nearest Fibonacci grid)	60	3	0.191749
+512	RAGA 377/610 (nearest Fibonacci grid)	60	4	0.192416
+512	RAGA 377/610 (nearest Fibonacci grid)	75	0	0.163392
+512	RAGA 377/610 (nearest Fibonacci grid)	75	1	0.163971
+512	RAGA 377/610 (nearest Fibonacci grid)	75	2	0.164481
+512	RAGA 377/610 (nearest Fibonacci grid)	75	3	0.16323
+512	RAGA 377/610 (nearest Fibonacci grid)	75	4	0.163644
+512	RAGA 377/610 (nearest Fibonacci grid)	89	0	0.134865
+512	RAGA 377/610 (nearest Fibonacci grid)	89	1	0.135415
+512	RAGA 377/610 (nearest Fibonacci grid)	89	2	0.135318
+512	RAGA 377/610 (nearest Fibonacci grid)	89	3	0.134804
+512	RAGA 377/610 (nearest Fibonacci grid)	89	4	0.134803
+512	RAGA 377/610 (nearest Fibonacci grid)	100	0	0.125911
+512	RAGA 377/610 (nearest Fibonacci grid)	100	1	0.126367
+512	RAGA 377/610 (nearest Fibonacci grid)	100	2	0.126326
+512	RAGA 377/610 (nearest Fibonacci grid)	100	3	0.125804
+512	RAGA 377/610 (nearest Fibonacci grid)	100	4	0.126067
+512	RAGA 377/610 (nearest Fibonacci grid)	512	0	0.0368818
+512	RAGA 377/610 (nearest Fibonacci grid)	512	1	0.0366819
+512	RAGA 377/610 (nearest Fibonacci grid)	512	2	0.0367773
+512	RAGA 377/610 (nearest Fibonacci grid)	512	3	0.0367787
+512	RAGA 377/610 (nearest Fibonacci grid)	512	4	0.0365849
+512	sequential	5	0	2.60238
+512	sequential	5	1	2.61625
+512	sequential	5	2	2.61279
+512	sequential	5	3	2.62976
+512	sequential	5	4	2.62859
+512	sequential	8	0	2.50498
+512	sequential	8	1	2.50491
+512	sequential	8	2	2.49518
+512	sequential	8	3	2.49931
+512	sequential	8	4	2.50673
+512	sequential	10	0	2.44171
+512	sequential	10	1	2.45448
+512	sequential	10	2	2.45632
+512	sequential	10	3	2.44503
+512	sequential	10	4	2.45569
+512	sequential	13	0	2.33525
+512	sequential	13	1	2.34666
+512	sequential	13	2	2.33909
+512	sequential	13	3	2.35673
+512	sequential	13	4	2.36604
+512	sequential	20	0	2.28185
+512	sequential	20	1	2.27281
+512	sequential	20	2	2.26984
+512	sequential	20	3	2.2634
+512	sequential	20	4	2.29062
+512	sequential	21	0	2.23994
+512	sequential	21	1	2.26466
+512	sequential	21	2	2.23991
+512	sequential	21	3	2.26568
+512	sequential	21	4	2.25521
+512	sequential	30	0	2.24609
+512	sequential	30	1	2.24721
+512	sequential	30	2	2.24013
+512	sequential	30	3	2.25441
+512	sequential	30	4	2.25331
+512	sequential	34	0	2.20099
+512	sequential	34	1	2.18575
+512	sequential	34	2	2.198
+512	sequential	34	3	2.22353
+512	sequential	34	4	2.22849
+512	sequential	40	0	2.13459
+512	sequential	40	1	2.14657
+512	sequential	40	2	2.14041
+512	sequential	40	3	2.15304
+512	sequential	40	4	2.15114
+512	sequential	55	0	2.04799
+512	sequential	55	1	2.05315
+512	sequential	55	2	2.06051
+512	sequential	55	3	2.0726
+512	sequential	55	4	2.07248
+512	sequential	60	0	2.01492
+512	sequential	60	1	2.02742
+512	sequential	60	2	2.01397
+512	sequential	60	3	2.01907
+512	sequential	60	4	2.04532
+512	sequential	75	0	1.95514
+512	sequential	75	1	1.97018
+512	sequential	75	2	1.94058
+512	sequential	75	3	1.9399
+512	sequential	75	4	1.97325
+512	sequential	89	0	1.87468
+512	sequential	89	1	1.87571
+512	sequential	89	2	1.89215
+512	sequential	89	3	1.8925
+512	sequential	89	4	1.89401
+512	sequential	100	0	1.79869
+512	sequential	100	1	1.80401
+512	sequential	100	2	1.7964
+512	sequential	100	3	1.81431
+512	sequential	100	4	1.8023
+512	sequential	512	0	0.0354092
+512	sequential	512	1	0.035498
+512	sequential	512	2	0.0353956
+512	sequential	512	3	0.0352315
+512	sequential	512	4	0.035249
+512	nearest-golden p_g=317	5	0	1.17778
+512	nearest-golden p_g=317	5	1	1.18809
+512	nearest-golden p_g=317	5	2	1.18488
+512	nearest-golden p_g=317	5	3	1.19573
+512	nearest-golden p_g=317	5	4	1.18991
+512	nearest-golden p_g=317	8	0	0.848902
+512	nearest-golden p_g=317	8	1	0.856655
+512	nearest-golden p_g=317	8	2	0.852703
+512	nearest-golden p_g=317	8	3	0.857344
+512	nearest-golden p_g=317	8	4	0.851156
+512	nearest-golden p_g=317	10	0	0.745044
+512	nearest-golden p_g=317	10	1	0.750421
+512	nearest-golden p_g=317	10	2	0.748384
+512	nearest-golden p_g=317	10	3	0.751631
+512	nearest-golden p_g=317	10	4	0.74453
+512	nearest-golden p_g=317	13	0	0.600993
+512	nearest-golden p_g=317	13	1	0.605778
+512	nearest-golden p_g=317	13	2	0.60305
+512	nearest-golden p_g=317	13	3	0.603893
+512	nearest-golden p_g=317	13	4	0.600081
+512	nearest-golden p_g=317	20	0	0.440045
+512	nearest-golden p_g=317	20	1	0.442515
+512	nearest-golden p_g=317	20	2	0.441928
+512	nearest-golden p_g=317	20	3	0.44067
+512	nearest-golden p_g=317	20	4	0.439201
+512	nearest-golden p_g=317	21	0	0.416369
+512	nearest-golden p_g=317	21	1	0.418729
+512	nearest-golden p_g=317	21	2	0.418223
+512	nearest-golden p_g=317	21	3	0.41706
+512	nearest-golden p_g=317	21	4	0.415495
+512	nearest-golden p_g=317	30	0	0.373499
+512	nearest-golden p_g=317	30	1	0.374396
+512	nearest-golden p_g=317	30	2	0.376005
+512	nearest-golden p_g=317	30	3	0.373312
+512	nearest-golden p_g=317	30	4	0.372653
+512	nearest-golden p_g=317	34	0	0.356449
+512	nearest-golden p_g=317	34	1	0.357161
+512	nearest-golden p_g=317	34	2	0.358492
+512	nearest-golden p_g=317	34	3	0.356869
+512	nearest-golden p_g=317	34	4	0.355451
+512	nearest-golden p_g=317	40	0	0.330668
+512	nearest-golden p_g=317	40	1	0.330569
+512	nearest-golden p_g=317	40	2	0.332133
+512	nearest-golden p_g=317	40	3	0.330583
+512	nearest-golden p_g=317	40	4	0.329575
+512	nearest-golden p_g=317	55	0	0.306771
+512	nearest-golden p_g=317	55	1	0.306926
+512	nearest-golden p_g=317	55	2	0.306843
+512	nearest-golden p_g=317	55	3	0.306175
+512	nearest-golden p_g=317	55	4	0.305155
+512	nearest-golden p_g=317	60	0	0.30078
+512	nearest-golden p_g=317	60	1	0.300672
+512	nearest-golden p_g=317	60	2	0.300683
+512	nearest-golden p_g=317	60	3	0.300301
+512	nearest-golden p_g=317	60	4	0.299151
+512	nearest-golden p_g=317	75	0	0.28281
+512	nearest-golden p_g=317	75	1	0.283841
+512	nearest-golden p_g=317	75	2	0.283047
+512	nearest-golden p_g=317	75	3	0.284171
+512	nearest-golden p_g=317	75	4	0.282749
+512	nearest-golden p_g=317	89	0	0.268823
+512	nearest-golden p_g=317	89	1	0.269732
+512	nearest-golden p_g=317	89	2	0.268455
+512	nearest-golden p_g=317	89	3	0.269549
+512	nearest-golden p_g=317	89	4	0.268317
+512	nearest-golden p_g=317	100	0	0.258483
+512	nearest-golden p_g=317	100	1	0.258921
+512	nearest-golden p_g=317	100	2	0.258642
+512	nearest-golden p_g=317	100	3	0.25892
+512	nearest-golden p_g=317	100	4	0.257534
+512	nearest-golden p_g=317	512	0	0.0353703
+512	nearest-golden p_g=317	512	1	0.0352104
+512	nearest-golden p_g=317	512	2	0.0354404
+512	nearest-golden p_g=317	512	3	0.0353346
+512	nearest-golden p_g=317	512	4	0.0352202

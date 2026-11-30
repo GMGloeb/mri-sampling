@@ -1,0 +1,51 @@
+zenodo_record	file	bytes	md5	url	delivered_here
+12728657	data_bin_ga.cfl	367948800	2bdfa12eb0cca91d1997e7332400deb3	https://zenodo.org/api/records/12728657/files/data_bin_ga.cfl/content	no: run fetch_large_files.sh
+12728657	data_bin_ga.hdr	52	393c53c25451c2a69e074a50d58936ff	https://zenodo.org/api/records/12728657/files/data_bin_ga.hdr/content	yes
+12728657	data_bin_raga.cfl	217152000	7daa11b7afd6b11497ce5bec163e572f	https://zenodo.org/api/records/12728657/files/data_bin_raga.cfl/content	no: run fetch_large_files.sh
+12728657	data_bin_raga.hdr	52	85a8836e03ff78a543e9bb579c0ac419	https://zenodo.org/api/records/12728657/files/data_bin_raga.hdr/content	yes
+12728657	data_bin_raga_ind.cfl	30160	568df696e4166c6216abbbea48207ec7	https://zenodo.org/api/records/12728657/files/data_bin_raga_ind.cfl/content	yes
+12728657	data_bin_raga_ind.hdr	49	7037d8a28aa302f5a1019a88aa03710a	https://zenodo.org/api/records/12728657/files/data_bin_raga_ind.hdr/content	yes
+12728657	data_invivo_ga.cfl	362400000	bdeb4eb4899bc9e027797de4564c4b8a	https://zenodo.org/api/records/12728657/files/data_invivo_ga.cfl/content	no: run fetch_large_files.sh
+12728657	data_invivo_ga.hdr	51	ffd95ec9f54cbdf7c43d73aeedcf4da8	https://zenodo.org/api/records/12728657/files/data_invivo_ga.hdr/content	yes
+12728657	data_invivo_raga.cfl	361920000	c3e84b6a72ab5567d46d1e66e17c827d	https://zenodo.org/api/records/12728657/files/data_invivo_raga.cfl/content	no: run fetch_large_files.sh
+12728657	data_invivo_raga.hdr	51	1f89175e66db05ea1eaa4545caa235c9	https://zenodo.org/api/records/12728657/files/data_invivo_raga.hdr/content	yes
+12728657	data_invivo_raga_ind.cfl	30160	96afc8dd3bf5a28ec329c1f4ff8e7b2a	https://zenodo.org/api/records/12728657/files/data_invivo_raga_ind.cfl/content	yes
+12728657	data_invivo_raga_ind.hdr	48	05439dda8242167e101295950fb418d8	https://zenodo.org/api/records/12728657/files/data_invivo_raga_ind.hdr/content	yes
+12728657	data_res_S0021.cfl	1548288	df786629003f22a184dfc5a73ff48125	https://zenodo.org/api/records/12728657/files/data_res_S0021.cfl/content	yes
+12728657	data_res_S0021.hdr	50	c2ef423c5095b8a4a57085f15655b71a	https://zenodo.org/api/records/12728657/files/data_res_S0021.hdr/content	yes
+12728657	data_res_S0021_ind.cfl	168	005637fb6835e4211a1db60bd10b73bf	https://zenodo.org/api/records/12728657/files/data_res_S0021_ind.cfl/content	yes
+12728657	data_res_S0021_ind.hdr	47	e9e792e9c86033253603ef9db02c6608	https://zenodo.org/api/records/12728657/files/data_res_S0021_ind.hdr/content	yes
+12728657	data_res_S0055.cfl	4055040	577c51e6b43bda96f7a9d3137b186da8	https://zenodo.org/api/records/12728657/files/data_res_S0055.cfl/content	yes
+12728657	data_res_S0055.hdr	50	d8c4b7f24d2dd321ebf2e4915a10516a	https://zenodo.org/api/records/12728657/files/data_res_S0055.hdr/content	yes
+12728657	data_res_S0055_ind.cfl	440	43ad2989728b29fe768810bffae34dc0	https://zenodo.org/api/records/12728657/files/data_res_S0055_ind.cfl/content	yes
+12728657	data_res_S0055_ind.hdr	47	36faa1fc07aec1b9946dbc2964334c56	https://zenodo.org/api/records/12728657/files/data_res_S0055_ind.hdr/content	yes
+12728657	data_res_S0089.cfl	6561792	68bda76f8624b3a448e27a9ea91038fd	https://zenodo.org/api/records/12728657/files/data_res_S0089.cfl/content	yes
+12728657	data_res_S0089.hdr	50	9278772630682754f73cf3f8992fd3fb	https://zenodo.org/api/records/12728657/files/data_res_S0089.hdr/content	yes
+12728657	data_res_S0089_ind.cfl	712	6245b41868d7a72bdfad5224ebc1e149	https://zenodo.org/api/records/12728657/files/data_res_S0089_ind.cfl/content	yes
+12728657	data_res_S0089_ind.hdr	47	439d3294ad67fb25e1609f9ae2864466	https://zenodo.org/api/records/12728657/files/data_res_S0089_ind.hdr/content	yes
+12728657	data_res_S0233.cfl	17178624	d1bf2aff6e7da54ad64ae3bae500b500	https://zenodo.org/api/records/12728657/files/data_res_S0233.cfl/content	yes
+12728657	data_res_S0233.hdr	51	91bcd1412daa1fc2fe51b1d5a0f3b6ca	https://zenodo.org/api/records/12728657/files/data_res_S0233.hdr/content	yes
+12728657	data_res_S0233_ind.cfl	1864	efb78370e2c43180a7095fe46dc8d29c	https://zenodo.org/api/records/12728657/files/data_res_S0233_ind.cfl/content	yes
+12728657	data_res_S0233_ind.hdr	48	977525ba7e8c22e9e327baf926f64717	https://zenodo.org/api/records/12728657/files/data_res_S0233_ind.hdr/content	yes
+12728657	data_res_S0377.cfl	27795456	6231ef4092b6359c654fe4e2a6dee7e2	https://zenodo.org/api/records/12728657/files/data_res_S0377.cfl/content	no: run fetch_large_files.sh
+12728657	data_res_S0377.hdr	51	6d6b5a6dc8af02b11f874aa9c808651a	https://zenodo.org/api/records/12728657/files/data_res_S0377.hdr/content	yes
+12728657	data_res_S0377_ind.cfl	3016	3901a5427782bea595abab8c3138cfd6	https://zenodo.org/api/records/12728657/files/data_res_S0377_ind.cfl/content	yes
+12728657	data_res_S0377_ind.hdr	48	85185e9f37f383053a318062234bc973	https://zenodo.org/api/records/12728657/files/data_res_S0377_ind.hdr/content	yes
+12728657	data_res_S0987.cfl	72769536	b9c7a600384c5ee9e8614b23a3da577e	https://zenodo.org/api/records/12728657/files/data_res_S0987.cfl/content	no: run fetch_large_files.sh
+12728657	data_res_S0987.hdr	51	4d1bc1eaa92f7d6ad27d524a3cf7e62f	https://zenodo.org/api/records/12728657/files/data_res_S0987.hdr/content	yes
+12728657	data_res_S0987_ind.cfl	7896	a9b81940d2ad6ca0bffb65066dfa3f81	https://zenodo.org/api/records/12728657/files/data_res_S0987_ind.cfl/content	yes
+12728657	data_res_S0987_ind.hdr	48	6360f75184758b764712bdfb3100d06c	https://zenodo.org/api/records/12728657/files/data_res_S0987_ind.hdr/content	yes
+12728657	data_res_S1597.cfl	117743616	08294d907d46f691617363625ff4afeb	https://zenodo.org/api/records/12728657/files/data_res_S1597.cfl/content	no: run fetch_large_files.sh
+12728657	data_res_S1597.hdr	52	8ec8f31305ebe7201386dda6881faa8c	https://zenodo.org/api/records/12728657/files/data_res_S1597.hdr/content	yes
+12728657	data_res_S1597_ind.cfl	12776	6313ba7e5215fc3eaf0ca723710076da	https://zenodo.org/api/records/12728657/files/data_res_S1597_ind.cfl/content	yes
+12728657	data_res_S1597_ind.hdr	49	c85dd123edb29369ed72e4db3343666c	https://zenodo.org/api/records/12728657/files/data_res_S1597_ind.hdr/content	yes
+13207352	2D_GRad_map_t1.h5	4748844	6235051bba0d04fe8df8fb6199da44d0	https://zenodo.org/api/records/13207352/files/2D_GRad_map_t1.h5/content	yes
+20347380	t1_golden_radial.h5	18646656	981eb84ec15bbd3745d7b5ce831b8839	https://zenodo.org/api/records/20347380/files/t1_golden_radial.h5/content	yes
+20347380	t1_golden_radial.npy	18432128	3cfad424bab97fb093d2d3f8dd29ddab	https://zenodo.org/api/records/20347380/files/t1_golden_radial.npy/content	yes
+20347380	t1_golden_radial.seq	412996	06c57211159284d3b8caa1550b687a04	https://zenodo.org/api/records/20347380/files/t1_golden_radial.seq/content	yes
+20347380	t1_golden_radial_header.h5	3450464	407a37afd3327b4c799560f66447c7e6	https://zenodo.org/api/records/20347380/files/t1_golden_radial_header.h5/content	yes
+20347380	t1_golden_radial_timestamps.npy	3328	86858722ac84baeb12fbcf391a4e1e4e	https://zenodo.org/api/records/20347380/files/t1_golden_radial_timestamps.npy/content	yes
+4600937	3DRPE_Lowres.h5	20944408	a692ba3a6c456d1ad49750717a9d5dda	https://zenodo.org/api/records/4600937/files/3DRPE_Lowres.h5/content	yes
+4600937	3DRPE_Lowres_Dualecho.h5	41870744	0e3a8919f2ce1e6ae4c30fba5858a361	https://zenodo.org/api/records/4600937/files/3DRPE_Lowres_Dualecho.h5/content	no: run fetch_large_files.sh
+4600937	README.txt	2919	86700bbe61bdc5f6f63e3d828ff26fad	https://zenodo.org/api/records/4600937/files/README.txt/content	yes
+4600937	ResPhantom_CV_nav_GRPE_itl_ismrmrd.h5	192121832	5e1135894d660f56cec2a67de6ac5e8c	https://zenodo.org/api/records/4600937/files/ResPhantom_CV_nav_GRPE_itl_ismrmrd.h5/content	no: run fetch_large_files.sh
