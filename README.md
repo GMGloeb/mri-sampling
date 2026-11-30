@@ -4,6 +4,8 @@ Preprint, code and full research record for a two-round, pre-registered study of
 orderings x_n = n·p mod N on an equidistant grid, with p chosen by the continued fraction of p/N (Zaremba), extend
 golden-angle/RAGA behaviour to any spoke count N.
 
+Garrett M. Gloeb, University of Nebraska Medical Center, Omaha, Nebraska, USA.
+
 **Paper:** [`paper/main.pdf`](paper/main.pdf) (LaTeX source in `paper/`).
 
 ## Main results
@@ -37,7 +39,8 @@ golden-angle/RAGA behaviour to any spoke count N.
 | `data/` | `mri_manifest.tsv` (checksums, URLs) and `fetch_all.sh` (raw data are not in the repo) |
 | `results/` | Round v1: `REPORT.md`, `prereg.md` (frozen + amendments), `research_log.md`, `theory.md`, `data_audit.md`, `idea_ledger.csv`, `transfer_cards/`, `red_team_report.md`, `tables/`, `figures/`, `code/` |
 | `results_v2/` | Round v2: `prereg_v2.md`, `research_log_v2.md`, `red_team_report_v2.md`, `tables/`, `figures/`, `code/`, `red_team_code_v2/` |
-| `paper/` | LaTeX source, bibliography, figures, compiled PDF |
+| `paper/` | Preprint: LaTeX source, bibliography, figures, compiled PDF |
+| `manuscript/` | Reserved for the peer-reviewed manuscript (empty for now) |
 
 ## Reproduce
 
@@ -71,4 +74,9 @@ AI agent (Claude, Anthropic) following that protocol. Independent instances revi
 
 ## Licence
 
-No licence has been chosen yet; until one is added, default copyright applies.
+- **Code** (all `*.py`, `*.sh` and other source files): MIT License, see [`LICENSE`](LICENSE).
+- **Paper, text, figures, tables and result files**: Creative Commons Attribution 4.0 International (CC BY 4.0), see
+  [`LICENSE-CC-BY-4.0.txt`](LICENSE-CC-BY-4.0.txt).
+- **Raw data** are not redistributed here; they remain under their original Zenodo licences (CC BY 4.0).
+
+© 2026 Garrett M. Gloeb.
