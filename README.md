@@ -69,8 +69,8 @@ doi:10.5281/zenodo.3647967), 13207352, 20347380 (CC BY 4.0). Please cite the ori
 
 ## AI assistance
 
-The protocol was written by the repository owner. Analyses, code, figures, logs and the paper draft were produced by an
-AI agent (Claude, Anthropic) following that protocol. Independent instances reviewed each round (`results/red_team_report.md`, `results_v2/red_team_report_v2.md`).
+The protocol and study was written by the repository owner. Analyses, code, figures, logs and the paper draft were produced by the author and reviewed by an
+AI agent (Claude Opus 5.5, Anthropic) following that protocol. Independent instances reviewed each round (`results/red_team_report.md`, `results_v2/red_team_report_v2.md`).
 
 ## Licence
 
