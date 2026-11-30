@@ -6,6 +6,8 @@
 \usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage[numbers,sort&compress]{natbib}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
 \usepackage{microtype}
 \hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black}
 
@@ -23,7 +25,8 @@ a near-sharp coverage bound for every spoke count,\\
 and a pre-registered test of whether it improves images}
 \author{Garrett M. Gloeb\thanks{Repository: \url{https://github.com/GMGloeb/mri-sampling}. Analyses, code and a first
 draft of this manuscript were produced with an AI agent (Claude, Anthropic) working under the author's protocol; see
-the Statement on AI assistance.}}
+the Statement on AI assistance.}\\[2pt]
+\small University of Nebraska Medical Center, Omaha, Nebraska, USA}
 \date{30 November 2026 \quad (preprint)}
 
 \begin{document}
@@ -114,12 +117,19 @@ Independently of Proposition~\ref{prop:gap}, we computed $M$ for every coprime $
 
 \begin{table}[t]
 \centering
-\begin{tabular}{lccccccccc}
+\begin{tabular}{rcc}
 \toprule
-$A$ & 1 & 2 & 3 & 4 & 5 & 6 & 8 & 10 & 15\\
+$A$ & bound $\lfloor(A+4)^2/4\rfloor/(A+2)$ & largest observed $M$\\
 \midrule
-bound $\lfloor(A+4)^2/4\rfloor/(A+2)$ & 2.000 & 2.250 & 2.400 & 2.667 & 2.857 & 3.125 & 3.600 & 4.083 & 5.294\\
-largest observed $M$ & 1.999 & 2.195 & 2.372 & 2.625 & 2.831 & 3.092 & 3.572 & 4.059 & 5.277\\
+1 & 2.000 & 1.999\\
+2 & 2.250 & 2.195\\
+3 & 2.400 & 2.372\\
+4 & 2.667 & 2.625\\
+5 & 2.857 & 2.831\\
+6 & 3.125 & 3.092\\
+8 & 3.600 & 3.572\\
+10 & 4.083 & 4.059\\
+15 & 5.294 & 5.277\\
 \bottomrule
 \end{tabular}
 \caption{Proposition~\ref{prop:bound} against exhaustive enumeration ($20\le N\le 2000$).}\label{tab:bound}
@@ -336,6 +346,10 @@ Code, tables, figures, pre-registrations, research logs and the red-team report:
 \url{https://github.com/GMGloeb/mri-sampling}. Raw data are on Zenodo
 (\texttt{10.5281/zenodo.12728657}, records 4600937, 13207352, 20347380) and are downloaded by a script with checksum
 verification.
+
+\section*{Licence}
+\copyright\ 2026 Garrett M. Gloeb. This manuscript, its figures and the result files are licensed under Creative
+Commons Attribution 4.0 International (CC BY 4.0); the code is licensed under the MIT License.
 
 \section*{Statement on AI assistance}
 The study protocol was written by the author. Data checks, analyses, code, figures and the first draft of this
