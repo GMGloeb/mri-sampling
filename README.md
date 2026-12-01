@@ -6,7 +6,7 @@ golden-angle/RAGA behaviour to any spoke count N.
 
 Garrett M. Gloeb, University of Nebraska Medical Center, Omaha, Nebraska, USA.
 
-**Paper:** [`paper/main.pdf`](paper/main.pdf) (LaTeX source in `paper/`).
+**Paper:** [`manuscript/continued_fractions.pdf`](manuscript/continued_fractions.pdf) (LaTeX source in `paper/`).
 
 ## Main results
 
